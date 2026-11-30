@@ -1,3 +1,641 @@
+广东酒店源,#genre#
+潮州民生,http://183.30.201.64:10002/rtp/239.253.43.75:5146
+潮州民生,http://14.157.24.38:2345/rtp/239.253.43.75:5146
+潮州民生,http://14.145.143.166:14022/rtp/239.253.43.75:5146
+潮州综合,http://183.30.201.64:10002/rtp/239.253.43.70:5146
+潮州综合,http://14.157.24.38:2345/rtp/239.253.43.70:5146
+潮州综合,http://14.145.143.166:14022/rtp/239.253.43.70:5146
+CCTV-1综合,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+CCTV-2财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+CCTV-3综艺,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+CCTV-4中文国际,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+CCTV-5体育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+CCTV-6电影,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+CCTV-7国防军事,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+CCTV-8电视剧,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+CCTV-9纪录,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+CCTV-10科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+CCTV-11戏曲,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+CCTV-12社会与法,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+CCTV-13新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+CCTV-14少儿,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+CCTV-15音乐,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+CCTV-17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+4K频道,#genre#
+CCTV16奥林匹克4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.109:8702
+CCTV4K超高清,http://node502.cqcqcq.run:4022/rtp/232.0.0.89:8650
+北京卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.113:8602
+北京卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.231:9358
+东方卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.188:9194
+广东卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.60:8696
+湖南卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.178:9174
+江苏卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.187:9192
+深圳卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.38:8600
+四川卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.242:9168
+浙江卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.189:9196
+爱上4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.104:8632
+多彩文体4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.150:9160
+山东卫视-4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.190:9198
+央视频道,#genre#
+CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.27:8808
+CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.15:8638
+CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.46:8616
+CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.62:8814
+CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.1:8628
+CCTV-2财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.132:9144
+CCTV-2财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.2:8738
+CCTV-3综艺,http://node502.cqcqcq.run:4022/rtp/232.0.0.198:9214
+CCTV-3综艺,http://node502.cqcqcq.run:4022/rtp/232.0.0.163:9330
+CCTV-4美洲,http://node502.cqcqcq.run:4022/rtp/232.0.0.145:9110
+CCTV-4欧洲,http://node502.cqcqcq.run:4022/rtp/232.0.0.210:9238
+CCTV-4中文国际,http://node502.cqcqcq.run:4022/rtp/232.0.0.148:9142
+CCTV-4中文国际,http://node502.cqcqcq.run:4022/rtp/232.0.0.4:8504
+CCTV-5+体育赛事,http://node502.cqcqcq.run:4022/rtp/232.0.0.93:8750
+CCTV-5+体育赛事,http://node502.cqcqcq.run:4022/rtp/232.0.0.92:8502
+CCTV-5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.196:9210
+CCTV-5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.164:9332
+CCTV-6电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.25:8680
+CCTV-6电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.194:9206
+CCTV-6电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.165:9334
+CCTV-7国防军事,http://node502.cqcqcq.run:4022/rtp/232.0.0.133:9146
+CCTV-7国防军事,http://node502.cqcqcq.run:4022/rtp/232.0.0.7:8508
+CCTV-8电视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.28:8710
+CCTV-8电视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.166:9336
+CCTV-9纪录,http://node502.cqcqcq.run:4022/rtp/232.0.0.134:9148
+CCTV-9纪录,http://node502.cqcqcq.run:4022/rtp/232.0.0.5:8514
+CCTV-10科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.135:9150
+CCTV-10科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.10:8516
+CCTV-11戏曲,http://node502.cqcqcq.run:4022/rtp/232.0.0.168:9340
+CCTV-11戏曲,http://node502.cqcqcq.run:4022/rtp/232.0.0.11:8518
+CCTV-12社会与法,http://node502.cqcqcq.run:4022/rtp/232.0.0.136:9152
+CCTV-12社会与法,http://node502.cqcqcq.run:4022/rtp/232.0.0.12:8520
+CCTV-13新闻,http://node502.cqcqcq.run:4022/rtp/232.0.0.146:9112
+CCTV-13新闻,http://node502.cqcqcq.run:4022/rtp/232.0.0.13:8522
+CCTV-14少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.137:9154
+CCTV-14少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.14:8524
+CCTV-15音乐,http://node502.cqcqcq.run:4022/rtp/232.0.0.169:9342
+CCTV-15音乐,http://node502.cqcqcq.run:4022/rtp/232.0.0.41:8526
+CCTV-16奥林匹克,http://node502.cqcqcq.run:4022/rtp/232.0.0.36:8694
+CCTV-17农业农村,http://node502.cqcqcq.run:4022/rtp/232.0.0.63:8686
+CCTV-17农业农村,http://node502.cqcqcq.run:4022/rtp/232.0.0.228:9278
+CCTV兵器科技,http://node502.cqcqcq.run:4022/rtp/232.0.0.121:8882
+CCTV第一剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.147:9132
+CCTV电视指南,http://node502.cqcqcq.run:4022/rtp/232.0.0.162:9124
+CCTV风云剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.52:8610
+CCTV风云音乐,http://node502.cqcqcq.run:4022/rtp/232.0.0.108:9288
+CCTV风云足球,http://node502.cqcqcq.run:4022/rtp/232.0.0.90:9286
+CCTV高尔夫网球,http://node502.cqcqcq.run:4022/rtp/232.0.0.215:9248
+CCTV怀旧剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.204:9226
+CCTV女性时尚,http://node502.cqcqcq.run:4022/rtp/232.0.0.120:8858
+CCTV世界地理,http://node502.cqcqcq.run:4022/rtp/232.0.0.123:9292
+CCTV央视台球,http://node502.cqcqcq.run:4022/rtp/232.0.0.122:9290
+CCTV央视文化精品,http://node502.cqcqcq.run:4022/rtp/232.0.0.107:8698
+中央新影发现之旅,http://node502.cqcqcq.run:4022/rtp/232.0.0.20:8630
+中央新影老故事,http://node502.cqcqcq.run:4022/rtp/232.0.0.218:9254
+中央新影中学生,http://node502.cqcqcq.run:4022/rtp/232.0.0.47:8676
+CETV1,http://node502.cqcqcq.run:4022/rtp/232.0.0.192:9202
+CETV2,http://node502.cqcqcq.run:4022/rtp/232.0.0.98:8612
+CETV4,http://node502.cqcqcq.run:4022/rtp/232.0.0.175:9354
+CETV4,http://node502.cqcqcq.run:4022/rtp/232.0.0.51:8690
+轮播CCTV2财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.154:9318
+轮播CCTV3综艺,http://node502.cqcqcq.run:4022/rtp/232.0.0.118:8870
+轮播CCTV4中文国际,http://node502.cqcqcq.run:4022/rtp/232.0.0.105:8826
+轮播CCTV5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.91:8746
+轮播CCTV5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.119:8872
+轮播CCTV11戏曲,http://node502.cqcqcq.run:4022/rtp/232.0.0.32:8658
+轮播CCTV10科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.39:8662
+CGTN,http://node502.cqcqcq.run:4022/rtp/232.0.0.201:9220
+CGTN,http://node502.cqcqcq.run:4022/rtp/232.0.0.9:8832
+CGTN阿拉伯语,http://node502.cqcqcq.run:4022/rtp/232.0.0.8:8664
+CGTN俄语,http://node502.cqcqcq.run:4022/rtp/232.0.0.43:8660
+CGTN法语,http://node502.cqcqcq.run:4022/rtp/232.0.0.176:9170
+CGTN纪录,http://node502.cqcqcq.run:4022/rtp/232.0.0.202:9222
+CGTN西班牙语,http://node502.cqcqcq.run:4022/rtp/232.0.0.191:9200
+CHC电影频道,#genre#
+CHC动作电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.179:9176
+CHC家庭影院,http://node502.cqcqcq.run:4022/rtp/232.0.0.177:9172
+CHC影迷电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.94:8668
+省内频道,#genre#
+辽宁卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.144:9108
+辽宁卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.16:8528
+辽宁北方,http://node502.cqcqcq.run:4022/rtp/232.0.0.211:9240
+辽宁北方,http://node502.cqcqcq.run:4022/rtp/232.0.0.55:8542
+辽宁都市,http://node502.cqcqcq.run:4022/rtp/232.0.0.42:8856
+辽宁都市,http://node502.cqcqcq.run:4022/rtp/232.0.0.88:8890
+辽宁公共,http://node502.cqcqcq.run:4022/rtp/232.0.0.156:9322
+辽宁公共,http://node502.cqcqcq.run:4022/rtp/232.0.0.226:9274
+辽宁教育青少,http://node502.cqcqcq.run:4022/rtp/232.0.0.230:9356
+辽宁教育青少,http://node502.cqcqcq.run:4022/rtp/232.0.0.99:8536
+辽宁经济,http://node502.cqcqcq.run:4022/rtp/232.0.0.155:9320
+辽宁经济,http://node502.cqcqcq.run:4022/rtp/232.0.0.225:9272
+辽宁生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.212:9242
+辽宁生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.96:8538
+辽宁体育休闲,http://node502.cqcqcq.run:4022/rtp/232.0.0.66:8820
+辽宁体育休闲,http://node502.cqcqcq.run:4022/rtp/232.0.0.3:8540
+辽宁影视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.97:8534
+辽宁影视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.203:9224
+沈阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.227:9276
+本溪法治生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.158:9326
+本溪综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.157:9324
+朝阳教育频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.244:9128
+朝阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.243:9126
+丹东生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.252:9164
+丹东新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.251:9162
+阜新教育,http://node502.cqcqcq.run:4022/rtp/232.0.0.248:9138
+阜新新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.246:9134
+葫芦岛生活服务,http://node502.cqcqcq.run:4022/rtp/232.0.0.239:9262
+葫芦岛新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.238:9260
+辽阳社会生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.173:9350
+辽阳社会生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.250:9000
+辽阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.172:9348
+辽阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.249:9140
+铁岭生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.241:9282
+铁岭新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.240:9280
+卫视频道,#genre#
+安多卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.236:9368
+安徽卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.138:9156
+安徽卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.73:8556
+北京卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.117:8860
+北京卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.68:8548
+兵团卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.23:8756
+兵团卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.67:8640
+重庆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.209:9236
+重庆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.75:8566
+东方卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.128:9100
+东方卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.17:8546
+东南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.174:9352
+东南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.74:8578
+甘肃卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.50:8642
+广东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.160:9120
+广东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.72:8580
+广西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.127:9300
+广西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.76:8582
+贵州卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.171:9346
+贵州卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.87:8584
+海南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.195:9208
+海南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.71:8586
+河北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.64:8608
+河北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.49:8500
+河南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.48:8666
+河南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.80:8570
+黑龙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.95:8866
+黑龙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.85:8576
+湖北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.130:9104
+湖北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.83:8562
+湖南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.115:8864
+湖南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.69:8560
+吉林卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.170:9344
+吉林卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.84:8574
+江苏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.116:8862
+江苏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.79:8550
+江西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.112:8606
+江西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.82:8564
+康巴卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.237:9370
+内蒙古卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.205:9228
+内蒙古卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.111:8718
+宁夏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.45:8678
+宁夏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.34:8644
+青海卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.101:8588
+三沙卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.31:8654
+厦门卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.183:9184
+山东教育卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.200:9218
+山东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.161:9122
+山东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.78:8554
+山西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.86:8558
+陕西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.35:8590
+深圳卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.110:8868
+深圳卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.106:8592
+四川卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.208:9234
+四川卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.77:8568
+天津卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.131:9106
+天津卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.81:8572
+西藏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.58:8670
+西藏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.114:8844
+藏语卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.235:9366
+新疆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.61:8614
+新疆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.18:8722
+延边卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.184:9186
+云南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.24:8604
+云南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.40:8598
+浙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.129:9102
+浙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.70:8552
+晴彩频道,#genre#
+睛彩广场舞,http://node502.cqcqcq.run:4022/rtp/232.0.0.100:8684
+睛彩竞技,http://node502.cqcqcq.run:4022/rtp/232.0.0.232:9360
+睛彩篮球,http://node502.cqcqcq.run:4022/rtp/232.0.0.233:9362
+睛彩青少,http://node502.cqcqcq.run:4022/rtp/232.0.0.234:9364
+数字其他,#genre#
+金鹰纪实,http://node502.cqcqcq.run:4022/rtp/232.0.0.186:9190
+金鹰卡通,http://node502.cqcqcq.run:4022/rtp/232.0.0.181:9180
+北京纪实科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.185:9188
+嘉佳卡通,http://node502.cqcqcq.run:4022/rtp/232.0.0.180:9178
+优漫卡通,http://node502.cqcqcq.run:4022/rtp/232.0.0.182:9182
+动漫秀场,http://node502.cqcqcq.run:4022/rtp/232.0.0.140:9304
+卡酷少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.199:9216
+卡酷少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.57:8682
+快乐垂钓,http://node502.cqcqcq.run:4022/rtp/232.0.0.214:9246
+梨园频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.219:9256
+文物宝库,http://node502.cqcqcq.run:4022/rtp/232.0.0.217:9252
+武术世界,http://node502.cqcqcq.run:4022/rtp/232.0.0.223:9268
+书画频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.222:9266
+国学频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.221:9264
+家庭理财,http://node502.cqcqcq.run:4022/rtp/232.0.0.197:9212
+家庭理财,http://node502.cqcqcq.run:4022/rtp/232.0.0.19:8688
+聚鲨环球精选,http://node502.cqcqcq.run:4022/rtp/232.0.0.193:9204
+财富天下,http://node502.cqcqcq.run:4022/rtp/232.0.0.37:8646
+党员教育,http://node502.cqcqcq.run:4022/rtp/232.0.0.224:9270
+东方财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.30:8656
+都市剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.143:9310
+法治天地,http://node502.cqcqcq.run:4022/rtp/232.0.0.142:9308
+空中剧院,http://node502.cqcqcq.run:4022/rtp/232.0.0.213:9244
+华数谍战剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.53:8754
+华数精选剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.102:8888
+环球旅游,http://node502.cqcqcq.run:4022/rtp/232.0.0.29:8706
+金色学堂,http://node502.cqcqcq.run:4022/rtp/232.0.0.141:9306
+乐游,http://node502.cqcqcq.run:4022/rtp/232.0.0.126:9298
+生活时尚,http://node502.cqcqcq.run:4022/rtp/232.0.0.125:9296
+生态环境,http://node502.cqcqcq.run:4022/rtp/232.0.0.151:9312
+四海钓鱼,http://node502.cqcqcq.run:4022/rtp/232.0.0.56:8692
+优优宝贝,http://node502.cqcqcq.run:4022/rtp/232.0.0.245:9130
+游戏风云,http://node502.cqcqcq.run:4022/rtp/232.0.0.139:9302
+中国天气,http://node502.cqcqcq.run:4022/rtp/232.0.0.152:9314
+中华特产,http://node502.cqcqcq.run:4022/rtp/232.0.0.247:9136
+内蒙古足球频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.65:8634
+环球奇观,http://node502.cqcqcq.run:4022/rtp/232.0.0.103:8636
+占位流,http://node502.cqcqcq.run:4022/rtp/232.0.0.220:9258
+50.7央视频特,#genre#
+CCTV1,http://50.7.233.114:8278/cctv1/playlist.m3u8
+CCTV2,http://50.7.233.114:8278/cctv2/playlist.m3u8
+CCTV3,http://50.7.233.114:8278/cctv3/playlist.m3u8
+CCTV4,http://50.7.233.114:8278/cctv4/playlist.m3u8
+CCTV5,http://50.7.233.114:8278/cctv5/playlist.m3u8
+CCTV5+,http://50.7.233.114:8278/cctv5plus/playlist.m3u8
+CCTV6,http://50.7.233.114:8278/cctv6/playlist.m3u8
+CCTV7,http://50.7.233.114:8278/cctv7/playlist.m3u8
+CCTV8,http://50.7.233.114:8278/cctv8/playlist.m3u8
+CCTV9,http://50.7.233.114:8278/cctv9/playlist.m3u8
+CCTV10,http://50.7.233.114:8278/cctv10/playlist.m3u8
+CCTV11,http://50.7.233.114:8278/cctv11/playlist.m3u8
+CCTV12,http://50.7.233.114:8278/cctv12/playlist.m3u8
+CCTV13,http://50.7.233.114:8278/cctv13/playlist.m3u8
+CCTV14,http://50.7.233.114:8278/cctv14/playlist.m3u8
+CCTV15,http://50.7.233.114:8278/cctv15/playlist.m3u8
+CCTV16,http://50.7.233.114:8278/cctv16/playlist.m3u8
+CCTV17,http://50.7.233.114:8278/cctv17/playlist.m3u8
+50.7香港频特,#genre#
+凤凰中文,http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
+凤凰资讯,http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
+凤凰香港,http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
+无线新闻,http://50.7.233.114:8278/inews_twn/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/jade_twn/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Jade_xue/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+明珠台,http://50.7.233.114:8278/pearl_twn/playlist.m3u8
+TVB Plus,http://50.7.233.114:8278/j2_twn/playlist.m3u8
+无线华丽粤,http://50.7.233.114:8278/Wlt/playlist.m3u8
+无线华丽国,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+无线娱乐新闻,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
+千禧经典,http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
+TVB 星河 Xing He,http://50.7.233.114:8278/Xinhe/playlist.m3u8
+HOY 78,http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
+VIUTV,http://50.7.233.114:8278/viu1_twn/playlist.m3u8
+VIUTV 6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
+RTHK-31,http://50.7.233.114:8278/rhk31_twn/playlist.m3u8
+RTHK-32,http://50.7.233.114:8278/rhk32_twn/playlist.m3u8
+天映频道粤,http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
+天映频道国,http://50.7.233.114:8278/Celestial/playlist.m3u8
+天映频道,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
+天映经典,http://50.7.233.114:8278/Celestial2/playlist.m3u8
+美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
+新加CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
+新加CHANNEL 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
+新加CHANNEL 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
+八度空间,http://50.7.233.114:8278/TV8/playlist.m3u8
+Astro iQiyi 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
+Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
+Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
+Astro 欢喜,http://50.7.233.114:8278/Huahee/playlist.m3u8
+50.7台湾频特,#genre#
+寰宇新闻,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
+寰宇财经,http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
+中天新闻,http://50.7.233.114:8278/ctinews/playlist.m3u8
+中天亚洲,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
+中天娱乐,http://50.7.233.114:8278/ctient/playlist.m3u8
+中天综合,http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
+TVBS,http://50.7.233.114:8278/tvbs/playlist.m3u8
+TVBS Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
+TVBS新闻,http://50.7.233.114:8278/tvbs_n/playlist.m3u8
+TVBS欢乐,http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8
+东森新闻,http://50.7.233.114:8278/ettvnews/playlist.m3u8
+东森财经,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
+东森综合,http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8
+东森戏剧,http://50.7.233.114:8278/ettvdrama/playlist.m3u8
+东森洋片,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
+东森电影,http://50.7.233.114:8278/ettvmovie/playlist.m3u8
+东森幼幼,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
+东森超视,http://50.7.233.114:8278/ettvsuper/playlist.m3u8
+中视新闻,http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
+中视,http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8
+中视经典,http://50.7.233.114:8278/zhongshi_twn/playlist.m3u8
+民视,http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
+民视新闻,http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8
+民视第一,http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
+民视台湾,http://50.7.233.114:8278/ftvtaiwan_twn/playlist.m3u8
+华视,http://50.7.233.114:8278/ctshd_twn/playlist.m3u8
+台视综合,http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
+台视,http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8
+台视新闻,http://50.7.233.114:8278/ttvnews_twn/playlist.m3u8
+公视台语,http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
+三立闽南,http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
+三立戏剧,http://50.7.233.114:8278/sanlixiju_twn/playlist.m3u8
+三立综合,http://50.7.233.114:8278/sanlizhonghe/playlist.m3u8
+三立都会,http://50.7.233.114:8278/sanlidouhui/playlist.m3u8
+非凡新闻,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
+年代新闻,http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
+八大第一,http://50.7.233.114:8278/badafirst/playlist.m3u8
+八大综合,http://50.7.233.114:8278/badazhonghe/playlist.m3u8
+八大戏剧,http://50.7.233.114:8278/badadrama/playlist.m3u8
+八大娱乐,http://50.7.233.114:8278/badaentertain/playlist.m3u8
+华艺综合,http://50.7.233.114:8278/weishichinese_twn/playlist.m3u8
+大爱1台,http://50.7.233.114:8278/daai_twn/playlist.m3u8
+大爱2台,http://50.7.233.114:8278/daai2_twn/playlist.m3u8
+好消息2,http://50.7.233.114:8278/good2_twn/playlist.m3u8
+阿里郎综合,http://50.7.233.114:8278/arirang_twn/playlist.m3u8
+AXN电影,http://50.7.233.114:8278/axn_twn/playlist.m3u8
+Cinemax,http://50.7.233.114:8278/cinemax_twn/playlist.m3u8
+HBo高清,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
+HBo家庭,http://50.7.233.114:8278/fyi_twn/playlist.m3u8
+好莱电影,http://50.7.233.114:8278/hollywoodmovies_twn/playlist.m3u8
+龙祥电影,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
+龙华经典,http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
+龙华戏剧,http://50.7.233.114:8278/lunghuaxiju_twn/playlist.m3u8
+龙华电影,http://50.7.233.114:8278/xingwei_movie/playlist.m3u8
+龙华偶像,http://50.7.233.114:8278/lunghuaidol_twn/playlist.m3u8
+龙华洋片,http://50.7.233.114:8278/lunghuawestern_twn/playlist.m3u8
+纬来电影,http://50.7.233.114:8278/videolandmovie/playlist.m3u8
+纬来日本,http://50.7.233.114:8278/videolandjapan/playlist.m3u8
+纬来体育,http://50.7.233.114:8278/videolandsport/playlist.m3u8
+纬来综合,http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
+纬来育乐,http://50.7.233.114:8278/videolandyule/playlist.m3u8
+纬来精彩,http://50.7.233.114:8278/videolandspecial_twn/playlist.m3u8
+靖天国际,http://50.7.233.114:8278/jingtianintl_twn/playlist.m3u8
+靖天卡通,http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8
+ELTA影剧,http://50.7.233.114:8278/eltayingju_twn/playlist.m3u8
+ELTA综合,http://50.7.233.114:8278/eltazonghe_twn/playlist.m3u8
+ELTA体育1,http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
+ELTA体育2,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+ELTA体育3,http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+ELTA体育4,http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
+DAZN 1,http://50.7.233.114:8278/golfchannel_twn/playlist.m3u8
+博斯无限,http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
+博斯网球,http://50.7.233.114:8278/bositennis_twn/playlist.m3u8
+博斯运动1,http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
+博斯运动2,http://50.7.233.114:8278/bosisport2_twn/playlist.m3u8
+博斯高球1,http://50.7.233.114:8278/bosigolf1_twn/playlist.m3u8
+博斯高球2,http://50.7.233.114:8278/bosigolf2_twn/playlist.m3u8
+探索亚洲,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+国家地理,http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
+野生动物,http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
+动物星球,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
+美食星球,http://50.7.233.114:8278/foodplanet_twn/playlist.m3u8
+亚洲美食,http://50.7.233.114:8278/afc_twn/playlist.m3u8
+亚洲旅游,http://50.7.233.114:8278/asiatravel_twn/playlist.m3u8
+亚洲TLC,http://50.7.233.114:8278/tlc_twn/playlist.m3u8
+EYETV 旅游,http://50.7.233.114:8278/eyetvtravel_twn/playlist.m3u8
+EYETV 戏剧,http://50.7.233.114:8278/eyetvxiju_twn/playlist.m3u8
+MTV,http://50.7.233.114:8278/mtvhd_twn/playlist.m3u8
+Discovery,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+50.7新闻频特,#genre#
+ABC News,http://50.7.233.114:8278/abcnews_glo/playlist.m3u8
+Al-Jazeera,http://50.7.233.114:8278/aljazeera_twn/playlist.m3u8
+BBC World News,http://50.7.233.114:8278/bbcnews_twn/playlist.m3u8
+BBC World News,http://50.7.233.114:8278/Bbcnews/playlist.m3u8
+Bloomberg News,http://50.7.233.114:8278/bloomberg_twn/playlist.m3u8
+CBS HD,http://50.7.233.114:8278/cbshd_glo/playlist.m3u8
+CBSN HD,http://50.7.233.114:8278/cbsn_glo/playlist.m3u8
+CNA,http://50.7.233.114:8278/cna/playlist.m3u8
+CNBC,http://50.7.233.114:8278/cnbc_twn/playlist.m3u8
+CNN International,http://50.7.233.114:8278/Cnn/playlist.m3u8
+CNN backup,http://50.7.233.114:8278/cnn_twn/playlist.m3u8
+DW (Deutsch),http://50.7.233.114:8278/dw_twn/playlist.m3u8
+Fox News,http://50.7.233.114:8278/foxnews_twn/playlist.m3u8
+France 24,http://50.7.233.114:8278/france24_twn/playlist.m3u8
+NHK World,http://50.7.233.114:8278/nhkworld_japan/playlist.m3u8
+Skynews,http://50.7.233.114:8278/skynews_twn/playlist.m3u8
+50.7体育频特,#genre#
+爱尔达体育1台,http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
+爱尔达体育2台,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+爱尔达体育3台,http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+爱尔达体育4台,http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
+Astro Arena,http://50.7.233.114:8278/Arena/playlist.m3u8
+Astro Arena 2,http://50.7.233.114:8278/Arena2/playlist.m3u8
+Astro Arena Bola 1,http://50.7.233.114:8278/Bolaarena1/playlist.m3u8
+Astro Arena Bola 2,http://50.7.233.114:8278/Bolaarena2/playlist.m3u8
+Astro Bein sports 1,http://50.7.233.114:8278/Astrobein1/playlist.m3u8
+Astro Bein sports 2,http://50.7.233.114:8278/Astrobein2/playlist.m3u8
+Astro Bein sports 3,http://50.7.233.114:8278/Astrobein3/playlist.m3u8
+Astro Badminton 1,http://50.7.233.114:8278/go_badminton1/playlist.m3u8
+Astro Badminton 2,http://50.7.233.114:8278/go_badminton2/playlist.m3u8
+Astro Cricket,http://50.7.233.114:8278/Acricket/playlist.m3u8
+Astro EPL 1 backup,http://50.7.233.114:8278/go_assp1x/playlist.m3u8
+Astro Football,http://50.7.233.114:8278/go_assp4/playlist.m3u8
+Astro Golf,http://50.7.233.114:8278/Agolf/playlist.m3u8
+Astro Grandstand,http://50.7.233.114:8278/go_assp3/playlist.m3u8
+Astro Premier League 1,http://50.7.233.114:8278/go_assp1/playlist.m3u8
+Astro Premier League 2,http://50.7.233.114:8278/go_assp2/playlist.m3u8
+Astro Sports Plus,http://50.7.233.114:8278/go_sportsplus/playlist.m3u8
+Astro W-Sports,http://50.7.233.114:8278/go_assp5/playlist.m3u8
+Fight Sports,http://50.7.233.114:8278/Fs/playlist.m3u8
+NBA TV,http://50.7.233.114:8278/Nba/playlist.m3u8
+RTM Sports HD,http://50.7.233.114:8278/Rtmsport/playlist.m3u8
+Rugby Pass TV,http://50.7.233.114:8278/Rugbypasstv/playlist.m3u8
+Sky sports Cricket,http://50.7.233.114:8278/tiankongcricket/playlist.m3u8
+Sky sports EPL,http://50.7.233.114:8278/tiankongepl/playlist.m3u8
+Sky sports F1,http://50.7.233.114:8278/tiankongf1/playlist.m3u8
+Sky sports Main Event,http://50.7.233.114:8278/tiankongmain/playlist.m3u8
+Sky sports Mix,http://50.7.233.114:8278/tiankongmix/playlist.m3u8
+Sky sports News,http://50.7.233.114:8278/tiankongnews/playlist.m3u8
+Sony Ten 1,http://50.7.233.114:8278/ten1_raj/playlist.m3u8
+Sony Ten 2,http://50.7.233.114:8278/ten2_raj/playlist.m3u8
+Sony Ten 3,http://50.7.233.114:8278/ten3_raj/playlist.m3u8
+SPOTV 1,http://50.7.233.114:8278/go_spotv/playlist.m3u8
+SPOTV 2,http://50.7.233.114:8278/go_spotv2/playlist.m3u8
+Supersports 1,http://50.7.233.114:8278/Assp1/playlist.m3u8
+Supersports 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
+Supersports 3,http://50.7.233.114:8278/Assp3/playlist.m3u8
+Supersports 4,http://50.7.233.114:8278/Assp4/playlist.m3u8
+Tnt Sports 1,http://50.7.233.114:8278/6fac0aaead/playlist.m3u8
+TNT Sports 2,http://50.7.233.114:8278/d9a76a79cc/playlist.m3u8
+TNT Sports 3,http://50.7.233.114:8278/5fea4d73db/playlist.m3u8
+TNT Sports 4,http://50.7.233.114:8278/tntsport4/playlist.m3u8
+WWE,http://50.7.233.114:8278/Wwe/playlist.m3u8
+50.7电影频特,#genre#
+Animax,http://50.7.233.114:8278/Animax/playlist.m3u8
+Astrol Kplus,http://50.7.233.114:8278/Kplus/playlist.m3u8
+Axn HD,http://50.7.233.114:8278/Axn/playlist.m3u8
+Celestial Classic,http://50.7.233.114:8278/Celestial2/playlist.m3u8
+Celestial Movies HD,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
+Cinemax,http://50.7.233.114:8278/Cinemax/playlist.m3u8
+Dreamworks,http://50.7.233.114:8278/Dreamworks/playlist.m3u8
+HBO HD,http://50.7.233.114:8278/Hbo/playlist.m3u8
+HBO Family,http://50.7.233.114:8278/Hbofamily/playlist.m3u8
+HBO Hits,http://50.7.233.114:8278/Hbohitshd/playlist.m3u8
+HBO Signature,http://50.7.233.114:8278/Hbosignature/playlist.m3u8
+Hits,http://50.7.233.114:8278/Hits/playlist.m3u8
+Hits Movie,http://50.7.233.114:8278/Hitsmovie/playlist.m3u8
+Movies Now HD,http://50.7.233.114:8278/moviesnow_raj/playlist.m3u8
+One,http://50.7.233.114:8278/One/playlist.m3u8
+Paramount Network,http://50.7.233.114:8278/Paramountnetwork/playlist.m3u8
+Rock Actions,http://50.7.233.114:8278/Rockaction/playlist.m3u8
+Rock Entertainment,http://50.7.233.114:8278/Rockentertain/playlist.m3u8
+SCM,http://50.7.233.114:8278/Weishimovie/playlist.m3u8
+Star Movies HD,http://50.7.233.114:8278/starmovies_raj/playlist.m3u8
+Thrill,http://50.7.233.114:8278/Thrill/playlist.m3u8
+tvN Movie,http://50.7.233.114:8278/Tvnmovie/playlist.m3u8
+Warner TV,http://50.7.233.114:8278/WarnerTV/playlist.m3u8
+50.7纪录频特,#genre#
+Animal_Planet,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
+Animal Planet (Eng),http://50.7.233.114:8278/AnimalPlanet/playlist.m3u8
+BBC Earth HD,http://50.7.233.114:8278/bbcearth_twn/playlist.m3u8
+BBC Earth Lifestyle,http://50.7.233.114:8278/bbclifestyle_twn/playlist.m3u8
+CI,http://50.7.233.114:8278/ci_twn/playlist.m3u8
+Discovery Asia,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+Discovery HD,http://50.7.233.114:8278/discoveryhd_twn/playlist.m3u8
+Fashion TV,http://50.7.233.114:8278/fashiontv_twn/playlist.m3u8
+Foodnetwork Hd,http://50.7.233.114:8278/Foodnetwork/playlist.m3u8
+HGTV,http://50.7.233.114:8278/HGTV/playlist.m3u8
+History,http://50.7.233.114:8278/History/playlist.m3u8
+NatGeo HD,http://50.7.233.114:8278/Natgeo/playlist.m3u8
+Natgeo_HD,http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
+NatGeo Wild HD,http://50.7.233.114:8278/Natgeowild/playlist.m3u8
+NatGeo_Wild HD,http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
+TLC,http://50.7.233.114:8278/Tlc/playlist.m3u8
+50.7儿童频特,#genre#
+Baby TV Eng,http://50.7.233.114:8278/Babytv/playlist.m3u8
+CBeebies,http://50.7.233.114:8278/Cbeebies/playlist.m3u8
+Kids TV,http://50.7.233.114:8278/KidsTV/playlist.m3u8
+Momo TV,http://50.7.233.114:8278/momo1_twn/playlist.m3u8
+Baby TV,http://50.7.233.114:8278/babytv_twn/playlist.m3u8
+MiaoMi,http://50.7.233.114:8278/MiaoMi/playlist.m3u8
+Cartoon Network,http://50.7.233.114:8278/Cn/playlist.m3u8
+Nickelodeon,http://50.7.233.114:8278/Nickelodeon/playlist.m3u8
+Nick Jr,http://50.7.233.114:8278/Nickjr/playlist.m3u8
+50.7新加频特,#genre#
+Channel 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
+Channel 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
+Channel U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
+CNA backup,http://50.7.233.114:8278/cna_twn/playlist.m3u8
+MeWatch Ch 5,http://50.7.233.114:8278/Mewatch_ch5/playlist.m3u8
+MeWatch Ch 8,http://50.7.233.114:8278/Mewatch_ch8/playlist.m3u8
+MeWatch Ch U,http://50.7.233.114:8278/Mewatch_chU/playlist.m3u8
+MeWatch Suria,http://50.7.233.114:8278/Mewatch_Suria/playlist.m3u8
+MeWatch Vasantham,http://50.7.233.114:8278/Mewatch_Vasantham/playlist.m3u8
+MeWatch CNA,http://50.7.233.114:8278/Mewatch_cna/playlist.m3u8
+Suria,http://50.7.233.114:8278/Suria/playlist.m3u8
+Vasantham,http://50.7.233.114:8278/Vasantham/playlist.m3u8
+50.7马来频特,#genre#
+Astro 华丽台 HD （Wah Lai Toi）,http://50.7.233.114:8278/Wlt/playlist.m3u8
+Astro 欢喜台 HD （Hua Hee Tai）,http://50.7.233.114:8278/Huahee/playlist.m3u8
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
+爱奇艺 iQiyi,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+TVB Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
+TVB Classic,http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
+TVB Entertainment,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
+TVB Jade,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+TVB 星河台 Xing He,http://50.7.233.114:8278/Xinhe/playlist.m3u8
+AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
+AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
+Astro LOL,http://50.7.233.114:8278/Astro_lol/playlist.m3u8
+Astro MTV,http://50.7.233.114:8278/AstroMTV/playlist.m3u8
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
+Astro Rusi,http://50.7.233.114:8278/Rusi/playlist.m3u8
+Astro Sonypix,http://50.7.233.114:8278/Asonypix/playlist.m3u8
+Al-Hijrah,http://50.7.233.114:8278/Alhijrah/playlist.m3u8
+Al-Hijrah backup,http://50.7.233.114:8278/Alhijrah_backup/playlist.m3u8
+Aura,http://50.7.233.114:8278/Aura/playlist.m3u8
+Awani,http://50.7.233.114:8278/Awani/playlist.m3u8
+Awesome TV,http://50.7.233.114:8278/Dsangat/playlist.m3u8
+Bernama,http://50.7.233.114:8278/Bernama/playlist.m3u8
+Boo,http://50.7.233.114:8278/Boo/playlist.m3u8
+Celestial Movies HD,http://50.7.233.114:8278/Celestial/playlist.m3u8
+Ceria,http://50.7.233.114:8278/Ceria/playlist.m3u8
+Citra,http://50.7.233.114:8278/AAcitra/playlist.m3u8
+Citra backup,http://50.7.233.114:8278/AAcitra1/playlist.m3u8
+Goshop,http://50.7.233.114:8278/Goshop/playlist.m3u8
+KBS World,http://50.7.233.114:8278/KBS/playlist.m3u8
+Madinah HD,http://50.7.233.114:8278/sunnah_mido/playlist.m3u8
+Mecca Live HD,http://50.7.233.114:8278/quran_mido/playlist.m3u8
+NTV7,http://50.7.233.114:8278/NTV7/playlist.m3u8
+Oasis,http://50.7.233.114:8278/Oasis/playlist.m3u8
+Prima,http://50.7.233.114:8278/Prima-0/playlist.m3u8
+Prima backup,http://50.7.233.114:8278/AAprima1/playlist.m3u8
+Prima backup 2,http://50.7.233.114:8278/AAprima/playlist.m3u8
+Rania,http://50.7.233.114:8278/Rania/playlist.m3u8
+Ria,http://50.7.233.114:8278/Ria-0/playlist.m3u8
+Ria-3,http://50.7.233.114:8278/Ria_backup/playlist.m3u8
+RTM Asean,http://50.7.233.114:8278/Rtmasean/playlist.m3u8
+Sensasi,http://50.7.233.114:8278/Sensasi/playlist.m3u8
+Siar,http://50.7.233.114:8278/Siar/playlist.m3u8
+Sony HD,http://50.7.233.114:8278/SetOne/playlist.m3u8
+TV1,http://50.7.233.114:8278/TV1/playlist.m3u8
+TV1 backup,http://50.7.233.114:8278/TV1_backup/playlist.m3u8
+TV2,http://50.7.233.114:8278/TV2/playlist.m3u8
+TV3,http://50.7.233.114:8278/TV3/playlist.m3u8
+TV3 SD,http://50.7.233.114:8278/TV3_mega/playlist.m3u8
+TV8,http://50.7.233.114:8278/TV8/playlist.m3u8
+TV9,http://50.7.233.114:8278/TV9/playlist.m3u8
+TvN,http://50.7.233.114:8278/TVN/playlist.m3u8
+WION,http://50.7.233.114:8278/Wion/playlist.m3u8
+50.7印尼频特,#genre#
+AlQuran AlKareem,http://50.7.233.114:8278/AlQuran/playlist.m3u8
+AnTV,http://50.7.233.114:8278/Antv/playlist.m3u8
+Berita Satu,http://50.7.233.114:8278/BeritaSatu_eko/playlist.m3u8
+Daai TV,http://50.7.233.114:8278/DaaiTV/playlist.m3u8
+Entertain,http://50.7.233.114:8278/Entertain/playlist.m3u8
+EWTN,http://50.7.233.114:8278/Ewtn/playlist.m3u8
+GTV,http://50.7.233.114:8278/Gtv/playlist.m3u8
+Indosiar HD,http://50.7.233.114:8278/Indosiar/playlist.m3u8
+iNews TV,http://50.7.233.114:8278/Inewstv/playlist.m3u8
+Jak TV,http://50.7.233.114:8278/JakTV/playlist.m3u8
+JTV,http://50.7.233.114:8278/JTV_eko/playlist.m3u8
+Kompass TV,http://50.7.233.114:8278/Kompass/playlist.m3u8
+Lifestyle&amp;Fashion,http://50.7.233.114:8278/Lifestyle/playlist.m3u8
+Metro TV,http://50.7.233.114:8278/metrotv_eko/playlist.m3u8
+MNC TV,http://50.7.233.114:8278/Mnctv/playlist.m3u8
+Music TV,http://50.7.233.114:8278/MusicTV/playlist.m3u8
+Muslim TV,http://50.7.233.114:8278/MuslimTV/playlist.m3u8
+Net TV,http://50.7.233.114:8278/NetTV/playlist.m3u8
+RCTI,http://50.7.233.114:8278/Rcti/playlist.m3u8
+RTV,http://50.7.233.114:8278/Rtv/playlist.m3u8
+SCTV,http://50.7.233.114:8278/SCTV/playlist.m3u8
+Tawaf TV,http://50.7.233.114:8278/TawafTV/playlist.m3u8
+Trans 7,http://50.7.233.114:8278/Trans7_eko/playlist.m3u8
+Transtv,http://50.7.233.114:8278/Transtv/playlist.m3u8
+TVMU,http://50.7.233.114:8278/TVMU_eko/playlist.m3u8
+Tvone,http://50.7.233.114:8278/Tvone/playlist.m3u8
+TVRI National,http://50.7.233.114:8278/TVRI/playlist.m3u8
+Vision Prime,http://50.7.233.114:8278/VisionPrime/playlist.m3u8
+50.7泰国频特,#genre#
+Amarin,http://50.7.233.114:8278/amarin_pat/playlist.m3u8
+Channel 3 Thailand,http://50.7.233.114:8278/ch3_pat/playlist.m3u8
+Channel 5 Thailand,http://50.7.233.114:8278/ch5_pat/playlist.m3u8
+Channel 7 Thailand,http://50.7.233.114:8278/ch7_pat/playlist.m3u8
+Channel 8 Thailand,http://50.7.233.114:8278/ch8_pat/playlist.m3u8
+Gmm Channel,http://50.7.233.114:8278/gmmchannel_pat/playlist.m3u8
+GmmOne,http://50.7.233.114:8278/gmmone_pat/playlist.m3u8
+MCOT HD Thailand-1,http://50.7.233.114:8278/mcot_pat/playlist.m3u8
+Mono,http://50.7.233.114:8278/mono_pat/playlist.m3u8
+Nation,http://50.7.233.114:8278/nation_pat/playlist.m3u8
+Nbt,http://50.7.233.114:8278/nbt_pat/playlist.m3u8
+New,http://50.7.233.114:8278/new_pat/playlist.m3u8
+PPTV Thailand1,http://50.7.233.114:8278/pptv_pat/playlist.m3u8
+Thai Thai,http://50.7.233.114:8278/thaithai_pat/playlist.m3u8
+Thairath,http://50.7.233.114:8278/thairath_pat/playlist.m3u8
+Tnn24,http://50.7.233.114:8278/tnn24_pat/playlist.m3u8
+tpbs,http://50.7.233.114:8278/tpbs_pat/playlist.m3u8
+TPTV,http://50.7.233.114:8278/tptv_pat/playlist.m3u8
+Workpoint,http://50.7.233.114:8278/workpoint_pat/playlist.m3u8
 📺 央视频道,#genre#
 CCTV1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 CCTV2,https://php.jdshipin.com/TVOD/iptv.php?id=cctv2
@@ -1996,795 +2634,3 @@ YMG未来,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?
 山东教育,http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8
 山东文旅,http://58.57.40.22:9901/tsfile/live/1023_1.m3u8
 山东生活,http://58.57.40.22:9901/tsfile/live/1018_1.m3u8
-50.7央视频特,#genre#
-CCTV1,http://50.7.233.114:8278/cctv1/playlist.m3u8
-CCTV2,http://50.7.233.114:8278/cctv2/playlist.m3u8
-CCTV3,http://50.7.233.114:8278/cctv3/playlist.m3u8
-CCTV4,http://50.7.233.114:8278/cctv4/playlist.m3u8
-CCTV5,http://50.7.233.114:8278/cctv5/playlist.m3u8
-CCTV5+,http://50.7.233.114:8278/cctv5plus/playlist.m3u8
-CCTV6,http://50.7.233.114:8278/cctv6/playlist.m3u8
-CCTV7,http://50.7.233.114:8278/cctv7/playlist.m3u8
-CCTV8,http://50.7.233.114:8278/cctv8/playlist.m3u8
-CCTV9,http://50.7.233.114:8278/cctv9/playlist.m3u8
-CCTV10,http://50.7.233.114:8278/cctv10/playlist.m3u8
-CCTV11,http://50.7.233.114:8278/cctv11/playlist.m3u8
-CCTV12,http://50.7.233.114:8278/cctv12/playlist.m3u8
-CCTV13,http://50.7.233.114:8278/cctv13/playlist.m3u8
-CCTV14,http://50.7.233.114:8278/cctv14/playlist.m3u8
-CCTV15,http://50.7.233.114:8278/cctv15/playlist.m3u8
-CCTV16,http://50.7.233.114:8278/cctv16/playlist.m3u8
-CCTV17,http://50.7.233.114:8278/cctv17/playlist.m3u8
-50.7香港频特,#genre#
-凤凰中文,http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
-凤凰资讯,http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
-凤凰香港,http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
-无线新闻,http://50.7.233.114:8278/inews_twn/playlist.m3u8
-翡翠台,http://50.7.233.114:8278/jade_twn/playlist.m3u8
-翡翠台,http://50.7.233.114:8278/Jade_xue/playlist.m3u8
-翡翠台,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
-明珠台,http://50.7.233.114:8278/pearl_twn/playlist.m3u8
-TVB Plus,http://50.7.233.114:8278/j2_twn/playlist.m3u8
-无线华丽粤,http://50.7.233.114:8278/Wlt/playlist.m3u8
-无线华丽国,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
-无线娱乐新闻,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
-千禧经典,http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
-TVB 星河 Xing He,http://50.7.233.114:8278/Xinhe/playlist.m3u8
-HOY 78,http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
-VIUTV,http://50.7.233.114:8278/viu1_twn/playlist.m3u8
-VIUTV 6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
-RTHK-31,http://50.7.233.114:8278/rhk31_twn/playlist.m3u8
-RTHK-32,http://50.7.233.114:8278/rhk32_twn/playlist.m3u8
-天映频道粤,http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
-天映频道国,http://50.7.233.114:8278/Celestial/playlist.m3u8
-天映频道,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
-天映经典,http://50.7.233.114:8278/Celestial2/playlist.m3u8
-美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
-新加CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
-新加CHANNEL 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
-新加CHANNEL 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
-八度空间,http://50.7.233.114:8278/TV8/playlist.m3u8
-Astro iQiyi 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
-Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
-Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
-Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
-Astro 欢喜,http://50.7.233.114:8278/Huahee/playlist.m3u8
-50.7台湾频特,#genre#
-寰宇新闻,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
-寰宇财经,http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
-中天新闻,http://50.7.233.114:8278/ctinews/playlist.m3u8
-中天亚洲,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
-中天娱乐,http://50.7.233.114:8278/ctient/playlist.m3u8
-中天综合,http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
-TVBS,http://50.7.233.114:8278/tvbs/playlist.m3u8
-TVBS Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
-TVBS新闻,http://50.7.233.114:8278/tvbs_n/playlist.m3u8
-TVBS欢乐,http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8
-东森新闻,http://50.7.233.114:8278/ettvnews/playlist.m3u8
-东森财经,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
-东森综合,http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8
-东森戏剧,http://50.7.233.114:8278/ettvdrama/playlist.m3u8
-东森洋片,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
-东森电影,http://50.7.233.114:8278/ettvmovie/playlist.m3u8
-东森幼幼,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
-东森超视,http://50.7.233.114:8278/ettvsuper/playlist.m3u8
-中视新闻,http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
-中视,http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8
-中视经典,http://50.7.233.114:8278/zhongshi_twn/playlist.m3u8
-民视,http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
-民视新闻,http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8
-民视第一,http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
-民视台湾,http://50.7.233.114:8278/ftvtaiwan_twn/playlist.m3u8
-华视,http://50.7.233.114:8278/ctshd_twn/playlist.m3u8
-台视综合,http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
-台视,http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8
-台视新闻,http://50.7.233.114:8278/ttvnews_twn/playlist.m3u8
-公视台语,http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
-三立闽南,http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
-三立戏剧,http://50.7.233.114:8278/sanlixiju_twn/playlist.m3u8
-三立综合,http://50.7.233.114:8278/sanlizhonghe/playlist.m3u8
-三立都会,http://50.7.233.114:8278/sanlidouhui/playlist.m3u8
-非凡新闻,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
-年代新闻,http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
-八大第一,http://50.7.233.114:8278/badafirst/playlist.m3u8
-八大综合,http://50.7.233.114:8278/badazhonghe/playlist.m3u8
-八大戏剧,http://50.7.233.114:8278/badadrama/playlist.m3u8
-八大娱乐,http://50.7.233.114:8278/badaentertain/playlist.m3u8
-华艺综合,http://50.7.233.114:8278/weishichinese_twn/playlist.m3u8
-大爱1台,http://50.7.233.114:8278/daai_twn/playlist.m3u8
-大爱2台,http://50.7.233.114:8278/daai2_twn/playlist.m3u8
-好消息2,http://50.7.233.114:8278/good2_twn/playlist.m3u8
-阿里郎综合,http://50.7.233.114:8278/arirang_twn/playlist.m3u8
-AXN电影,http://50.7.233.114:8278/axn_twn/playlist.m3u8
-Cinemax,http://50.7.233.114:8278/cinemax_twn/playlist.m3u8
-HBo高清,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
-HBo家庭,http://50.7.233.114:8278/fyi_twn/playlist.m3u8
-好莱电影,http://50.7.233.114:8278/hollywoodmovies_twn/playlist.m3u8
-龙祥电影,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
-龙华经典,http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
-龙华戏剧,http://50.7.233.114:8278/lunghuaxiju_twn/playlist.m3u8
-龙华电影,http://50.7.233.114:8278/xingwei_movie/playlist.m3u8
-龙华偶像,http://50.7.233.114:8278/lunghuaidol_twn/playlist.m3u8
-龙华洋片,http://50.7.233.114:8278/lunghuawestern_twn/playlist.m3u8
-纬来电影,http://50.7.233.114:8278/videolandmovie/playlist.m3u8
-纬来日本,http://50.7.233.114:8278/videolandjapan/playlist.m3u8
-纬来体育,http://50.7.233.114:8278/videolandsport/playlist.m3u8
-纬来综合,http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
-纬来育乐,http://50.7.233.114:8278/videolandyule/playlist.m3u8
-纬来精彩,http://50.7.233.114:8278/videolandspecial_twn/playlist.m3u8
-靖天国际,http://50.7.233.114:8278/jingtianintl_twn/playlist.m3u8
-靖天卡通,http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8
-ELTA影剧,http://50.7.233.114:8278/eltayingju_twn/playlist.m3u8
-ELTA综合,http://50.7.233.114:8278/eltazonghe_twn/playlist.m3u8
-ELTA体育1,http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
-ELTA体育2,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
-ELTA体育3,http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
-ELTA体育4,http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
-DAZN 1,http://50.7.233.114:8278/golfchannel_twn/playlist.m3u8
-博斯无限,http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
-博斯网球,http://50.7.233.114:8278/bositennis_twn/playlist.m3u8
-博斯运动1,http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
-博斯运动2,http://50.7.233.114:8278/bosisport2_twn/playlist.m3u8
-博斯高球1,http://50.7.233.114:8278/bosigolf1_twn/playlist.m3u8
-博斯高球2,http://50.7.233.114:8278/bosigolf2_twn/playlist.m3u8
-探索亚洲,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
-国家地理,http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
-野生动物,http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
-动物星球,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
-美食星球,http://50.7.233.114:8278/foodplanet_twn/playlist.m3u8
-亚洲美食,http://50.7.233.114:8278/afc_twn/playlist.m3u8
-亚洲旅游,http://50.7.233.114:8278/asiatravel_twn/playlist.m3u8
-亚洲TLC,http://50.7.233.114:8278/tlc_twn/playlist.m3u8
-EYETV 旅游,http://50.7.233.114:8278/eyetvtravel_twn/playlist.m3u8
-EYETV 戏剧,http://50.7.233.114:8278/eyetvxiju_twn/playlist.m3u8
-MTV,http://50.7.233.114:8278/mtvhd_twn/playlist.m3u8
-Discovery,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
-50.7新闻频特,#genre#
-ABC News,http://50.7.233.114:8278/abcnews_glo/playlist.m3u8
-Al-Jazeera,http://50.7.233.114:8278/aljazeera_twn/playlist.m3u8
-BBC World News,http://50.7.233.114:8278/bbcnews_twn/playlist.m3u8
-BBC World News,http://50.7.233.114:8278/Bbcnews/playlist.m3u8
-Bloomberg News,http://50.7.233.114:8278/bloomberg_twn/playlist.m3u8
-CBS HD,http://50.7.233.114:8278/cbshd_glo/playlist.m3u8
-CBSN HD,http://50.7.233.114:8278/cbsn_glo/playlist.m3u8
-CNA,http://50.7.233.114:8278/cna/playlist.m3u8
-CNBC,http://50.7.233.114:8278/cnbc_twn/playlist.m3u8
-CNN International,http://50.7.233.114:8278/Cnn/playlist.m3u8
-CNN backup,http://50.7.233.114:8278/cnn_twn/playlist.m3u8
-DW (Deutsch),http://50.7.233.114:8278/dw_twn/playlist.m3u8
-Fox News,http://50.7.233.114:8278/foxnews_twn/playlist.m3u8
-France 24,http://50.7.233.114:8278/france24_twn/playlist.m3u8
-NHK World,http://50.7.233.114:8278/nhkworld_japan/playlist.m3u8
-Skynews,http://50.7.233.114:8278/skynews_twn/playlist.m3u8
-50.7体育频特,#genre#
-爱尔达体育1台,http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
-爱尔达体育2台,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
-爱尔达体育3台,http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
-爱尔达体育4台,http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
-Astro Arena,http://50.7.233.114:8278/Arena/playlist.m3u8
-Astro Arena 2,http://50.7.233.114:8278/Arena2/playlist.m3u8
-Astro Arena Bola 1,http://50.7.233.114:8278/Bolaarena1/playlist.m3u8
-Astro Arena Bola 2,http://50.7.233.114:8278/Bolaarena2/playlist.m3u8
-Astro Bein sports 1,http://50.7.233.114:8278/Astrobein1/playlist.m3u8
-Astro Bein sports 2,http://50.7.233.114:8278/Astrobein2/playlist.m3u8
-Astro Bein sports 3,http://50.7.233.114:8278/Astrobein3/playlist.m3u8
-Astro Badminton 1,http://50.7.233.114:8278/go_badminton1/playlist.m3u8
-Astro Badminton 2,http://50.7.233.114:8278/go_badminton2/playlist.m3u8
-Astro Cricket,http://50.7.233.114:8278/Acricket/playlist.m3u8
-Astro EPL 1 backup,http://50.7.233.114:8278/go_assp1x/playlist.m3u8
-Astro Football,http://50.7.233.114:8278/go_assp4/playlist.m3u8
-Astro Golf,http://50.7.233.114:8278/Agolf/playlist.m3u8
-Astro Grandstand,http://50.7.233.114:8278/go_assp3/playlist.m3u8
-Astro Premier League 1,http://50.7.233.114:8278/go_assp1/playlist.m3u8
-Astro Premier League 2,http://50.7.233.114:8278/go_assp2/playlist.m3u8
-Astro Sports Plus,http://50.7.233.114:8278/go_sportsplus/playlist.m3u8
-Astro W-Sports,http://50.7.233.114:8278/go_assp5/playlist.m3u8
-Fight Sports,http://50.7.233.114:8278/Fs/playlist.m3u8
-NBA TV,http://50.7.233.114:8278/Nba/playlist.m3u8
-RTM Sports HD,http://50.7.233.114:8278/Rtmsport/playlist.m3u8
-Rugby Pass TV,http://50.7.233.114:8278/Rugbypasstv/playlist.m3u8
-Sky sports Cricket,http://50.7.233.114:8278/tiankongcricket/playlist.m3u8
-Sky sports EPL,http://50.7.233.114:8278/tiankongepl/playlist.m3u8
-Sky sports F1,http://50.7.233.114:8278/tiankongf1/playlist.m3u8
-Sky sports Main Event,http://50.7.233.114:8278/tiankongmain/playlist.m3u8
-Sky sports Mix,http://50.7.233.114:8278/tiankongmix/playlist.m3u8
-Sky sports News,http://50.7.233.114:8278/tiankongnews/playlist.m3u8
-Sony Ten 1,http://50.7.233.114:8278/ten1_raj/playlist.m3u8
-Sony Ten 2,http://50.7.233.114:8278/ten2_raj/playlist.m3u8
-Sony Ten 3,http://50.7.233.114:8278/ten3_raj/playlist.m3u8
-SPOTV 1,http://50.7.233.114:8278/go_spotv/playlist.m3u8
-SPOTV 2,http://50.7.233.114:8278/go_spotv2/playlist.m3u8
-Supersports 1,http://50.7.233.114:8278/Assp1/playlist.m3u8
-Supersports 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
-Supersports 3,http://50.7.233.114:8278/Assp3/playlist.m3u8
-Supersports 4,http://50.7.233.114:8278/Assp4/playlist.m3u8
-Tnt Sports 1,http://50.7.233.114:8278/6fac0aaead/playlist.m3u8
-TNT Sports 2,http://50.7.233.114:8278/d9a76a79cc/playlist.m3u8
-TNT Sports 3,http://50.7.233.114:8278/5fea4d73db/playlist.m3u8
-TNT Sports 4,http://50.7.233.114:8278/tntsport4/playlist.m3u8
-WWE,http://50.7.233.114:8278/Wwe/playlist.m3u8
-50.7电影频特,#genre#
-Animax,http://50.7.233.114:8278/Animax/playlist.m3u8
-Astrol Kplus,http://50.7.233.114:8278/Kplus/playlist.m3u8
-Axn HD,http://50.7.233.114:8278/Axn/playlist.m3u8
-Celestial Classic,http://50.7.233.114:8278/Celestial2/playlist.m3u8
-Celestial Movies HD,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
-Cinemax,http://50.7.233.114:8278/Cinemax/playlist.m3u8
-Dreamworks,http://50.7.233.114:8278/Dreamworks/playlist.m3u8
-HBO HD,http://50.7.233.114:8278/Hbo/playlist.m3u8
-HBO Family,http://50.7.233.114:8278/Hbofamily/playlist.m3u8
-HBO Hits,http://50.7.233.114:8278/Hbohitshd/playlist.m3u8
-HBO Signature,http://50.7.233.114:8278/Hbosignature/playlist.m3u8
-Hits,http://50.7.233.114:8278/Hits/playlist.m3u8
-Hits Movie,http://50.7.233.114:8278/Hitsmovie/playlist.m3u8
-Movies Now HD,http://50.7.233.114:8278/moviesnow_raj/playlist.m3u8
-One,http://50.7.233.114:8278/One/playlist.m3u8
-Paramount Network,http://50.7.233.114:8278/Paramountnetwork/playlist.m3u8
-Rock Actions,http://50.7.233.114:8278/Rockaction/playlist.m3u8
-Rock Entertainment,http://50.7.233.114:8278/Rockentertain/playlist.m3u8
-SCM,http://50.7.233.114:8278/Weishimovie/playlist.m3u8
-Star Movies HD,http://50.7.233.114:8278/starmovies_raj/playlist.m3u8
-Thrill,http://50.7.233.114:8278/Thrill/playlist.m3u8
-tvN Movie,http://50.7.233.114:8278/Tvnmovie/playlist.m3u8
-Warner TV,http://50.7.233.114:8278/WarnerTV/playlist.m3u8
-50.7纪录频特,#genre#
-Animal_Planet,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
-Animal Planet (Eng),http://50.7.233.114:8278/AnimalPlanet/playlist.m3u8
-BBC Earth HD,http://50.7.233.114:8278/bbcearth_twn/playlist.m3u8
-BBC Earth Lifestyle,http://50.7.233.114:8278/bbclifestyle_twn/playlist.m3u8
-CI,http://50.7.233.114:8278/ci_twn/playlist.m3u8
-Discovery Asia,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
-Discovery HD,http://50.7.233.114:8278/discoveryhd_twn/playlist.m3u8
-Fashion TV,http://50.7.233.114:8278/fashiontv_twn/playlist.m3u8
-Foodnetwork Hd,http://50.7.233.114:8278/Foodnetwork/playlist.m3u8
-HGTV,http://50.7.233.114:8278/HGTV/playlist.m3u8
-History,http://50.7.233.114:8278/History/playlist.m3u8
-NatGeo HD,http://50.7.233.114:8278/Natgeo/playlist.m3u8
-Natgeo_HD,http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
-NatGeo Wild HD,http://50.7.233.114:8278/Natgeowild/playlist.m3u8
-NatGeo_Wild HD,http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
-TLC,http://50.7.233.114:8278/Tlc/playlist.m3u8
-50.7儿童频特,#genre#
-Baby TV Eng,http://50.7.233.114:8278/Babytv/playlist.m3u8
-CBeebies,http://50.7.233.114:8278/Cbeebies/playlist.m3u8
-Kids TV,http://50.7.233.114:8278/KidsTV/playlist.m3u8
-Momo TV,http://50.7.233.114:8278/momo1_twn/playlist.m3u8
-Baby TV,http://50.7.233.114:8278/babytv_twn/playlist.m3u8
-MiaoMi,http://50.7.233.114:8278/MiaoMi/playlist.m3u8
-Cartoon Network,http://50.7.233.114:8278/Cn/playlist.m3u8
-Nickelodeon,http://50.7.233.114:8278/Nickelodeon/playlist.m3u8
-Nick Jr,http://50.7.233.114:8278/Nickjr/playlist.m3u8
-50.7新加频特,#genre#
-Channel 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
-Channel 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
-Channel U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
-CNA backup,http://50.7.233.114:8278/cna_twn/playlist.m3u8
-MeWatch Ch 5,http://50.7.233.114:8278/Mewatch_ch5/playlist.m3u8
-MeWatch Ch 8,http://50.7.233.114:8278/Mewatch_ch8/playlist.m3u8
-MeWatch Ch U,http://50.7.233.114:8278/Mewatch_chU/playlist.m3u8
-MeWatch Suria,http://50.7.233.114:8278/Mewatch_Suria/playlist.m3u8
-MeWatch Vasantham,http://50.7.233.114:8278/Mewatch_Vasantham/playlist.m3u8
-MeWatch CNA,http://50.7.233.114:8278/Mewatch_cna/playlist.m3u8
-Suria,http://50.7.233.114:8278/Suria/playlist.m3u8
-Vasantham,http://50.7.233.114:8278/Vasantham/playlist.m3u8
-50.7马来频特,#genre#
-Astro 华丽台 HD （Wah Lai Toi）,http://50.7.233.114:8278/Wlt/playlist.m3u8
-Astro 欢喜台 HD （Hua Hee Tai）,http://50.7.233.114:8278/Huahee/playlist.m3u8
-Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
-爱奇艺 iQiyi,http://50.7.233.114:8278/Qiyi/playlist.m3u8
-TVB Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
-TVB Classic,http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
-TVB Entertainment,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
-TVB Jade,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
-TVB 星河台 Xing He,http://50.7.233.114:8278/Xinhe/playlist.m3u8
-AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
-AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
-Astro LOL,http://50.7.233.114:8278/Astro_lol/playlist.m3u8
-Astro MTV,http://50.7.233.114:8278/AstroMTV/playlist.m3u8
-Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
-Astro Rusi,http://50.7.233.114:8278/Rusi/playlist.m3u8
-Astro Sonypix,http://50.7.233.114:8278/Asonypix/playlist.m3u8
-Al-Hijrah,http://50.7.233.114:8278/Alhijrah/playlist.m3u8
-Al-Hijrah backup,http://50.7.233.114:8278/Alhijrah_backup/playlist.m3u8
-Aura,http://50.7.233.114:8278/Aura/playlist.m3u8
-Awani,http://50.7.233.114:8278/Awani/playlist.m3u8
-Awesome TV,http://50.7.233.114:8278/Dsangat/playlist.m3u8
-Bernama,http://50.7.233.114:8278/Bernama/playlist.m3u8
-Boo,http://50.7.233.114:8278/Boo/playlist.m3u8
-Celestial Movies HD,http://50.7.233.114:8278/Celestial/playlist.m3u8
-Ceria,http://50.7.233.114:8278/Ceria/playlist.m3u8
-Citra,http://50.7.233.114:8278/AAcitra/playlist.m3u8
-Citra backup,http://50.7.233.114:8278/AAcitra1/playlist.m3u8
-Goshop,http://50.7.233.114:8278/Goshop/playlist.m3u8
-KBS World,http://50.7.233.114:8278/KBS/playlist.m3u8
-Madinah HD,http://50.7.233.114:8278/sunnah_mido/playlist.m3u8
-Mecca Live HD,http://50.7.233.114:8278/quran_mido/playlist.m3u8
-NTV7,http://50.7.233.114:8278/NTV7/playlist.m3u8
-Oasis,http://50.7.233.114:8278/Oasis/playlist.m3u8
-Prima,http://50.7.233.114:8278/Prima-0/playlist.m3u8
-Prima backup,http://50.7.233.114:8278/AAprima1/playlist.m3u8
-Prima backup 2,http://50.7.233.114:8278/AAprima/playlist.m3u8
-Rania,http://50.7.233.114:8278/Rania/playlist.m3u8
-Ria,http://50.7.233.114:8278/Ria-0/playlist.m3u8
-Ria-3,http://50.7.233.114:8278/Ria_backup/playlist.m3u8
-RTM Asean,http://50.7.233.114:8278/Rtmasean/playlist.m3u8
-Sensasi,http://50.7.233.114:8278/Sensasi/playlist.m3u8
-Siar,http://50.7.233.114:8278/Siar/playlist.m3u8
-Sony HD,http://50.7.233.114:8278/SetOne/playlist.m3u8
-TV1,http://50.7.233.114:8278/TV1/playlist.m3u8
-TV1 backup,http://50.7.233.114:8278/TV1_backup/playlist.m3u8
-TV2,http://50.7.233.114:8278/TV2/playlist.m3u8
-TV3,http://50.7.233.114:8278/TV3/playlist.m3u8
-TV3 SD,http://50.7.233.114:8278/TV3_mega/playlist.m3u8
-TV8,http://50.7.233.114:8278/TV8/playlist.m3u8
-TV9,http://50.7.233.114:8278/TV9/playlist.m3u8
-TvN,http://50.7.233.114:8278/TVN/playlist.m3u8
-WION,http://50.7.233.114:8278/Wion/playlist.m3u8
-50.7印尼频特,#genre#
-AlQuran AlKareem,http://50.7.233.114:8278/AlQuran/playlist.m3u8
-AnTV,http://50.7.233.114:8278/Antv/playlist.m3u8
-Berita Satu,http://50.7.233.114:8278/BeritaSatu_eko/playlist.m3u8
-Daai TV,http://50.7.233.114:8278/DaaiTV/playlist.m3u8
-Entertain,http://50.7.233.114:8278/Entertain/playlist.m3u8
-EWTN,http://50.7.233.114:8278/Ewtn/playlist.m3u8
-GTV,http://50.7.233.114:8278/Gtv/playlist.m3u8
-Indosiar HD,http://50.7.233.114:8278/Indosiar/playlist.m3u8
-iNews TV,http://50.7.233.114:8278/Inewstv/playlist.m3u8
-Jak TV,http://50.7.233.114:8278/JakTV/playlist.m3u8
-JTV,http://50.7.233.114:8278/JTV_eko/playlist.m3u8
-Kompass TV,http://50.7.233.114:8278/Kompass/playlist.m3u8
-Lifestyle&amp;Fashion,http://50.7.233.114:8278/Lifestyle/playlist.m3u8
-Metro TV,http://50.7.233.114:8278/metrotv_eko/playlist.m3u8
-MNC TV,http://50.7.233.114:8278/Mnctv/playlist.m3u8
-Music TV,http://50.7.233.114:8278/MusicTV/playlist.m3u8
-Muslim TV,http://50.7.233.114:8278/MuslimTV/playlist.m3u8
-Net TV,http://50.7.233.114:8278/NetTV/playlist.m3u8
-RCTI,http://50.7.233.114:8278/Rcti/playlist.m3u8
-RTV,http://50.7.233.114:8278/Rtv/playlist.m3u8
-SCTV,http://50.7.233.114:8278/SCTV/playlist.m3u8
-Tawaf TV,http://50.7.233.114:8278/TawafTV/playlist.m3u8
-Trans 7,http://50.7.233.114:8278/Trans7_eko/playlist.m3u8
-Transtv,http://50.7.233.114:8278/Transtv/playlist.m3u8
-TVMU,http://50.7.233.114:8278/TVMU_eko/playlist.m3u8
-Tvone,http://50.7.233.114:8278/Tvone/playlist.m3u8
-TVRI National,http://50.7.233.114:8278/TVRI/playlist.m3u8
-Vision Prime,http://50.7.233.114:8278/VisionPrime/playlist.m3u8
-50.7泰国频特,#genre#
-Amarin,http://50.7.233.114:8278/amarin_pat/playlist.m3u8
-Channel 3 Thailand,http://50.7.233.114:8278/ch3_pat/playlist.m3u8
-Channel 5 Thailand,http://50.7.233.114:8278/ch5_pat/playlist.m3u8
-Channel 7 Thailand,http://50.7.233.114:8278/ch7_pat/playlist.m3u8
-Channel 8 Thailand,http://50.7.233.114:8278/ch8_pat/playlist.m3u8
-Gmm Channel,http://50.7.233.114:8278/gmmchannel_pat/playlist.m3u8
-GmmOne,http://50.7.233.114:8278/gmmone_pat/playlist.m3u8
-MCOT HD Thailand-1,http://50.7.233.114:8278/mcot_pat/playlist.m3u8
-Mono,http://50.7.233.114:8278/mono_pat/playlist.m3u8
-Nation,http://50.7.233.114:8278/nation_pat/playlist.m3u8
-Nbt,http://50.7.233.114:8278/nbt_pat/playlist.m3u8
-New,http://50.7.233.114:8278/new_pat/playlist.m3u8
-PPTV Thailand1,http://50.7.233.114:8278/pptv_pat/playlist.m3u8
-Thai Thai,http://50.7.233.114:8278/thaithai_pat/playlist.m3u8
-Thairath,http://50.7.233.114:8278/thairath_pat/playlist.m3u8
-Tnn24,http://50.7.233.114:8278/tnn24_pat/playlist.m3u8
-tpbs,http://50.7.233.114:8278/tpbs_pat/playlist.m3u8
-TPTV,http://50.7.233.114:8278/tptv_pat/playlist.m3u8
-Workpoint,http://50.7.233.114:8278/workpoint_pat/playlist.m3u8
-广东酒店源,#genre#
-潮州民生,http://183.30.201.64:10002/rtp/239.253.43.75:5146
-潮州民生,http://14.157.24.38:2345/rtp/239.253.43.75:5146
-潮州民生,http://14.145.143.166:14022/rtp/239.253.43.75:5146
-潮州综合,http://183.30.201.64:10002/rtp/239.253.43.70:5146
-潮州综合,http://14.157.24.38:2345/rtp/239.253.43.70:5146
-潮州综合,http://14.145.143.166:14022/rtp/239.253.43.70:5146
-央视,#genre#
-CCTV1,http://lysj.aylzline.top:8899/rtp/225.1.2.47:10276
-CCTV2,http://lysj.aylzline.top:8899/rtp/225.1.2.78:10462
-CCTV3,http://lysj.aylzline.top:8899/rtp/225.1.2.141:10864
-CCTV4,http://lysj.aylzline.top:8899/rtp/225.1.2.197:11806
-CCTV4欧洲,http://lysj.aylzline.top:8899/rtp/225.1.2.182:11818
-CCTV4美洲,http://lysj.aylzline.top:8899/rtp/225.1.2.183:11824
-CCTV5,http://lysj.aylzline.top:8899/rtp/225.1.2.142:10870
-CCTV5+,http://lysj.aylzline.top:8899/rtp/225.1.2.48:10282
-CCTV6,http://lysj.aylzline.top:8899/rtp/225.1.2.143:10876
-CCTV7,http://lysj.aylzline.top:8899/rtp/225.1.2.79:10468
-CCTV8,http://lysj.aylzline.top:8899/rtp/225.1.2.144:10882
-CCTV9,http://lysj.aylzline.top:8899/rtp/225.1.2.80:10474
-CCTV10,http://lysj.aylzline.top:8899/rtp/225.1.2.81:10480
-CCTV11高清,http://lysj.aylzline.top:8899/rtp/225.1.2.220:11434
-CCTV11,http://lysj.aylzline.top:8899/rtp/225.1.2.7:10036
-CCTV12,http://lysj.aylzline.top:8899/rtp/225.1.2.82:10486
-CCTV13高清,http://lysj.aylzline.top:8899/rtp/225.1.2.74:11584
-CCTV13,http://lysj.aylzline.top:8899/rtp/225.1.2.9:10048
-CCTV14,http://lysj.aylzline.top:8899/rtp/225.1.2.83:10492
-CCTV15,http://lysj.aylzline.top:8899/rtp/225.1.2.11:10060
-CCTV15高清,http://lysj.aylzline.top:8899/rtp/225.1.2.221:11440
-CCTV17农业高清,http://lysj.aylzline.top:8899/rtp/225.1.2.53:10312
-CCTV1,http://lysj.aylzline.top:8899/rtp/225.1.2.54:11380
-CCTV2,http://lysj.aylzline.top:8899/rtp/225.1.2.2:10006
-CCTV4,http://lysj.aylzline.top:8899/rtp/225.1.2.3:11368
-CCTV5,http://lysj.aylzline.top:8899/rtp/225.1.2.142:10870
-CCTV7,http://lysj.aylzline.top:8899/rtp/225.1.2.4:10018
-CCTV9,http://lysj.aylzline.top:8899/rtp/225.1.2.5:10024
-CCTV10,http://lysj.aylzline.top:8899/rtp/225.1.2.6:10030
-CCTV12,http://lysj.aylzline.top:8899/rtp/225.1.2.8:10042
-CCTV14,http://lysj.aylzline.top:8899/rtp/225.1.2.10:10054
-CCTV17,http://lysj.aylzline.top:8899/rtp/225.1.2.217:11236
-CETV1高清,http://lysj.aylzline.top:8899/rtp/225.1.2.94:10558
-CETV2,http://lysj.aylzline.top:8899/rtp/225.1.2.149:10912
-CETV4,http://lysj.aylzline.top:8899/rtp/225.1.2.95:10564
-IPTV6,http://lysj.aylzline.top:8899/rtp/225.1.2.155:10948
-CGTN,http://lysj.aylzline.top:8899/rtp/225.1.2.12:10066
-IPTV3,http://lysj.aylzline.top:8899/rtp/225.1.2.146:10894
-CHC家庭影院,http://lysj.aylzline.top:8899/rtp/225.1.2.214:11422
-CHC动作电影,http://lysj.aylzline.top:8899/rtp/225.1.2.215:11428
-CHC高清电影,http://lysj.aylzline.top:8899/rtp/225.1.2.210:11398
-经典电影,http://lysj.aylzline.top:8899/rtp/225.1.2.167:11020
-精选频道,http://lysj.aylzline.top:8899/rtp/225.1.2.236:11524
-足球,http://lysj.aylzline.top:8899/rtp/225.1.2.198:11392
-IPTV谍战剧场,http://lysj.aylzline.top:8899/rtp/225.1.2.168:11026
-IPTV相声小品,http://lysj.aylzline.top:8899/rtp/225.1.2.169:11032
-IPTV野外,http://lysj.aylzline.top:8899/rtp/225.1.2.170:11038
-IPTV法治,http://lysj.aylzline.top:8899/rtp/225.1.2.171:11044
-IPTV少儿动画,http://lysj.aylzline.top:8899/rtp/225.1.2.172:11050
-IPTV热播剧场,http://lysj.aylzline.top:8899/rtp/225.1.2.173:11056
-IPTV5高清,http://lysj.aylzline.top:8899/rtp/225.1.2.153:10936
-IPTV5,http://lysj.aylzline.top:8899/rtp/225.1.2.52:10306
-IPTV8,http://lysj.aylzline.top:8899/rtp/225.1.2.51:10300
-收视指南,http://lysj.aylzline.top:8899/rtp/225.1.2.55:10324
-纪实人文高清,http://lysj.aylzline.top:8899/rtp/225.1.2.154:10942
-,#genre#
-河南卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.99:10588
-河南都市,http://lysj.aylzline.top:8899/rtp/225.1.2.56:10330
-河南民生,http://lysj.aylzline.top:8899/rtp/225.1.2.57:10336
-河南法治,http://lysj.aylzline.top:8899/rtp/225.1.2.58:10342
-河南电视剧,http://lysj.aylzline.top:8899/rtp/225.1.2.59:10348
-河南新闻,http://lysj.aylzline.top:8899/rtp/225.1.2.60:10354
-河南公共道,http://lysj.aylzline.top:8899/rtp/225.1.2.62:10366
-河南新农村,http://lysj.aylzline.top:8899/rtp/225.1.2.104:10618
-河南国际,http://lysj.aylzline.top:8899/rtp/225.1.2.103:10612
-移动戏曲,http://lysj.aylzline.top:8899/rtp/225.1.2.190:11866
-文物宝库,http://lysj.aylzline.top:8899/rtp/225.1.2.101:10600
-梨园,http://lysj.aylzline.top:8899/rtp/225.1.2.100:10594
-武术世界,http://lysj.aylzline.top:8899/rtp/225.1.2.102:10606
-新闻综合,http://lysj.aylzline.top:8899/rtp/225.1.2.122:10750
-河南公共,http://lysj.aylzline.top:8899/rtp/225.1.2.123:10756
-商丘新闻,http://lysj.aylzline.top:8899/rtp/225.1.2.114:10702
-商丘公共,http://lysj.aylzline.top:8899/rtp/225.1.2.115:10708
-商丘科教,http://lysj.aylzline.top:8899/rtp/225.1.2.157:10960
-湖南卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.50:10294
-江苏卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.84:10498
-浙江卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.85:10504
-北京卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.49:10288
-东方卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.86:10510
-天津卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.87:10516
-山东卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.89:10528
-安徽卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.88:10522
-深圳卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.91:10540
-江西卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.25:10144
-湖北卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.90:10534
-四川卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.24:10138
-黑龙江卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.92:10546
-云南卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.21:10120
-贵州卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.26:10150
-辽宁卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.152:10930
-东南卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.31:10180
-重庆卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.30:10174
-广东卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.151:10924
-广西卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.34:10198
-河北卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.32:10186
-海南卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.40:10234
-吉林卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.35:10204
-山西卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.37:10216
-陕西卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.36:10210
-甘肃卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.44:10258
-宁夏卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.41:10240
-青海卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.39:10228
-内蒙古,http://lysj.aylzline.top:8899/rtp/225.1.2.38:10222
-西藏卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.42:10246
-新疆卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.43:10252
-厦门卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.96:10570
-导视,http://lysj.aylzline.top:8899/rtp/225.1.2.241:11908
-河南卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.22:10126
-国学,http://lysj.aylzline.top:8899/rtp/225.1.2.129:11674
-四川卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.108:11626
-云南卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.76:11596
-贵州卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.109:11632
-东南卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.226:11470
-重庆卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.75:11590
-河北卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.106:11614
-吉林卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.105:11608
-金鹰卡通,http://lysj.aylzline.top:8899/rtp/225.1.2.46:10270
-嘉佳卡通,http://lysj.aylzline.top:8899/rtp/225.1.2.93:10552
-兵团卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.98:10582
-爱上4K,http://lysj.aylzline.top:8899/rtp/225.1.2.196:11194
-山东教育,http://lysj.aylzline.top:8899/rtp/225.1.2.150:10918
-三沙卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.225:11464
-海南卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.107:11620
-魅力时尚,http://lysj.aylzline.top:8899/rtp/225.1.2.145:10888
-中华特产,http://lysj.aylzline.top:8899/rtp/225.1.2.205:11788
-乒羽,http://lysj.aylzline.top:8899/rtp/225.1.2.213:11416
-新动漫,http://lysj.aylzline.top:8899/rtp/225.1.2.211:11404
-音乐现场,http://lysj.aylzline.top:8899/rtp/225.1.2.158:10966
-爱生活,http://lysj.aylzline.top:8899/rtp/225.1.2.159:10972
-好学生,http://lysj.aylzline.top:8899/rtp/225.1.2.160:10978
-国学,http://lysj.aylzline.top:8899/rtp/225.1.2.161:10984
-早教,http://lysj.aylzline.top:8899/rtp/225.1.2.162:10990
-高网,http://lysj.aylzline.top:8899/rtp/225.1.2.163:10996
-军事,http://lysj.aylzline.top:8899/rtp/225.1.2.164:11002
-美妆,http://lysj.aylzline.top:8899/rtp/225.1.2.165:11008
-地理,http://lysj.aylzline.top:8899/rtp/225.1.2.166:11014
-浙江卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.14:11362
-东方卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.29:10168
-天津卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.18:10102
-安徽卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.16:10090
-山东卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.20:10114
-湖北卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.28:10162
-深圳卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.27:10156
-黑龙江卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.23:10132
-北京卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.17:10096
-湖南卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.13:10072
-江苏卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.15:10084
-广东卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.33:10192
-辽宁卫视,http://lysj.aylzline.top:8899/rtp/225.1.2.19:10108
-江西卫视高清,http://lysj.aylzline.top:8899/rtp/225.1.2.77:11602
-现场直播,http://lysj.aylzline.top:8899/rtp/225.1.2.181:11104
-好享购,http://lysj.aylzline.top:8899/rtp/225.1.2.231:11500
-河南卫视4K,http://lysj.aylzline.top:8899/rtp/225.1.2.237:11530
-4K频道,#genre#
-CCTV16奥林匹克4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.109:8702
-CCTV4K超高清,http://node502.cqcqcq.run:4022/rtp/232.0.0.89:8650
-北京卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.113:8602
-北京卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.231:9358
-东方卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.188:9194
-广东卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.60:8696
-湖南卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.178:9174
-江苏卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.187:9192
-深圳卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.38:8600
-四川卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.242:9168
-浙江卫视4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.189:9196
-爱上4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.104:8632
-多彩文体4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.150:9160
-山东卫视-4K,http://node502.cqcqcq.run:4022/rtp/232.0.0.190:9198
-央视频道,#genre#
-CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.27:8808
-CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.15:8638
-CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.46:8616
-CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.62:8814
-CCTV-1综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.1:8628
-CCTV-2财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.132:9144
-CCTV-2财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.2:8738
-CCTV-3综艺,http://node502.cqcqcq.run:4022/rtp/232.0.0.198:9214
-CCTV-3综艺,http://node502.cqcqcq.run:4022/rtp/232.0.0.163:9330
-CCTV-4美洲,http://node502.cqcqcq.run:4022/rtp/232.0.0.145:9110
-CCTV-4欧洲,http://node502.cqcqcq.run:4022/rtp/232.0.0.210:9238
-CCTV-4中文国际,http://node502.cqcqcq.run:4022/rtp/232.0.0.148:9142
-CCTV-4中文国际,http://node502.cqcqcq.run:4022/rtp/232.0.0.4:8504
-CCTV-5+体育赛事,http://node502.cqcqcq.run:4022/rtp/232.0.0.93:8750
-CCTV-5+体育赛事,http://node502.cqcqcq.run:4022/rtp/232.0.0.92:8502
-CCTV-5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.196:9210
-CCTV-5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.164:9332
-CCTV-6电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.25:8680
-CCTV-6电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.194:9206
-CCTV-6电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.165:9334
-CCTV-7国防军事,http://node502.cqcqcq.run:4022/rtp/232.0.0.133:9146
-CCTV-7国防军事,http://node502.cqcqcq.run:4022/rtp/232.0.0.7:8508
-CCTV-8电视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.28:8710
-CCTV-8电视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.166:9336
-CCTV-9纪录,http://node502.cqcqcq.run:4022/rtp/232.0.0.134:9148
-CCTV-9纪录,http://node502.cqcqcq.run:4022/rtp/232.0.0.5:8514
-CCTV-10科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.135:9150
-CCTV-10科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.10:8516
-CCTV-11戏曲,http://node502.cqcqcq.run:4022/rtp/232.0.0.168:9340
-CCTV-11戏曲,http://node502.cqcqcq.run:4022/rtp/232.0.0.11:8518
-CCTV-12社会与法,http://node502.cqcqcq.run:4022/rtp/232.0.0.136:9152
-CCTV-12社会与法,http://node502.cqcqcq.run:4022/rtp/232.0.0.12:8520
-CCTV-13新闻,http://node502.cqcqcq.run:4022/rtp/232.0.0.146:9112
-CCTV-13新闻,http://node502.cqcqcq.run:4022/rtp/232.0.0.13:8522
-CCTV-14少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.137:9154
-CCTV-14少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.14:8524
-CCTV-15音乐,http://node502.cqcqcq.run:4022/rtp/232.0.0.169:9342
-CCTV-15音乐,http://node502.cqcqcq.run:4022/rtp/232.0.0.41:8526
-CCTV-16奥林匹克,http://node502.cqcqcq.run:4022/rtp/232.0.0.36:8694
-CCTV-17农业农村,http://node502.cqcqcq.run:4022/rtp/232.0.0.63:8686
-CCTV-17农业农村,http://node502.cqcqcq.run:4022/rtp/232.0.0.228:9278
-CCTV兵器科技,http://node502.cqcqcq.run:4022/rtp/232.0.0.121:8882
-CCTV第一剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.147:9132
-CCTV电视指南,http://node502.cqcqcq.run:4022/rtp/232.0.0.162:9124
-CCTV风云剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.52:8610
-CCTV风云音乐,http://node502.cqcqcq.run:4022/rtp/232.0.0.108:9288
-CCTV风云足球,http://node502.cqcqcq.run:4022/rtp/232.0.0.90:9286
-CCTV高尔夫网球,http://node502.cqcqcq.run:4022/rtp/232.0.0.215:9248
-CCTV怀旧剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.204:9226
-CCTV女性时尚,http://node502.cqcqcq.run:4022/rtp/232.0.0.120:8858
-CCTV世界地理,http://node502.cqcqcq.run:4022/rtp/232.0.0.123:9292
-CCTV央视台球,http://node502.cqcqcq.run:4022/rtp/232.0.0.122:9290
-CCTV央视文化精品,http://node502.cqcqcq.run:4022/rtp/232.0.0.107:8698
-中央新影发现之旅,http://node502.cqcqcq.run:4022/rtp/232.0.0.20:8630
-中央新影老故事,http://node502.cqcqcq.run:4022/rtp/232.0.0.218:9254
-中央新影中学生,http://node502.cqcqcq.run:4022/rtp/232.0.0.47:8676
-CETV1,http://node502.cqcqcq.run:4022/rtp/232.0.0.192:9202
-CETV2,http://node502.cqcqcq.run:4022/rtp/232.0.0.98:8612
-CETV4,http://node502.cqcqcq.run:4022/rtp/232.0.0.175:9354
-CETV4,http://node502.cqcqcq.run:4022/rtp/232.0.0.51:8690
-轮播CCTV2财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.154:9318
-轮播CCTV3综艺,http://node502.cqcqcq.run:4022/rtp/232.0.0.118:8870
-轮播CCTV4中文国际,http://node502.cqcqcq.run:4022/rtp/232.0.0.105:8826
-轮播CCTV5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.91:8746
-轮播CCTV5体育,http://node502.cqcqcq.run:4022/rtp/232.0.0.119:8872
-轮播CCTV11戏曲,http://node502.cqcqcq.run:4022/rtp/232.0.0.32:8658
-轮播CCTV10科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.39:8662
-CGTN,http://node502.cqcqcq.run:4022/rtp/232.0.0.201:9220
-CGTN,http://node502.cqcqcq.run:4022/rtp/232.0.0.9:8832
-CGTN阿拉伯语,http://node502.cqcqcq.run:4022/rtp/232.0.0.8:8664
-CGTN俄语,http://node502.cqcqcq.run:4022/rtp/232.0.0.43:8660
-CGTN法语,http://node502.cqcqcq.run:4022/rtp/232.0.0.176:9170
-CGTN纪录,http://node502.cqcqcq.run:4022/rtp/232.0.0.202:9222
-CGTN西班牙语,http://node502.cqcqcq.run:4022/rtp/232.0.0.191:9200
-CHC电影频道,#genre#
-CHC动作电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.179:9176
-CHC家庭影院,http://node502.cqcqcq.run:4022/rtp/232.0.0.177:9172
-CHC影迷电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.94:8668
-省内频道,#genre#
-辽宁卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.144:9108
-辽宁卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.16:8528
-辽宁北方,http://node502.cqcqcq.run:4022/rtp/232.0.0.211:9240
-辽宁北方,http://node502.cqcqcq.run:4022/rtp/232.0.0.55:8542
-辽宁都市,http://node502.cqcqcq.run:4022/rtp/232.0.0.42:8856
-辽宁都市,http://node502.cqcqcq.run:4022/rtp/232.0.0.88:8890
-辽宁公共,http://node502.cqcqcq.run:4022/rtp/232.0.0.156:9322
-辽宁公共,http://node502.cqcqcq.run:4022/rtp/232.0.0.226:9274
-辽宁教育青少,http://node502.cqcqcq.run:4022/rtp/232.0.0.230:9356
-辽宁教育青少,http://node502.cqcqcq.run:4022/rtp/232.0.0.99:8536
-辽宁经济,http://node502.cqcqcq.run:4022/rtp/232.0.0.155:9320
-辽宁经济,http://node502.cqcqcq.run:4022/rtp/232.0.0.225:9272
-辽宁生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.212:9242
-辽宁生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.96:8538
-辽宁体育休闲,http://node502.cqcqcq.run:4022/rtp/232.0.0.66:8820
-辽宁体育休闲,http://node502.cqcqcq.run:4022/rtp/232.0.0.3:8540
-辽宁影视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.97:8534
-辽宁影视剧,http://node502.cqcqcq.run:4022/rtp/232.0.0.203:9224
-沈阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.227:9276
-本溪法治生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.158:9326
-本溪综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.157:9324
-朝阳教育频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.244:9128
-朝阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.243:9126
-丹东生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.252:9164
-丹东新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.251:9162
-阜新教育,http://node502.cqcqcq.run:4022/rtp/232.0.0.248:9138
-阜新新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.246:9134
-葫芦岛生活服务,http://node502.cqcqcq.run:4022/rtp/232.0.0.239:9262
-葫芦岛新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.238:9260
-辽阳社会生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.173:9350
-辽阳社会生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.250:9000
-辽阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.172:9348
-辽阳新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.249:9140
-铁岭生活,http://node502.cqcqcq.run:4022/rtp/232.0.0.241:9282
-铁岭新闻综合,http://node502.cqcqcq.run:4022/rtp/232.0.0.240:9280
-卫视频道,#genre#
-安多卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.236:9368
-安徽卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.138:9156
-安徽卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.73:8556
-北京卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.117:8860
-北京卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.68:8548
-兵团卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.23:8756
-兵团卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.67:8640
-重庆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.209:9236
-重庆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.75:8566
-东方卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.128:9100
-东方卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.17:8546
-东南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.174:9352
-东南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.74:8578
-甘肃卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.50:8642
-广东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.160:9120
-广东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.72:8580
-广西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.127:9300
-广西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.76:8582
-贵州卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.171:9346
-贵州卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.87:8584
-海南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.195:9208
-海南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.71:8586
-河北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.64:8608
-河北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.49:8500
-河南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.48:8666
-河南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.80:8570
-黑龙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.95:8866
-黑龙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.85:8576
-湖北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.130:9104
-湖北卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.83:8562
-湖南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.115:8864
-湖南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.69:8560
-吉林卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.170:9344
-吉林卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.84:8574
-江苏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.116:8862
-江苏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.79:8550
-江西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.112:8606
-江西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.82:8564
-康巴卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.237:9370
-内蒙古卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.205:9228
-内蒙古卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.111:8718
-宁夏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.45:8678
-宁夏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.34:8644
-青海卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.101:8588
-三沙卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.31:8654
-厦门卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.183:9184
-山东教育卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.200:9218
-山东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.161:9122
-山东卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.78:8554
-山西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.86:8558
-陕西卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.35:8590
-深圳卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.110:8868
-深圳卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.106:8592
-四川卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.208:9234
-四川卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.77:8568
-天津卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.131:9106
-天津卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.81:8572
-西藏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.58:8670
-西藏卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.114:8844
-藏语卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.235:9366
-新疆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.61:8614
-新疆卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.18:8722
-延边卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.184:9186
-云南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.24:8604
-云南卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.40:8598
-浙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.129:9102
-浙江卫视,http://node502.cqcqcq.run:4022/rtp/232.0.0.70:8552
-晴彩频道,#genre#
-睛彩广场舞,http://node502.cqcqcq.run:4022/rtp/232.0.0.100:8684
-睛彩竞技,http://node502.cqcqcq.run:4022/rtp/232.0.0.232:9360
-睛彩篮球,http://node502.cqcqcq.run:4022/rtp/232.0.0.233:9362
-睛彩青少,http://node502.cqcqcq.run:4022/rtp/232.0.0.234:9364
-数字其他,#genre#
-金鹰纪实,http://node502.cqcqcq.run:4022/rtp/232.0.0.186:9190
-金鹰卡通,http://node502.cqcqcq.run:4022/rtp/232.0.0.181:9180
-北京纪实科教,http://node502.cqcqcq.run:4022/rtp/232.0.0.185:9188
-嘉佳卡通,http://node502.cqcqcq.run:4022/rtp/232.0.0.180:9178
-优漫卡通,http://node502.cqcqcq.run:4022/rtp/232.0.0.182:9182
-动漫秀场,http://node502.cqcqcq.run:4022/rtp/232.0.0.140:9304
-卡酷少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.199:9216
-卡酷少儿,http://node502.cqcqcq.run:4022/rtp/232.0.0.57:8682
-快乐垂钓,http://node502.cqcqcq.run:4022/rtp/232.0.0.214:9246
-梨园频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.219:9256
-文物宝库,http://node502.cqcqcq.run:4022/rtp/232.0.0.217:9252
-武术世界,http://node502.cqcqcq.run:4022/rtp/232.0.0.223:9268
-书画频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.222:9266
-国学频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.221:9264
-家庭理财,http://node502.cqcqcq.run:4022/rtp/232.0.0.197:9212
-家庭理财,http://node502.cqcqcq.run:4022/rtp/232.0.0.19:8688
-聚鲨环球精选,http://node502.cqcqcq.run:4022/rtp/232.0.0.193:9204
-财富天下,http://node502.cqcqcq.run:4022/rtp/232.0.0.37:8646
-党员教育,http://node502.cqcqcq.run:4022/rtp/232.0.0.224:9270
-东方财经,http://node502.cqcqcq.run:4022/rtp/232.0.0.30:8656
-都市剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.143:9310
-法治天地,http://node502.cqcqcq.run:4022/rtp/232.0.0.142:9308
-空中剧院,http://node502.cqcqcq.run:4022/rtp/232.0.0.213:9244
-华数谍战剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.53:8754
-华数精选剧场,http://node502.cqcqcq.run:4022/rtp/232.0.0.102:8888
-环球旅游,http://node502.cqcqcq.run:4022/rtp/232.0.0.29:8706
-金色学堂,http://node502.cqcqcq.run:4022/rtp/232.0.0.141:9306
-乐游,http://node502.cqcqcq.run:4022/rtp/232.0.0.126:9298
-生活时尚,http://node502.cqcqcq.run:4022/rtp/232.0.0.125:9296
-生态环境,http://node502.cqcqcq.run:4022/rtp/232.0.0.151:9312
-四海钓鱼,http://node502.cqcqcq.run:4022/rtp/232.0.0.56:8692
-优优宝贝,http://node502.cqcqcq.run:4022/rtp/232.0.0.245:9130
-游戏风云,http://node502.cqcqcq.run:4022/rtp/232.0.0.139:9302
-中国天气,http://node502.cqcqcq.run:4022/rtp/232.0.0.152:9314
-中华特产,http://node502.cqcqcq.run:4022/rtp/232.0.0.247:9136
-内蒙古足球频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.65:8634
-环球奇观,http://node502.cqcqcq.run:4022/rtp/232.0.0.103:8636
-占位流,http://node502.cqcqcq.run:4022/rtp/232.0.0.220:9258
-CCTV-1综合,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-CCTV-2财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-CCTV-3综艺,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
-CCTV-4中文国际,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-CCTV-5体育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-CCTV-6电影,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-CCTV-7国防军事,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
-CCTV-8电视剧,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-CCTV-9纪录,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-CCTV-10科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-CCTV-11戏曲,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-CCTV-12社会与法,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
-CCTV-13新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-CCTV-14少儿,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
-CCTV-15音乐,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-CCTV-17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
