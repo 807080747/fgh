@@ -6,6 +6,9 @@ const SOURCE_LIST = [
   {
     url: "https://streamshare.wireway.ch/download/30zvvv9b"
   },
+    {
+    url: "https://cdn.jsdelivr.net/gh/alantang1977/iptv_api@master/output/live_ipv4.m3u"
+  },
    {
     url: "https://gh-proxy.org/https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/lnlt.txt"
   },
