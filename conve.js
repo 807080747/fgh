@@ -19,7 +19,7 @@ const SOURCE_LIST = [
     url: "http://88.is-great.org/8/i/%E5%9C%B0%E5%9C%B0%E6%96%B9%E5%8F%B0%E7%BB%84%E6%92%AD.txt"
   },
   {
-    url: "https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/lnlt.txt"
+    url: ""
   }
 ];
 // 全局统一超时：15秒
