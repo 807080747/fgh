@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========在这里添加所有源，txt、m3u都支持=========
 const SOURCE_LIST = [
   {
-    url: "https://streamshare.wireway.ch/download/raqb4req"
+    url: "https://streamshare.wireway.ch/download/30zvvv9b"
   },
    {
     url: "https://gh-proxy.org/https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/lnlt.txt"
