@@ -4,16 +4,16 @@ const fs = require('fs');
 // =========在这里添加所有源，txt、m3u都支持=========
 const SOURCE_LIST = [
   {
-    url: "https://gh-proxy.com/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u"
+    url: "https://streamshare.wireway.ch/download/raqb4req"
   },
    {
-    url: "http://xkzb.hyperphp.com/xkwp/0079/%E5%85%A8%E7%BD%91%E9%80%9A%E5%A4%AE%E8%A7%86.txt"
+    url: "https://gh-proxy.com/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u"
   },
   {
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/507"
   },
     {
-    url: "https://streamshare.wireway.ch/download/5x6kdqi4"
+    url: ""
   },
   {
     url: "http://88.is-great.org/8/i/%E5%9C%B0%E5%9C%B0%E6%96%B9%E5%8F%B0%E7%BB%84%E6%92%AD.txt"
