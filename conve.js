@@ -16,7 +16,7 @@ const SOURCE_LIST = [
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/507"
   },
     {
-    url: ""
+    url: "https://cnb.cool/opend4/tv-and-iptv/-/git/raw/main/live.m3u"
   },
   {
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u"
