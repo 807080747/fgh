@@ -22,7 +22,7 @@ const SOURCE_LIST = [
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u"
   },
   {
-    url: "https://gh-proxy.org/https://raw.githubusercontent.com/AdeelWajid/iptv_validated_list/refs/heads/main/playlist.m3u"
+    url: ""
   }
 ];
 // 全局统一超时：15秒
