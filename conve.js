@@ -13,7 +13,7 @@ const SOURCE_LIST = [
     url: "https://gh-proxy.org/https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/lnlt.txt"
   },
   {
-    url: "https://gh-proxy.com/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/507"
+    url: "https://streamshare.wireway.ch/download/50kk12qh"
   },
     {
     url: "https://cnb.cool/opend4/tv-and-iptv/-/git/raw/main/live.m3u"
