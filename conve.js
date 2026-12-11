@@ -13,7 +13,7 @@ const SOURCE_LIST = [
     url: "https://gh-proxy.org/https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/lnlt.txt"
   },
   {
-    url: "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/refs/heads/main/huashijie.m3u"
+    url: "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf"
   },
     {
     url: "https://cnb.cool/opend4/tv-and-iptv/-/git/raw/main/live.m3u"
