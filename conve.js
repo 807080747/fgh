@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========在这里添加所有源，txt、m3u都支持=========
 const SOURCE_LIST = [
   {
-    url: "https://streamshare.wireway.ch/download/rqdz80c3"
+    url: "https://streamshare.wireway.ch/download/gx8czvp8"
   },
     {
     url: "https://cdn.jsdelivr.net/gh/alantang1977/iptv_api@master/output/live_ipv4.m3u"
