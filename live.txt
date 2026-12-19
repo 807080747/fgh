@@ -4800,7 +4800,7 @@ CCTV1,http://cdn5.163189.xyz/163189/cctv1
 CCTV2,http://cdn5.163189.xyz/163189/cctv2
 CCTV3,http://cdn5.163189.xyz/163189/cctv3
 CCTV4,http://cdn5.163189.xyz/163189/cctv4
-CCTV5,http://107.150.60.122/live/cctv5hd.m3u8
+CCTV5,http://192.151.150.154/live/cctv5hd.m3u8
 CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 CCTV6,http://104.152.209.49:8181/720p/cctv6.m3u8
 CCTV7,http://192.151.150.154/live/cctv7hd.m3u8
@@ -4840,20 +4840,20 @@ WCETVDigitalChannel31.8,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 ZeceTV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 📺 北京,#genre#
 北京卫视,http://192.151.150.154/live/bjwshd.m3u8
-北京新闻,http://8.138.7.223/tv/bj.php?id=0007
-北京生活,http://8.138.7.223/tv/bj.php?id=0006
-北京财经,http://8.138.7.223/tv/bj.php?id=0005
+北京新闻,https://brtv-radiolive.rbc.cn/alive/fm945.m3u8
+北京生活,http://173.208.212.130:8181/1080p/btv7.m3u8
+北京财经,http://173.208.212.130:8181/1080p/btv5.m3u8
 北京交通广播,http://satellitepull.cnr.cn/live/wx32jscjgb/playlist.m3u8
 📺 上海,#genre#
 上海外语,http://8.138.7.223/tv/migu3.php?id=shics
 上海都市,http://38.75.136.137:98/gslb/dsdqpub/shylhd.m3u8?auth=testpub
 上海南浦大桥,https://gctxyc.liveplay.myqcloud.com/gc/tjhh01_1/index.m3u8
 📺 广东,#genre#
-广东民生,http://183.11.239.36:808/hls/18/index.m3u8
 广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 广东卫视,https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 广东体育,http://cdn5.163189.xyz/163189/gdty
 广东新闻,https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
+广东民生,http://107.150.60.122/live/gdgg.m3u8
 广东珠江,http://php.jdshipin.com/TVOD/iptv.php?id=gdzj
 广州竞赛,http://8.138.7.223/tv/gzjs.m3u8
 📺 深圳,#genre#
@@ -4864,14 +4864,14 @@ ZeceTV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江教科,http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 浙江教育,http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
-浙江数码时代,http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+浙江数码时代,http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed
 浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
 浙江民生,http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
 浙江民生休闲,http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
 浙江留学,http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
 浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 浙江经济生活,http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
-浙江经视,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+浙江经视,http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
 浙江遂昌,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 浙江钱江,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 浙江钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
@@ -4895,8 +4895,8 @@ ZeceTV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 安徽导视,http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 安徽黄山卧云峰,http://gctxyc.liveplay.myqcloud.com/gc/wgw02_1/index.m3u8
 安徽卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
-安徽影视频道,https://ahlive.ahwanyun.cn/live/8534e69a9af14e41a362bcef71d7896f/hls.m3u8
-安徽经济生活,https://ahlive.ahwanyun.cn/live/5c6207583a334b048f77dddf370bd840/hls.m3u8
+安徽影视,http://112.27.5.218:9901/tsfile/live/1009_1.m3u8
+安徽综艺体育,http://112.27.5.218:9901/tsfile/live/1006_1.m3u8
 📺 山东,#genre#
 山东卫视,http://192.151.150.154/live/sdwshd.m3u8
 山东体育,http://58.57.40.22:9901/tsfile/live/1020_1.m3u8
@@ -4909,13 +4909,13 @@ ZeceTV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 四川科教,http://8.138.7.223/【公众号：榴芒电视】/四川科教.m3u8
 📺 湖北,#genre#
 湖北卫视,http://107.150.60.122/live/hbwshd.m3u8
-湖北垄上,http://183.94.146.79:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北垄上,http://198.204.228.26/live/hbls.m3u8
 湖北影视,http://183.94.146.79:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北教育,http://183.94.146.79:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北经视,http://183.94.146.79:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北综合,http://183.94.146.79:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 📺 福建,#genre#
-福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 厦门卫视,http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8
 福建新闻,http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
 福建经济,http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8
@@ -4940,7 +4940,7 @@ ZeceTV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 辽宁都市,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnds
 📺 河北,#genre#
 河北农民,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
-河北卫视,http://107.150.60.122/live/hewshd.m3u8
+河北卫视,http://198.204.228.26/live/hebws.m3u8
 河北都市,http://8.138.7.223/tv/heb.php?id=00032
 河北经济,http://1.94.31.214/php/hebei.php?id=jjsh
 河北影视,http://1.94.31.214/php/hebei.php?id=hbys
@@ -4962,7 +4962,7 @@ ZeceTV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 📺 内蒙古,#genre#
 内蒙古卫视,http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
 📺 宁夏,#genre#
-宁夏卫视,http://sagrad.org:8181/3m1080p/nxws.m3u8
+宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 📺 青海,#genre#
 青海卫视,http://107.150.60.122/live/qhws.m3u8
 📺 甘肃,#genre#
@@ -5010,6 +5010,7 @@ ZeceTV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 内蒙古蒙语卫视,http://8.138.7.223/so/tool/live/20261205082241_00014.m3u8
 农林卫视,http://8.138.7.223/【公众号：榴芒电视】/农林卫视.m3u8
 海峡卫视,http://cdn5.163189.xyz/163189/hxws
+星空卫视,http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
 华视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
 华视新闻,http://4gtv.cnlive.club/channel/n692bc32c/index.m3u8?q=1782639885837
 AlabbassiaTV,https://stream.alabbassia.com/live/alabbassia/index.m3u8
@@ -5047,12 +5048,14 @@ AlkarmaTVTalmazaDiscipleship,https://58cc65c534c67.streamlock.net/alkarmatv.com/
 AlkarmaTVYouth&English,https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
 AlphaTV,https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 AltenaTV,https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8
-AlternaTV,https://tv.alterna.ar/web/live.m3u8
+AmazonicaTV,https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
 General,#genre#
 AmericaTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="📡 卫视频道",comoGecko)Chrome/112.0.0.0MobileSafari/537.36"group-title="General",AmericaTV,https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+AMGATV,https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8
 AmritaTV,https://ddash74r36xqp.cloudfront.net/master.m3u8
 AnandaTV,https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 AndorraTV,https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
+AntenaTV,https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 AntofagastaTV,https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 ApsuaTV,https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null
 ArabicaTV,http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
@@ -5062,7 +5065,7 @@ ATV,https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
 ATVAlanya,https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 ATVColombia,https://movil.ejeserver.com/live/atvcol.m3u8
 ATVSur,http://190.93.224.42/ATV-SUR/index.m3u8
-ATV+,http://45.171.108.253:8888/ATV/index.m3u8
+ATV+,http://190.93.224.42/ATV-PLUS/index.m3u8
 ATVSat,https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
 AwaazIndiaTV,https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 AzStarTV,http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
@@ -5092,12 +5095,9 @@ CadenaTV,https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
 CalabriaTV,https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
 CanaTVDigital,https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8
 CanalCalimaTV,https://movil.ejeserver.com/live/calimatv.m3u8
+CanangaTV,https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
 CandelitaTV,https://6110f70ea8d0e.streamlock.net/1689/1689/playlist.m3u8
 CanelaTV,https://d3cx6yargdnl7q.cloudfront.net/canelatv.m3u8
-CanicaTV,https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
-CaobaTVRadio,https://host.streamingnation.live:3940/live/caobatvlive.m3u8
-CascaraTV,https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
-CasmaTV,https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 📺 TVB,#genre#
 TVB J2,http://iptv12k.com:35461/live/test167/12345/1006.m3u8
 TVB 明珠台,http://cdn5.163189.xyz/163189/mzt
@@ -5108,7 +5108,6 @@ TVB 娱乐新闻,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 📺 ViuTV,#genre#
 ViuTV,http://cdn5.163189.xyz/163189/viu
 📺 RTHK,#genre#
-RTHKTV31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 RTHK 31,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 RTHK 32,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
 RTHK31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
@@ -5126,7 +5125,7 @@ TVBS 亚洲台,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 三立都会台,http://iptv12k.com:35461/live/8032022060101/452381/1287.m3u8
 中视,http://4gtv.cnlive.club/channel/n722644d8/index.m3u8?q=1782639885837
 中视新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
-中视经典,http://31.43.191.125:8080/restream/restream/34895
+中视经典,http://167.88.62.43:64008/0.ts
 中视菁采台,http://167.88.62.43:64009/0.ts
 民视,http://4gtv.cnlive.club/channel/n7222a63c/index.m3u8?q=1782639885837
 民视台湾台,http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
@@ -5166,13 +5165,15 @@ amc电影台,http://61.221.215.25:8800/hls/43/index.m3u8
 美亚电影,http://31.43.191.125:8080/restream/restream/34848
 淘电影,http://36.110.54.118:866/hls/21/index.m3u8
 经典电影,http://4gtv.cnlive.club/channel/n2eb7240a/index.m3u8?q=1782639885837
-电影_黄渤,https://lbds.us.ci/11352876
-电影_周星星,https://lbds.us.ci/11336587
+电影_英叔,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342421
+电影_黄渤,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352876
+电影_周星星,http://tv.zimtv.cn/tv/player/api/huya.php?id=11336587
 电影_成龙,http://192.151.150.154/live/lbcl.m3u8
 电影_洪金宝,https://lbds.us.ci/11279251
+电影_星爷,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342412
 电影_强森,https://lbds.us.ci/21059581
 电影_沈腾,https://lbds.us.ci/11601968
-电影_李连杰,https://lbds.us.ci/11342390
+电影_李连杰,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342390
 电影_梁家辉,https://lbds.us.ci/11342429
 电影_刘德华,https://lbds.us.ci/11342424
 电影_怪兽,https://lbds.us.ci/21059577
@@ -5180,27 +5181,31 @@ amc电影台,http://61.221.215.25:8800/hls/43/index.m3u8
 电影_喜剧专场,https://lbds.us.ci/11602044
 电影_玄幻,https://lbds.us.ci/11342414
 电影_古墓系列,https://lbds.us.ci/11352913
-电影_功夫片,https://lbds.us.ci/11352941
+电影_功夫片,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352941
+电影_高能反转,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352887
 电影_罪犯,https://lbds.us.ci/11352962
 电影_盗墓,https://lbds.us.ci/21059552
 电影_犯罪片,https://lbds.us.ci/11352974
-电影_不挤影院,https://lbds.us.ci/11352897
-电影_武侠,https://lbds.us.ci/11342427
+电影_不挤影院,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352897
+电影_武侠,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342427
 电影_黑帮片,https://lbds.us.ci/11336719
 电影_丧尸片,https://lbds.us.ci/21059578
 电影_动作电影,https://lbds.us.ci/11602077
-电影_战争片,https://lbds.us.ci/21059574
+电影_战争片,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059574
 电影_搞笑喜剧,https://lbds.us.ci/11342423
 电影_搞笑恐怖,https://lbds.us.ci/11601960
 电影_枪战,https://lbds.us.ci/21059579
-电影_热血,https://lbds.us.ci/11352934
+电影_热血,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352934
 电影_经典女神,https://lbds.us.ci/11352909
-电影_许氏三杰,https://lbds.us.ci/11602033
+电影_许氏三杰,http://tv.zimtv.cn/tv/player/api/huya.php?id=11602033
 电影_谍战,https://lbds.us.ci/21059585
+电影_谍战片,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059587
 电影_贺岁,https://lbds.us.ci/11601971
 电影_贺岁片,https://lbds.us.ci/11601986
-电影_死神来了,https://lbds.us.ci/11352903
-电影_推荐,https://lbds.us.ci/11602041
+电影_死神来了,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352903
+电影_推荐,http://tv.zimtv.cn/tv/player/api/huya.php?id=11602041
+电影_蜘蛛侠,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059599
+电影_变形金刚,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059596
 喜剧影院,http://173.208.234.146/live/vlxjyy.m3u8
 恐怖电影「解说」,http://tv.zimtv.cn/tv/player/api/huya.php?id=23419131
 止戈电影「解说」,http://tv.zimtv.cn/tv/player/api/huya.php?id=19863777
@@ -5247,12 +5252,6 @@ Entertainment,#genre#
 48HoursCA,https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 50CentAction,https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
 70sCinema,https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
-80sRewind,https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
-90sThrowback,https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
-247BoxTV,https://hls.247box.live/hls/stream.m3u8
-2900Happiness,https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8
-90210,https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8
-¡OPA!,https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8
 🎵 音乐频道,#genre#
 风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 2019火爆DJ串烧第一期,https://vd2.bdstatic.com/mda-jgjca1pammc75yy9/sc/mda-jgjca1pammc75yy9.mp4
@@ -5261,6 +5260,7 @@ Entertainment,#genre#
 2021年网络火爆伤感情歌6首,https://vdse.bdstatic.com//80e0473f97055cec1c9c76c1c7e5498a.mp4
 2021最佳伤感情歌,https://vdse.bdstatic.com//59c5abc138bf1da5585bb765c530137e.mp4
 2021热门伤感DJ,https://vdse.bdstatic.com//06b4e9b185b843e694e4d20e9b0a0aac.mp4
+2021爆红《6首女生版伤感DJ》,https://vdse.bdstatic.com//2e77709380ad7e6163e80c4d5c179689.mp4
 《2首车载DJ歌曲联唱》,https://vd2.bdstatic.com/mda-jiugyuw4xwqiwzet/sc/mda-jiugyuw4xwqiwzet.mp4
 4K岳云鹏,https://vd2.bdstatic.com/mda-meqitprx5ti8ed1a/720p/h264/1621948823045463060/mda-meqitprx5ti8ed1a.mp4
 7首「伤感情歌」,https://vd2.bdstatic.com/mda-nbdj7sp20st0jd9d/sc/cae_h264_delogo/1644847557994341172/mda-nbdj7sp20st0jd9d.mp4
@@ -5320,7 +5320,6 @@ AdoramTV,https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8
 AFNTV,https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 AfrobeatTVEntertainment,https://stream.ecable.tv/afrobeats/index.m3u8
 AghaniAghaniTV,https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
-AGRFMTV,https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
 AirConnectTV,https://tv.airconnectradio.com/live.m3u8
 AlRiyadhRadio,https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
 AlYaumTV,https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
@@ -5416,6 +5415,7 @@ ABCTVNT,https://c.mjh.nz/abc-nt.m3u8
 ABCTVPlus,https://c.mjh.nz/abc-tv-plus.m3u8
 AdenTV,http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
 AhsanTV,https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
+AIONTV,https://edge.essastream.com/aiontelevision/playlist.m3u8
 AjmanTV,https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 AKCTVPuppies,https://install.akctvcontrol.com/speed/broadcast/140/desktop-playlist.m3u8
 AlRayyanTV,https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
@@ -5442,15 +5442,14 @@ BahrainQuran,https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/pla
 BahrainTV,http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 BajaiTV,https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 BalatonTV,https://stream.iptvservice.eu/hls/balatontv.m3u8
+BalchiTV,https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
 BalikpapanTV,http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 Ballcasterz" tvg-logo="https://web02.antik.sk/assets/img/channels/59cd3407a28c122f4abbc7b01eff7a0c.svg" group-title="🌍 欧洲",likeGecko)Chrome/130.0.0.0Safari/537.36"group-title="Undefined",Ballcasterz,http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8
 BantenTV,https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 BeachTVMyrtleBeach&TheGrandStrand,http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
 BeachTVPanamaCity,http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
 BhakthiTV,https://cdn.pishow.tv/ott/live/397/master.m3u8
-BoishakhiTV,https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 Bouke,https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
-BrunoMasiTV,https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8
 BTNTV,https://tv.btnrwanda.com:3973/live/btnv2live.m3u8
 Comedy,#genre#
 bTVComedy" tvg-logo="https://i.imgur.com/1c6A5dO.png" group-title="🌍 欧洲",likeGecko)Chrome/149.0.0.0Safari/537.3"group-title="Comedy",bTVComedy,http://213.91.179.28:8000/play/a04k
@@ -5473,9 +5472,7 @@ CaviTV,https://broadlio.com/hls/tv/cavi-tv.m3u8
 CBNTV,https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
 CetelmonTV,http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8
 CGNTVChinese,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-ChampionTV,https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
 Channel5International" tvg-logo="https://i.imgur.com/8VKc2Ya.png" group-title="🌍 欧洲",likeGecko)Chrome/144.0.0.0Safari/537.36"group-title="General",Channel5International,https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
-Channel7Ukraine,http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
 Channel8International" tvg-logo="https://i.imgur.com/I8OU9oa.png" group-title="🌍 欧洲",likeGecko)Chrome/154.0.0.0Safari/537.36Edg/154.0.0.0"group-title="General",Channel8International,http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
 Channel8Novosibirsk" tvg-logo="https://i.imgur.com/eHGETvU.png" group-title="🌍 欧洲",likeGecko)Chrome/150.0.0.0Safari/537.36Edg/150.0.0.0"group-title="General",Channel8Novosibirsk,https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
 ChosenTVEnglish,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_024/Stream/playlist.m3u8
@@ -5507,6 +5504,9 @@ DheeranTV,https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8
 Family,#genre#
 DiemaFamily" tvg-logo="https://i.imgur.com/SgNVY4d.png" group-title="🌍 欧洲",likeGecko)Chrome/149.0.0.0Safari/537.3"group-title="Family",DiemaFamily,http://213.91.179.28:8000/play/a047
 DienBienTV,https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
+Culture,#genre#
+DikhTV" tvg-logo="https://i.imgur.com/aAcORTL.png" group-title="🌍 欧洲",likeGecko)Chrome/130.0.0.0Safari/537.36"group-title="Culture",DikhTV,http://88.212.7.14/live/dikh/index.m3u8
+DivyaDarshanTV,http://live.divyadarshantv.com/hls/stream.m3u8
 🇺🇸 北美,#genre#
 CanadaOne,http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 CGTNGlobalBiz,https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
@@ -5525,7 +5525,6 @@ HarvestUSA,https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2f
 IciRadio-CanadaTeleCBFT-DT,https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 LoveWorldUSA,https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/ngrp:lwu.stream_all/playlist.m3u8
 MariaVisionUSA,https://1601580044.rsc.cdn77.org/live/_jcn_/amls:PALMIAMI/playlist.m3u8
-Musavision,https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8
 NTDTVCanada,https://live.ntdtv.com/mllive860/playlist.m3u8
 NTDTVCanadaWest,https://live.ntdtv.com/cwlive220/playlist.m3u8
 PBS,https://pbs.lls.cdn.pbs.org/est/index.m3u8
@@ -5583,6 +5582,7 @@ Globovision,https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.
 HechosEcuador,https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
 ImagenUniversalTV,https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
 JamaicaTravelChannel,https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8
+JFVTV,https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8
 MRVTVChannel44,https://livestream.telvue.com/madrivervalleytv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 MRVTVChannel45,https://livestream.telvue.com/madrivervalleytv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 NayaritComunica,https://live.iplanay.gob.mx/hls/nayarittv.m3u8
@@ -5610,7 +5610,6 @@ SenalColombia,http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
 SenalPeruTV,https://livestream.perucast.com/hls/stream.m3u8
 SoundViewCommunityMedia,https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 StudioUniversalLatinAmerica,http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
-StudioUniversalLatinAmericaBrazil,http://187.102.210.46/universo/index.m3u8
 StudioUniversalLatinAmericaColombia,http://45.171.64.30:2000/play/a04o/index.m3u8
 StudioUniversalLatinAmericaSouth,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 TastemadeBrasil,https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
@@ -5623,7 +5622,6 @@ Teleunion,http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
 ThePetCollectiveBrazil,https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
 ThePetCollectiveMexico,https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8
 TLCLatinAmericaBrazil,http://79.127.238.228:14433
-TNTLatinAmericaColombia,http://181.78.211.244:8005/play/a09g/index.m3u8
 Trece,http://190.60.46.228:8888/play/a030/index.m3u8
 TuUniversoTV,https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 TVBrasilOeste,https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
@@ -5637,7 +5635,6 @@ TVUniversalEcuador,https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/inde
 TVUniversalUruguay,https://stream.universal.org.uy/hls/0/stream.m3u8
 UCVTV,https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8
 UNIANDESTV,https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8
-UnicentroTV,https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8
 Unidaddeinvestigacion,https://jmp2.uk/plu-61bb2814ac085a00074309a6.m3u8
 UnifeTV,https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 UniMasKFTR-DT,https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8
@@ -5651,6 +5648,8 @@ UnitelCochabamba,http://190.181.61.93:8000/play/1913/index.m3u8
 UnitelLaPaz,http://190.181.61.93:8000/play/1910/index.m3u8
 UnitelTarija,https://edge.enhdtv.com/global/index.m3u8
 Uniteve,https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
+UnivalleTelevision,https://master.tucableip.com/univalletv/playlist.m3u8
+UniverTV,https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 🌍 中东,#genre#
 AlHiwarTV,https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 AlIraqia,https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
@@ -5659,7 +5658,6 @@ AlQamarTV,https://streamer3.premio.link/alqamar/playlist.m3u8
 AlSaudiya,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 AlSaudiyaAlaan,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
 apartTV,https://2-fss-2.streamhoster.com/pl_124/206820-4338160-1/playlist.m3u8
-ARTV,https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 AstroBlitarTV,https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8
 AvarTV,https://avr.host247.net/live/AvarTv/playlist.m3u8
 BanjarTV,https://banjartv.siar.us/banjartv/live/playlist.m3u8
@@ -5689,13 +5687,12 @@ OromarTV,https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 OromarTV+,https://stream.oromar.tv/hls/camriva/index.m3u8
 PalestineEdu,https://pbc.furrera.ps/PalestineEDU/index.m3u8
 PalmarTV,https://streamunoapp.com:3255/live/palmartvlive.m3u8
-PolarTV,https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
+PolarTV,https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
 PopularTVCantabria,https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8
 PopularTVMurcia,https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8
 PrarthanaLife,https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8
 PromarTV,https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 QatarTVTheHolyQuran,https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
-QuartoCanaleFlegreo,https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
 RadioFannJordanStudio,http://45.63.116.205/hls2/stream1.m3u8
 RadioPopularTV,https://tv.arkeo.cl:19360/8052/8052.m3u8
 RadioyTelevisionMarti,https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
@@ -5748,7 +5745,6 @@ KanalHovedstaden,http://khkbh.dk:8080/hls/livestream/index.m3u8
 KanalJadid,https://kjhls.wns.live/hls/stream.m3u8
 KanalS,https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 KanalV,https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
-KantipurTV,https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
 MTA4Africa,https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8
 MTA5Africa,https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8
 MuslimNetworkTV,https://afghantv.app/hls2/muslimnetwork/index.m3u8
@@ -5824,10 +5820,11 @@ TBNPacific,https://broadcast.tbnpacific.org.au:4430/stream/TBNPacificTV/playlist
 Telepacifico,http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
 TENCanal10,https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels/hn/tentv.m3u8
 TenarensesTV,https://edge.essastream.com/tenarensestvrd/playlist.m3u8
+TenerifePlusTV,https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 ThePetCollectiveAustralia,https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
-TNTLatinAmericaPacific,https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 ZeeTVAsiaPacific,https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
 🌐 国际频道,#genre#
+BBC,http://62.210.89.250:24696/?id=0c2b30ea875b79e6
 CNN,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 A2CNN,https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 ABCNewsLive,https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
@@ -5854,6 +5851,7 @@ BBCFood,https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
 BBCHome&Garden,https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
 BBCNewsNorthAmerica,http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 BBCNewsSouthAsia,https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+BBCNewsUK,https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 BBCOne,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 BBCTravel,https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 BBCTwo,https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
@@ -5862,6 +5860,7 @@ CNNenEspanol,https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.t
 CNNHeadlines,https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
 CNNInternational,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 CNNInternationalLatinAmerica,http://168.228.44.241:9997/play/a073/index.m3u8
+CNNInternationalMENA,http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 CNNInternationalNorthAmerica,https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 CNNNews18,https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 CNNOriginals,https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
@@ -5926,44 +5925,48 @@ TraceSports,https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 RTNews,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 RTEspañol,https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
 RTFrançais,https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
-Newsmax,http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 📰 新闻财经,#genre#
 上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 中国蓝新闻,http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
-云和新闻综合,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+云和新闻综合,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
 余姚新闻综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 兰溪新闻综合,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
 兵团五师双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
 南京新闻综合,http://8.138.7.223/tv/migu3.php?id=njxwzh
+哈尔滨新闻综合,http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
 哈尔滨资讯,http://stream.hrbtv.net/zxpd/sd/live.m3u8
 嘉兴新闻综合,http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
 固镇新闻,http://www.guzhenm.com:7001/hls/hd-live.m3u8
 太谷新闻综合,https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
 嵊州新闻综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 平湖新闻综合,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+平遥新闻综合,https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd
 庆元新闻综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
 开化新闻综合,http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
 张掖新闻综合,https://play.kankanlive.com/live/1720583434627241.m3u8
 文成新闻综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 新昌新闻综合,https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
-松潘新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8
+新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
 武义新闻综合,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 武进新闻,https://live.wjyanghu.com/live/CH1.m3u8
 永嘉新闻综合,http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
-浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
+浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 滦平新闻,http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+滨海新闻综合,http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 缙云新闻综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 舒兰新闻综合,http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 苍南新闻综合,https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
-苏州新闻综合,http://8.138.7.223/tv/migu3.php?id=szxwzh
+荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 萧山新闻综合,https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 衢江新闻综合,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
-诸暨新闻综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
+诸暨新闻综合,https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 象山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 辉南新闻综合,http://stream5.jlntv.cn/hn/sd/live.m3u8
 邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 金川新闻综合,http://139.203.180.9:90/live/zhxw.m3u8
+镇江新闻综合,http://cm-wshls.homecdn.com/live/2aa50.m3u8
+雅安新闻综合,https://play.yunxya.com/channellive/xinwen.m3u8
 龙泉新闻综合,http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 龙游新闻综合,http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
@@ -5979,7 +5982,6 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 第一财经,http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 武汉一台新闻综合,http://183.94.146.79:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd
-荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 汕尾新闻综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8
 云和新闻,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?
 余杭新闻,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed?
@@ -5991,7 +5993,7 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 普陀新闻综合,http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 海宁新闻综合,http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
 温州新闻综合,https://ali-xwl.cztv.com/live/wenzhouds.m3u8
-湖州新闻综合,http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=
+湖州新闻综合,https://ali-xwl.cztv.com/live/huzhouds.m3u8
 绍兴新闻综合,https://ali-xwl.cztv.com/live/shaoxingds.m3u8
 舟山新闻综合,https://ali-xwl.cztv.com/live/zhoushands.m3u8
 苍南新闻,http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?
@@ -6011,7 +6013,7 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 无锡新闻综合,http://8.138.7.223/tv/dl/jstv.php?id=wx1
 武进新闻频道,https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd
 淮安新闻综合,http://8.138.7.223/tv/migu3.php?id=haxwzh
-滨海新闻综合,http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
+苏州新闻综合,http://8.138.7.223/tv/migu3.php?id=szxwzh
 靖江新闻综合,http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8?zjiangsd
 亳州新闻,http://zbbf2.ahbztv.com/live/416.m3u8
 六安新闻综合,http://ls.qingting.fm/live/267.m3u8
@@ -6023,19 +6025,15 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 三明新闻综合,http://ls.qingting.fm/live/4885.m3u8
 德化新闻综合,https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
 天水新闻综合,https://play.kankanlive.com/live/1728531085307199.m3u8
-平凉新闻综合,https://play.kankanlive.com/live/1694661314645984.m3u8
-武威新闻,https://play.kankanlive.com/live/1693539781636986.m3u8
-渭源新闻,http://pili-live-hls.hfmt.net/gntv/mqtv.m3u8?gansu
-舟曲新闻,http://pili-live-hls.hfmt.net/gntv/zqtv.m3u8?zgand
 🧸 儿童频道,#genre#
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 靖天卡通台,http://4gtv.cnlive.club/channel/3ed78a45/index.m3u8?q=1782639885837
-靖洋卡通台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=3
 动漫•1「解说」,http://tv.zimtv.cn/tv/player/api/huya.php?id=19757963
+CN卡通,http://62.210.89.250:24696/?id=e7c471b27e6016b3
 中华小当家,http://61.221.215.25:8800/hls/40/index.m3u8
 优漫卡通,http://204.12.221.218:8181/3m1080p/ymkt.m3u8
 动漫秀场,http://dassby.qqff.top:99/live/动漫秀场/index.m3u8
-卡酷少儿,http://8.138.7.223/tv/bj.php?id=0008
+卡酷少儿,http://192.151.150.154/live/btvkk.m3u8
 哈哈炫动,http://107.150.60.122/live/xdkthd.m3u8
 嘉佳卡通,http://173.208.212.130:8181/720p/gdjjkt.m3u8
 新动漫,http://110.40.170.5:8890/diai/live_iptv.php?id=77&token=sfjfd78tfk
@@ -6043,7 +6041,7 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 海南少儿,http://123.207.224.130:123/hainan/hainan.php?id=sepd
 猫和老鼠,https://lbds.us.ci/11352879
 金鹰卡通,http://183.11.239.36:808/hls/69/index.m3u8
-龙华卡通,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=3
+龙华卡通,http://62.210.89.250:24696/?id=c440486105dc4688
 深圳少儿,http://107.150.60.122/live/gdszse.m3u8
 山东少儿,http://58.57.40.22:9901/tsfile/live/1024_1.m3u8
 南京少儿,http://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8
@@ -6098,11 +6096,12 @@ BobEsponjaPantalonesCuadrados,https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 Bobl'eponge,https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
 Boing,https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 Boom,https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
-Boomerang,http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+Boomerang,http://41.205.93.154/BOOMERANG/index.m3u8
 BotflixKids,https://hls.botflix.tv/kids/index.m3u8
 BratTV,https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
 Bravo!KidsTV,https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 BRTVKakuChildrensChannel,http://221.120.140.115:8000/play/a01f
+Caillou,https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 CampSpoopy,https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
 CanalJ,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
 Carousel,https://stream.russian-tv.com/stream?channel=karusel
@@ -6110,7 +6109,6 @@ Carousel+4,http://185.37.150.46/Karusel/index.m3u8
 CartoonCartoons,https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 CartoonClassics,https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8
 CartoonNetwork,https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-CartoonNetworkHDEast,https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 CartoonNetworkWest,http://212.5.144.156:8080/cartoon/index.m3u8
 CartoonNetworkArabic,http://149.100.11.252:8000/play/a056/index.m3u8
 Animation;Kids,#genre#
@@ -6133,42 +6131,45 @@ Chithiram,https://cdn.pishow.tv/ott/live/1243/master.m3u8
 万荣综合,http://60.222.246.220:19433/hls1.m3u8
 乐至综合,http://175.155.106.72:89/live1/live1.m3u8?zsicd
 九台综合,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
-云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8
+云霄综合,https://live.zzyxxw.com:2443/live/xwzh.m3u8
+井研综合,http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 任丘综合,https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
 余姚综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?
 余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
+名山综合,https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 哈尔滨娱乐,https://stream.hrbtv.net/ylpd/sd/live.m3u8
 嘉峪关综合,http://play.kankanlive.com/live/1720583434627241.m3u8
 天祝综合,https://play.kankanlive.com/live/1656487214793905.m3u8
+定襄综合,http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd
 嵊泗综合,http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
 平泉综合,https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 广州综合,http://cdn5.163189.xyz/163189/gzxw
-庆元综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?
+庆元综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
 德惠综合,http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
 怀仁综合,https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8
 文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 来宾综合,http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
-松阳综合,http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+松阳综合,http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?
 汪清综合,http://stream5.jlntv.cn/wq/sd/live.m3u8
-洞头综合,http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?
+洞头综合,http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
 清河经济综艺,https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
-湖州文化娱乐,http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
 甘南县综合,https://stream.hrbtv.net/zxpd/sd/live.m3u8
 白银综合,http://play.kankanlive.com/live/1720408089419110.m3u8
 祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
 缙云综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
+荥经综合,https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+萧山综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 西峰综合,https://play.kankanlive.com/live/1683944827526991.m3u8
 遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
 邢台综合,http://8.138.7.223/tv/heb.php?id=0501
 铜梁综合,http://183.64.174.171:40123/ch1.m3u8?zzhongqd
-龙游生活娱乐,http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed
+龙游生活娱乐,https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 八大娱乐台,http://iptv12k.com:35461/live/8032022060101/452381/1281.m3u8
 八大戏剧台,http://61.221.215.25:8800/hls/39/index.m3u8
 八大综合台,http://61.221.215.25:8800/hls/56/index.m3u8
-八大综艺台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=3
 三立综合台,http://4gtv.cnlive.club/channel/45c7d3e3/index.m3u8?q=1782639885837
 中天娱乐台,http://iptv12k.com:35461/live/8032022060101/452381/1277.m3u8
 中天综合台,http://31.43.191.125:8080/restream/restream/34898
@@ -6178,18 +6179,25 @@ Chithiram,https://cdn.pishow.tv/ott/live/1243/master.m3u8
 靖天综合台,http://4gtv.cnlive.club/channel/3f6ecb92/index.m3u8?q=1782639885837
 靖洋戏剧台,http://4gtv.cnlive.club/channel/48117ce7/index.m3u8?q=1782639885837
 龙华戏剧,http://cdn5.163189.xyz/163189/lhxj
-倚天屠龙记,https://lbds.us.ci/23734246
+庆余年,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352960
+士兵突击,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342430
+射雕英雄传,http://tv.zimtv.cn/tv/player/api/huya.php?id=23824164
+神雕侠侣,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352964
+倚天屠龙记,http://tv.zimtv.cn/tv/player/api/huya.php?id=23734246
 天龙八部,https://txmov2.a.kwimgs.com/upic/2021/02/26/11/BMjAyMTAyMjYxMTAwNTBfNDAzMDAxOTlfNDUwNDcyNzM5MTRfMF8z_b_B75ed716649c36f65fc2354f75dba47a5.mp4
 笑傲江湖,https://alimov2.a.kwimgs.com/upic/2023/03/07/20/BMjAyMzAzMDcyMDMyNDdfNjE2NzgxMTQwXzk3NzEzNDY4NjgxXzBfMw==_b_B75baa98fedb7da382eb4a29e5f7df2bf.mp4
-寻秦记,https://lbds.us.ci/29465848
+鹿鼎记,http://tv.zimtv.cn/tv/player/api/huya.php?id=23865080
+寻秦记,http://tv.zimtv.cn/tv/player/api/huya.php?id=23864973
 封神榜,https://lbds.us.ci/29465849
 父母爱情,http://173.208.234.146/live/lbfumuaiqing.m3u8
 三国演义,http://173.208.234.146/live/vlsgyy.m3u8
 雍正王朝,http://173.208.234.146/live/lbyongzhengwc.m3u8
+陈情令,http://tv.zimtv.cn/tv/player/api/huya.php?id=29465862
 上海滩,https://txmov2.a.kwimgs.com/upic/2021/02/22/22/BMjAyMTAyMjIyMjU2NDFfMTI0MzE0NjMyOF80NDg1MDgzMTY5NF8yXzM=_b_B35aa4e9376173041991a9a379ff4ac56.mp4
-大时代,https://lbds.us.ci/23865161
-陀枪师姐,https://lbds.us.ci/29465857
+大时代,http://tv.zimtv.cn/tv/player/api/huya.php?id=23865161
+陀枪师姐,http://tv.zimtv.cn/tv/player/api/huya.php?id=23860039
 武林外传,http://173.208.234.146/live/lbwlwz.m3u8
+我的前半生,https://yg.ygbox.de5.net/huya.php?id=11352916
 康熙王朝,http://173.208.234.146/live/lbkangxiwc.m3u8
 爱情公寓,http://173.208.234.146/live/vlaqgy.m3u8
 七彩戏剧,http://8.138.7.223/tv/migu3.php?id=qcxj
@@ -6199,13 +6207,11 @@ Chithiram,https://cdn.pishow.tv/ott/live/1243/master.m3u8
 深圳电视剧频道,http://183.11.239.36:808/hls/141/index.m3u8
 上虞综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?
 杭州综合,http://live.xmcdn.com/live/1845/64.m3u8
-萧山综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 青州综合,http://1.94.31.214/php/qilu.php?id=wfqzzh
 南通崇川综合,http://110.40.170.5:8890/diai/live_iptv.php?id=64&token=sfjfd78tfk
 歙县综合,https://ahlive.ahwanyun.cn/live/09c5ad9fdb8a44fbaf152b03f8402589/hls.m3u8
 大宁综合,http://live.daningtv.com/aac_dngb/playlist.m3u8
-定襄综合,http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd
-汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
+汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8
 长子综合,https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
 阳曲综合,https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8?zshanxd
 荣昌综合,http://183.64.181.25:40023/rongchang01.m3u8
@@ -6221,19 +6227,11 @@ Chithiram,https://cdn.pishow.tv/ott/live/1243/master.m3u8
 碌曲综合,http://pili-live-hls.hfmt.net/gntv/lqtv.m3u8?zgand
 秦安综合,https://play.kankanlive.com/live/1680577080200944.m3u8
 西和综合,https://play.kankanlive.com/live/1626051451895935.m3u8?zgand
-通渭综合,https://play.kankanlive.com/live/1661761962676984.m3u8
-酒泉综合,https://play.kankanlive.com/live/1702033926169975.m3u8
-金川综合,https://play.kankanlive.com/live/1625041962958919.m3u8?zgand
-靖远综合,http://play.kankanlive.com/live/1692005762394912.m3u8
-凌云综合,https://lives.myun.tv/live/lnp683z5.m3u8
-南宁影娱乐,http://hls.nntv.cn/nnlive/NNTV_VOD_A.m3u8?zguangxd
-田东综合,http://pulls.myun.tv/live/0dkp33j5.m3u8
-那坡综合,https://rtmp.gdlive.gdmain.com/live/ljkp2890.m3u8
 ⚽ 体育频道,#genre#
 风云足球,http://192.151.150.154/live/fyzq.m3u8
 高尔夫网球,http://104.152.209.49:8181/720p/gefwq.m3u8
 纬来体育台,http://8.138.7.223/【公众号：榴芒电视】/wlty.m3u8
-电影_赛车,https://lbds.us.ci/11279247
+电影_赛车,http://tv.zimtv.cn/tv/player/api/huya.php?id=11279247
 五星体育,http://198.204.228.26/live/wxtyhd.m3u8
 劲爆体育,http://8.138.7.223/tv/migu3.php?id=jbty
 睛彩竞技,http://206.187.210.30/sf/yt.php?l=1&type=play&id=jcjj
@@ -6311,7 +6309,6 @@ BigTenNetwork,http://23.237.104.106:8080/USA_BTN/index.m3u8
 BrondbyTV,https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
 CBSSportsGolazoNetwork,https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 CBSSportsHQ,https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
-CDNDeportes,https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
 ClaroSports,http://45.171.64.30:6060/play/a00w/index.m3u8
 ColimdoTV,https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 CricketGold,https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
@@ -6330,6 +6327,7 @@ ElCanaldelFutbol,http://186.33.57.100:8000/play/a2bk/index.m3u8
 EntelGol+,http://186.33.57.100:8000/play/a2il/index.m3u8
 Equidia,https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
 ESPN2,http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+ESPN2LatinAmericaColombia,http://38.211.118.56:50002/play/a0fa/index.m3u8
 📺 纪录片,#genre#
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 发现之旅,http://8.138.7.223/tv/migu3.php?id=fxzl
@@ -6444,8 +6442,6 @@ CCTV4K真,http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
 美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 ASTROAOD,http://cdn9.163189.xyz/smt1.1.php?id=Aodhd
-🇪🇸 西班牙,#genre#
-Canal7TeleValencia,https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
 🇮🇹 意大利,#genre#
 3CatCameresdeltemps,https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
 3CatPlatsbruts,https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
@@ -6466,6 +6462,7 @@ DaNangTV2,https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chu
 DerryTV23,https://livestream.telvue.com/derrynh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 DLTV2,https://cdn-live.dltv.ac.th/dltv02.m3u8
 ETV2,https://sb.err.ee/live/etv2.m3u8
+FarosTV2,https://s1.cystream.net/live/faros2/playlist.m3u8
 FavoritTV2,http://91.235.165.117:8002/play/a00o/index.m3u8
 HTV2HoustonTelevision,https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-b/playlist.m3u8
 ImamHusseinTV2,http://ar.imamhossaintv.com/live/ih2.m3u8
@@ -6480,6 +6477,7 @@ RioniTV2,https://video.rionitv.com/hls/live2/rioni2.m3u8
 RTH-TV2Gospel,https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8
 RTV2,http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
 RTV21,https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8
+SCTV2,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
 SFGovTV2,https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_050/playlist.m3u8
 SuperTV2" tvg-logo="https://i.imgur.com/JCu1u2v.png" group-title="🇳🇴 北欧",likeGecko)Chrome/130.0.0.0Safari/537.36"group-title="Undefined",SuperTV2,http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
 TV2,https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
@@ -6579,8 +6577,10 @@ AgapeTV,https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
 AghapyTV,https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 AgroTV,https://restr2.bgtv.bg/agro/hls/agro.m3u8
 AgroTVMoldova,https://live.agrotv.md/hls/agrotv/index.m3u8
+AgroCanal,http://186.219.52.187/agro_canal/index.m3u8
 AhlouSunnahTV,https://tv.sunnahmediagroupe.com/index.m3u8
 AhlulbaytTV,https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
+AICTV,http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
 AigaioTV,https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
 AiredeSantaFe,https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 AISTTV,http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
@@ -6593,8 +6593,6 @@ AKCTV,https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8
 AKCTVMeettheBreeds,https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8
 AksuTV,https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 AKTV,https://akativi.siar.us/live/akativi.m3u8
-AlArabiyaBusiness,https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
-AlHayatTV,https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 🌐 国际新闻,#genre#
 2GB,https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
 3AW,https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
@@ -6605,7 +6603,6 @@ AlHayatTV,https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream
 9PlusNews,https://stream.ottlive.co.in/9plusnews/index.m3u8
 10TV,https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 13SiamThai,https://live.x2.co.th/live/13livetv-th.m3u8
-24/7CanaldeNoticias,https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 24Horas,http://186.33.57.100:8000/play/a2sy/index.m3u8
 24HorasCatalunya,https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
 24Kanal,https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
@@ -6684,7 +6681,6 @@ AlalamNewsChannelSyria,http://live2.alalam.ir/alalam.m3u8
 Alarabiya,https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 AlephNews,https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
 AlertTV,https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
-AlghadeerTV,https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
 AlhaqeqaAldawlia,https://ghaasiflu.online/alhqeqa/index.m3u8
 AlikhbariaSyria,http://185.9.2.18/chid_423/index.m3u8
 AlmahriahTV,https://starmenajo.com/hls/almahriah/index.m3u8
@@ -6696,6 +6692,8 @@ AmuTV,https://jmc-live.ercdn.net/amutv/amutv.m3u8
 AMXNoticias,https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
 AnandaBarta,https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 ANBNews,https://stream.ottlive.co.in/anb/index.m3u8
+AnjaliTV,https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
+Antena3Constanta,https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8
 🌐 宗教广播,#genre#
 3ABNCanada,https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8
 3ABNEnglish,https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8
@@ -6710,24 +6708,23 @@ ANBNews,https://stream.ottlive.co.in/anb/index.m3u8
 上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 亳州农村,http://zbbf2.ahbztv.com/live/418.m3u8
 余姚姚江文化,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
-余杭未来E,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
+余杭未来E,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 南京教科,http://8.138.7.223/tv/migu3.php?id=njkj
 南国都市,http://r.jdshipin.com/nWaZO
+南宁都市生活,http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
 句容党建,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-句容生活,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 哈尔滨生活,http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 哈尔滨都市咨询,http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild
 平湖民生休闲,http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
 广安公共,http://live1.gatv.com.cn:85/live/GGPD.m3u8
 广德生活,https://live.gdtv.ah.cn/live/newsTV.m3u8
 延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
-开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
 敦化一套,http://stream8.jlntv.cn/dhtv/playlist.m3u8
 新昌生活,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 新沂生活,http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd
 普陀电视台,http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
-津南一套,http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
-湖州公共民生,http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+梨园,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 福州生活,http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 福建公共,https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 萧山生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
@@ -6758,18 +6755,19 @@ ANBNews,https://stream.ottlive.co.in/anb/index.m3u8
 纬来育乐台,http://zby.lskk.top/cdnlive.php?mode=play&id=74cc4c3b644c367a8b56dea754e67692&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 靖天日本台,http://4gtv.cnlive.club/channel/3f1816f7/index.m3u8?q=1782639885837
 靖天映画,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
-靖天欢乐台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=3
 靖天育乐台,http://4gtv.cnlive.club/channel/3f7d0a6e/index.m3u8?q=1782639885837
 龙华偶像,http://cdn5.163189.xyz/163189/lhox
 龙华洋片,http://cdn5.163189.xyz/163189/lhyp
 龙华经典,http://cdn5.163189.xyz/163189/lhjd
 周星驰,http://198.204.228.26/live/lbzxc.m3u8
 洪金宝,http://173.208.234.146/live/vlhjb.m3u8
+梁家辉,https://yg.ygbox.de5.net/huya.php?id=11342429
+许冠英,http://tv.zimtv.cn/tv/player/api/huya.php?id=11601972
 刘德华,http://173.208.234.146/live/vlldh.m3u8
 成龙,http://173.208.234.146/live/vlcl.m3u8
 王晶,https://yg.ygbox.de5.net/huya.php?id=11602058
 林正英,http://173.208.234.146/live/vllzy.m3u8
-甄子丹,https://yg.ygbox.de5.net/huya.php?id=11352935
+甄子丹,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352935
 游戏风云,http://8.138.7.223/tv/migu3.php?id=yxfy
 七龙珠「解说」,http://tv.zimtv.cn/tv/player/api/huya.php?id=25650806
 解说_大象放映室,http://tv.zimtv.cn/tv/player/api/huya.php?id=21277391
@@ -6781,7 +6779,6 @@ BBS佛教广播,http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w
 新加坡国际,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 朝鲜中央台,http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8
 泰国ASTVNews1,http://news1.live14.com/stream/news1_hi.m3u8
-梨园,http://dassby.qqff.top:99/live/梨园/index.m3u8
 上海教育,http://192.151.150.154/live/shjy.m3u8
 全纪实,http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0
 崇明电视台,https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617
@@ -6790,7 +6787,6 @@ BBS佛教广播,http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w
 生活时尚,http://38.75.136.137:98/gslb/dsdqpub/shsshd.m3u8?auth=testpub
 都市剧场,http://sagrad.org:8181/3m1080p/dsjchd.m3u8
 金鹰纪实,http://183.11.239.36:808/hls/171/index.m3u8
-湖北生活,http://107.150.60.122/live/hbty.m3u8
 汕尾文化生活,http://xhyx.gz.cn:1698/hls/61/index.m3u8
 YMG未来,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?
 上虞文化,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?
@@ -6800,10 +6796,12 @@ YMG未来,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?
 平湖民生,http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?
 开化公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?
 浙江生活,http://ali-xwl.cztv.com/live/channel03720Plxw.m3u8
-湖州公共,https://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
 青田电视,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed?
 中华美食,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHONGHUAMS/G_ZHONGHUAMS.m3u8
 山东教育,http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8
 山东文旅,http://58.57.40.22:9901/tsfile/live/1023_1.m3u8
 山东生活,http://58.57.40.22:9901/tsfile/live/1018_1.m3u8
 南京十八,http://8.138.7.223/tv/migu3.php?id=njsb
+句容党建频道,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8
+句容生活频道,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8
+徐州公共频道,http://stream3.huaihai.tv/xz4t/sd/live.m3u8
