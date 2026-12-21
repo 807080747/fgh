@@ -3629,6 +3629,146 @@ CHC影迷电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.94:8668
 内蒙古足球频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.65:8634
 环球奇观,http://node502.cqcqcq.run:4022/rtp/232.0.0.103:8636
 占位流,http://node502.cqcqcq.run:4022/rtp/232.0.0.220:9258
+BD | News,#genre#
+JAMUNA TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk31rjWisAJh5VMzPfequwb/ts
+JAMUNA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk89i__TTBSyXI3dH7FajPs/ts
+SOMOY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlli-Awb0YOJNsp7GIcLkNDj/ts
+INDEPENDENT,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmJbR-8LJa7BzH7d77oBbXe/ts
+EKATTOR TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk_OHf73B82_dpJs3HR_Rrz/ts
+CHANNEL 24 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmyCtIy4LYG1MSuqhgrd8DI/ts
+ATN NEWS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnr4rGZfd1QZjOjEIjA5g3G/ts
+NEWS 24 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmQFnkMM9x1VMcKFSN1zTUw/ts
+DBC NEWS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnqkO9O839XKbLn-QQRj21K/ts
+STAR NEWS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnVqfj1k_VrF_97thH0mpDa/ts
+BTV NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmupQ1VUqqaI5sOpYYOBe0y/ts
+BD | Bangla,#genre#
+ATN BANGLA HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllVPDLpHkdVLjRx--T1FXzw/ts
+CHANNEL I HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmQSOooEeNE0dGluxIcPIGe/ts
+EKUSHEY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmKWdeEkOb1RWKnHAer8CXy/ts
+NTV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnE6Ohl5pE2AD5DiEpKbUY9/ts
+RTV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllJptUKSX86TOPbi0fmEbkW/ts
+BOISHAKHAI TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln_6ldzIEt5CEFpcS3mavo_/ts
+BANGLA VISION HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk1asOh_YM-yWDUsWE5WAop/ts
+MY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll_RoK5Xl9T13C0BuzC011F/ts
+MOHONA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln-silDNfagGR71QxXCaeJR/ts
+MAASRANGA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlntyrzdprcdiPZn8OHjaLdg/ts
+CHANNEL 9 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnyqQ2UNRnb59r-nL5NLvyd/ts
+GAZI TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkw9m_0_wbDlUKjCHYXJTXX/ts
+ASIAN TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkK_LSJjdmPWT-OGSa8Q7Xf/ts
+DESH TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkBsC2mo6BJN8sUkYbvGPe6/ts
+SATV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm7tzzAtr7TcA_AyH-jOdRC/ts
+BIJOY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmoR5XQOjFwy4V51M8TuW5s/ts
+DEEPTO TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkWWWg8cTls_mNhHDIX1pQV/ts
+NAGORIK TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkXLNE-M1-FUhsKNGLUGLGD/ts
+DURONTO TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkYVugkcrbcUUzgPzva3Gcc/ts
+ANANDA TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkIKbyGINx6Y5FZkA4pcFq_/ts
+NEXUS TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllctLqP8HhB8nZ1-bWWMCBT/ts
+EKHON TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmx0gdarSvRbByr5JEODoCe/ts
+GLOBAL TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln-RTD54DJHWOTc7hr1iU1x/ts
+MOVIE BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllh1CpPuXEww1hVWtVH4ySK/ts
+BANGLA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnTsj4BnUDH1I1XvTD_R1yv/ts
+IND | Kolkata,#genre#
+STAR JALSHA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmkjm4zH9jU-nu4bp7lytMM/ts
+JALSHA MOVIES SD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnFHCKuvX6jvxJJsEfvK9gL/ts
+ZEE BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlku9yPMgrzCw3lmuxQ_tcsj/ts
+ZEE BANGLA HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmGwFedLgejKRhSqajprfmE/ts
+ZEE BANGLA SONAR,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnypJ27QPxX4AVv11OFNZTx/ts
+COLORS BANGLA HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln7TrJM2yqU9Jqh9c3ETxCN/ts
+COLORS BANGLA CINEMA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmv3O0lLmuR0uoV4T76XdwX/ts
+IN: ENTER 10 BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkbvWNs3lJZPP5xd_lLzjc8/ts
+SONY AATH*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln9-m4DkqWFl-1AJR4ILKtj/ts
+RUPOSHI BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlly-GOpzRGq6r69f61TbnaV/ts
+AAKASH AATH,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllMs5yjjUMCQRZ0aOdXqzAF/ts
+SANGEET BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllHRFY85RcXkXGTxS9hCkMK/ts
+DD BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmN7CAgf2Lr2zsa3xr-qGZv/ts
+NEWS 18 BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkmgKQsaLAku21uJhZOPFRs/ts
+ABP ANANDA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllrRdC8Mln3Lgemeyfm2KGW/ts
+BANGLA JAGO,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkQGewMOZm_TP-zm9LX8yX1/ts
+ZEE 24 GHANTA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnFIzrNurGyAVCh8tH7OCOU/ts
+Sports | Asian,#genre#
+IN: -HINDI- STAR SPORTS 1 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnU5I-eCf9p4gaA7mOvpthg/ts
+IN: STAR SPORTS 1  HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk7c53NMbZd0pVmSloYoTw6/ts
+IN: STAR SPORTS SELECT 1 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll-HFEJE5m655iymnrTs94b/ts
+IN: STAR SPORTS 3,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmcQUBqTvdd-sa4qmmG9G_L/ts
+BD: T SPORTS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnCYCm7FIFguwzYx9VE7BE2/ts
+BD: T SPORTS HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkaTtAoN3nGua5Qz5sOL8fI/ts
+IN: SONY SPORTS TEN 1 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll3n0BSmi4FhWc2_tC9GPzW/ts
+IN: SONY SPORTS TEN 2 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmvTXP99fLSqwrDjzHmVDzY/ts
+IN: SONY SPORTS TEN 3 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk3PpQSYNAZ31rah61owakh/ts
+IN: EUROSPORT HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllN0kkP4DoV7_Dsht2rUfLE/ts
+IN: DD SPORTS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmXo63aWUTNSbBQLa04-Z63/ts
+PK: GEO SUPER,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm9zT5hpMvLB5JUqYlXFJY8/ts
+PK: PTV SPORTS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkA2Y_1XSHFRR9ph2FerNrn/ts
+Sports | Global,#genre#
+US: SKY SPORTS CRICKET,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllyHx8DFN5g4AElnZbMrh9f/ts
+Info & Documentaries,#genre#
+ANIMAL PLANET HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmAhtybxftWbV1hsAk7LLsn/ts
+DISCOVERY BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln3K4kmYzMl9kut3PjkNE2k/ts
+DISCOVERY HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllC6XBP70Eqyq1Rt_LBSzss/ts
+NAT GEO WILD HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln2TAf605kX76GfYftIBGUY/ts
+TRAVEL XP HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkpnaa2UdINedXgFLIbcSou/ts
+IND | Movies,#genre#
+SONY MAX HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm4MBejsG13fb1SGAGGPz6-/ts
+STAR GOLD HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlljg150PocRS1I1l5GsvmbW/ts
+STAR GOLD 2,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllxKwpzGnGOcAtFCh29cE2p/ts
+STAR GOLD ROMANCE,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnvxayo1IG4YbYyCTsZh6Fl/ts
+COLORS CINEPLEX HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnw4fyDcvy01VGfnIi7rq2c/ts
+COLORS CINEPLEX SUPERHIT,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllfUs7-AhKpd_we25qDwy_A/ts
+ZEE CINEMA HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlleUv_2B1-GrxCut63idCQ9/ts
+IND | Entertainment,#genre#
+Hindi Big Boss 24X7 2026,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkocNFll2HetSMx22wN4tFY/ts
+STAR PLUS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkn8s3JagCeYbRp8rPXJhSE/ts
+STAR PLUS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllc-M_JuXlf1WUl0hkMwxVk/ts
+SONY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnb-wqgL2IKD0nPgEBFQ9Wq/ts
+ZEE TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmLh_9qfVxowXVKbgm0kKua/ts
+COLORS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk7Y7o38eotTwmsQfnguuwH/ts
+&TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmHO8rxVrkCxB0C8rI0oe4D/ts
+DD NATIONAL,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllCq9O_HWtIj9ClNAjInSS2/ts
+DANGAL TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllHPS21uj0T3NGfj9RHFpW5/ts
+DANGAL 2,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln6lXrSXRMri5wngmUoVv35/ts
+Manoranjan Grand,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmW2YvXN97eVnHkEKDRjPT_/ts
+Manoranjan Movies,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln0sP6SMTiEpba84rFxxSSY/ts
+fl_lossy,q_auto,w_384,h_216/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-763-j5m2mbjk-v2/imageContent-763-j5m2mbjk-m2.png",Anjan,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnr1Kb56Q58H477kWMZIYBl/ts
+CANADA ONE,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkwnvfYHiI_SlVB7kjsqBKB/ts
+ABP NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnBaoirb4sKUJkS5UhOWW1L/ts
+DD NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmhB2cse5ExNCfjjacY8L2i/ts
+IND | Music,#genre#
+9XM,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkW5CwVJG7HYYXj4xM1yzgx/ts
+9X JALWA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmsPsw-zDsbFmNKhswkZdyV/ts
+EPIC MUSIC,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm4MMVS35RjPy51LhmG3Oyf/ts
+MTV HD +,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkuzy1rWYuNLW-yxPsSs5K3/ts
+ZOOM,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk4mnZmM0zU1TIUTHyTnt_R/ts
+MUSIC INDIA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmCnNrOjagAG-q4z_PiNnKd/ts
+PK:  JOO MUSIC,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkePNushma5XVnsbUZFGER-/ts
+Kids | Asian,#genre#
+NICK BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllIc-FB_k6Y_fD67f9JkWci/ts
+Disney hindi,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmJcngKgasdgB8UhLTDbQpU/ts
+NICK JR,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln6ZDoZEmUC9rM5dbA83m7S/ts
+DISNEY JUNIOR,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnbFe-Id0ndJKoqDKbyw163/ts
+Hollywood Movies,#genre#
+STAR MOVIES HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnd-i7lVvsYjYFtYmkGy_0l/ts
+SONY PIX HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllhRwEM6-et0cu0uSI6YUKe/ts
+DMAX,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmDwAMXc7OTA_YneR3MLK1n/ts
+NEWS | International,#genre#
+AL JAZEERA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkysRTsYNTNTTpF4TBi0rXP/ts
+US: SKY NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmirIsl-fPGnCQgYK3JcH7g/ts
+US: FOX  NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnkyITB0jHrfX_rNomsKFeL/ts
+ABC NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll_wz4BZioZVXnT2k0kL9UO/ts
+AAJ TAK HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkNtwLUgbFyr_qJ5Fe6lUu4/ts
+NDTV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm9Ma0wukRp72xd5A7_BWIc/ts
+GOOD NEWS TODAY,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmKgggfwKgyiOHzBGmhMXDY/ts
+IND: ZEE BUSINESS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnvSWxlWEYf5XOnBbdAy5_R/ts
+Islamic,#genre#
+MAKKAH LIVE,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkr3ODeXnzifHVKwqCZXj3C/ts
+MADANI TV BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmV7WIQbfO77e3tnVJvto3O/ts
+EPIC,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkVVNcUtETqzEVLE0iN14Iz/ts
+Music,#genre#
+TRACE URBAN,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnYNdaVRDEwUyLatmd4rJgC/ts
+TRACE LATINA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllh0woSaI6GETV_IRYB4Mx_/ts
+ARIRANG TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllJv7d5EFEnLBkmhAUFdokt/ts
+IND: WION,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllfeQSVZmYZgyVYaoWyL2oI/ts
+REPUBLIC BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmUSOTADWS_ipHcde2ejcTV/ts
+DEEN TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllCxW0DnM1GT6vb2Fdz2hqZ/ts
 央视,#genre#
 CCTV1综合,http://82.157.146.229:8900/play/608807420
 CCTV2财经,http://82.157.146.229:8900/play/631780532
