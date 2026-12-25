@@ -3929,146 +3929,125 @@ CHC影迷电影,http://node502.cqcqcq.run:4022/rtp/232.0.0.94:8668
 内蒙古足球频道,http://node502.cqcqcq.run:4022/rtp/232.0.0.65:8634
 环球奇观,http://node502.cqcqcq.run:4022/rtp/232.0.0.103:8636
 占位流,http://node502.cqcqcq.run:4022/rtp/232.0.0.220:9258
-BD | News,#genre#
-JAMUNA TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk31rjWisAJh5VMzPfequwb/ts
-JAMUNA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk89i__TTBSyXI3dH7FajPs/ts
-SOMOY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlli-Awb0YOJNsp7GIcLkNDj/ts
-INDEPENDENT,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmJbR-8LJa7BzH7d77oBbXe/ts
-EKATTOR TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk_OHf73B82_dpJs3HR_Rrz/ts
-CHANNEL 24 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmyCtIy4LYG1MSuqhgrd8DI/ts
-ATN NEWS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnr4rGZfd1QZjOjEIjA5g3G/ts
-NEWS 24 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmQFnkMM9x1VMcKFSN1zTUw/ts
-DBC NEWS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnqkO9O839XKbLn-QQRj21K/ts
-STAR NEWS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnVqfj1k_VrF_97thH0mpDa/ts
-BTV NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmupQ1VUqqaI5sOpYYOBe0y/ts
-BD | Bangla,#genre#
-ATN BANGLA HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllVPDLpHkdVLjRx--T1FXzw/ts
-CHANNEL I HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmQSOooEeNE0dGluxIcPIGe/ts
-EKUSHEY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmKWdeEkOb1RWKnHAer8CXy/ts
-NTV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnE6Ohl5pE2AD5DiEpKbUY9/ts
-RTV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllJptUKSX86TOPbi0fmEbkW/ts
-BOISHAKHAI TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln_6ldzIEt5CEFpcS3mavo_/ts
-BANGLA VISION HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk1asOh_YM-yWDUsWE5WAop/ts
-MY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll_RoK5Xl9T13C0BuzC011F/ts
-MOHONA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln-silDNfagGR71QxXCaeJR/ts
-MAASRANGA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlntyrzdprcdiPZn8OHjaLdg/ts
-CHANNEL 9 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnyqQ2UNRnb59r-nL5NLvyd/ts
-GAZI TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkw9m_0_wbDlUKjCHYXJTXX/ts
-ASIAN TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkK_LSJjdmPWT-OGSa8Q7Xf/ts
-DESH TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkBsC2mo6BJN8sUkYbvGPe6/ts
-SATV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm7tzzAtr7TcA_AyH-jOdRC/ts
-BIJOY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmoR5XQOjFwy4V51M8TuW5s/ts
-DEEPTO TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkWWWg8cTls_mNhHDIX1pQV/ts
-NAGORIK TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkXLNE-M1-FUhsKNGLUGLGD/ts
-DURONTO TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkYVugkcrbcUUzgPzva3Gcc/ts
-ANANDA TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkIKbyGINx6Y5FZkA4pcFq_/ts
-NEXUS TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllctLqP8HhB8nZ1-bWWMCBT/ts
-EKHON TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmx0gdarSvRbByr5JEODoCe/ts
-GLOBAL TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln-RTD54DJHWOTc7hr1iU1x/ts
-MOVIE BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllh1CpPuXEww1hVWtVH4ySK/ts
-BANGLA TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnTsj4BnUDH1I1XvTD_R1yv/ts
-IND | Kolkata,#genre#
-STAR JALSHA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmkjm4zH9jU-nu4bp7lytMM/ts
-JALSHA MOVIES SD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnFHCKuvX6jvxJJsEfvK9gL/ts
-ZEE BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlku9yPMgrzCw3lmuxQ_tcsj/ts
-ZEE BANGLA HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmGwFedLgejKRhSqajprfmE/ts
-ZEE BANGLA SONAR,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnypJ27QPxX4AVv11OFNZTx/ts
-COLORS BANGLA HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln7TrJM2yqU9Jqh9c3ETxCN/ts
-COLORS BANGLA CINEMA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmv3O0lLmuR0uoV4T76XdwX/ts
-IN: ENTER 10 BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkbvWNs3lJZPP5xd_lLzjc8/ts
-SONY AATH*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln9-m4DkqWFl-1AJR4ILKtj/ts
-RUPOSHI BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlly-GOpzRGq6r69f61TbnaV/ts
-AAKASH AATH,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllMs5yjjUMCQRZ0aOdXqzAF/ts
-SANGEET BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllHRFY85RcXkXGTxS9hCkMK/ts
-DD BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmN7CAgf2Lr2zsa3xr-qGZv/ts
-NEWS 18 BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkmgKQsaLAku21uJhZOPFRs/ts
-ABP ANANDA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllrRdC8Mln3Lgemeyfm2KGW/ts
-BANGLA JAGO,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkQGewMOZm_TP-zm9LX8yX1/ts
-ZEE 24 GHANTA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnFIzrNurGyAVCh8tH7OCOU/ts
-Sports | Asian,#genre#
-IN: -HINDI- STAR SPORTS 1 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnU5I-eCf9p4gaA7mOvpthg/ts
-IN: STAR SPORTS 1  HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk7c53NMbZd0pVmSloYoTw6/ts
-IN: STAR SPORTS SELECT 1 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll-HFEJE5m655iymnrTs94b/ts
-IN: STAR SPORTS 3,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmcQUBqTvdd-sa4qmmG9G_L/ts
-BD: T SPORTS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnCYCm7FIFguwzYx9VE7BE2/ts
-BD: T SPORTS HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkaTtAoN3nGua5Qz5sOL8fI/ts
-IN: SONY SPORTS TEN 1 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll3n0BSmi4FhWc2_tC9GPzW/ts
-IN: SONY SPORTS TEN 2 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmvTXP99fLSqwrDjzHmVDzY/ts
-IN: SONY SPORTS TEN 3 HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk3PpQSYNAZ31rah61owakh/ts
-IN: EUROSPORT HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllN0kkP4DoV7_Dsht2rUfLE/ts
-IN: DD SPORTS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmXo63aWUTNSbBQLa04-Z63/ts
-PK: GEO SUPER,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm9zT5hpMvLB5JUqYlXFJY8/ts
-PK: PTV SPORTS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkA2Y_1XSHFRR9ph2FerNrn/ts
-Sports | Global,#genre#
-US: SKY SPORTS CRICKET,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllyHx8DFN5g4AElnZbMrh9f/ts
-Info & Documentaries,#genre#
-ANIMAL PLANET HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmAhtybxftWbV1hsAk7LLsn/ts
-DISCOVERY BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln3K4kmYzMl9kut3PjkNE2k/ts
-DISCOVERY HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllC6XBP70Eqyq1Rt_LBSzss/ts
-NAT GEO WILD HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln2TAf605kX76GfYftIBGUY/ts
-TRAVEL XP HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkpnaa2UdINedXgFLIbcSou/ts
-IND | Movies,#genre#
-SONY MAX HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm4MBejsG13fb1SGAGGPz6-/ts
-STAR GOLD HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlljg150PocRS1I1l5GsvmbW/ts
-STAR GOLD 2,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllxKwpzGnGOcAtFCh29cE2p/ts
-STAR GOLD ROMANCE,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnvxayo1IG4YbYyCTsZh6Fl/ts
-COLORS CINEPLEX HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnw4fyDcvy01VGfnIi7rq2c/ts
-COLORS CINEPLEX SUPERHIT,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllfUs7-AhKpd_we25qDwy_A/ts
-ZEE CINEMA HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlleUv_2B1-GrxCut63idCQ9/ts
-IND | Entertainment,#genre#
-Hindi Big Boss 24X7 2026,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkocNFll2HetSMx22wN4tFY/ts
-STAR PLUS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkn8s3JagCeYbRp8rPXJhSE/ts
-STAR PLUS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllc-M_JuXlf1WUl0hkMwxVk/ts
-SONY TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnb-wqgL2IKD0nPgEBFQ9Wq/ts
-ZEE TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmLh_9qfVxowXVKbgm0kKua/ts
-COLORS HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk7Y7o38eotTwmsQfnguuwH/ts
-&TV HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmHO8rxVrkCxB0C8rI0oe4D/ts
-DD NATIONAL,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllCq9O_HWtIj9ClNAjInSS2/ts
-DANGAL TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllHPS21uj0T3NGfj9RHFpW5/ts
-DANGAL 2,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln6lXrSXRMri5wngmUoVv35/ts
-Manoranjan Grand,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmW2YvXN97eVnHkEKDRjPT_/ts
-Manoranjan Movies,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln0sP6SMTiEpba84rFxxSSY/ts
-fl_lossy,q_auto,w_384,h_216/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-763-j5m2mbjk-v2/imageContent-763-j5m2mbjk-m2.png",Anjan,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnr1Kb56Q58H477kWMZIYBl/ts
-CANADA ONE,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkwnvfYHiI_SlVB7kjsqBKB/ts
-ABP NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnBaoirb4sKUJkS5UhOWW1L/ts
-DD NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmhB2cse5ExNCfjjacY8L2i/ts
-IND | Music,#genre#
-9XM,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkW5CwVJG7HYYXj4xM1yzgx/ts
-9X JALWA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmsPsw-zDsbFmNKhswkZdyV/ts
-EPIC MUSIC,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm4MMVS35RjPy51LhmG3Oyf/ts
-MTV HD +,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkuzy1rWYuNLW-yxPsSs5K3/ts
-ZOOM,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlk4mnZmM0zU1TIUTHyTnt_R/ts
-MUSIC INDIA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmCnNrOjagAG-q4z_PiNnKd/ts
-PK:  JOO MUSIC,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkePNushma5XVnsbUZFGER-/ts
-Kids | Asian,#genre#
-NICK BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllIc-FB_k6Y_fD67f9JkWci/ts
-Disney hindi,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmJcngKgasdgB8UhLTDbQpU/ts
-NICK JR,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAln6ZDoZEmUC9rM5dbA83m7S/ts
-DISNEY JUNIOR,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnbFe-Id0ndJKoqDKbyw163/ts
-Hollywood Movies,#genre#
-STAR MOVIES HD*,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnd-i7lVvsYjYFtYmkGy_0l/ts
-SONY PIX HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllhRwEM6-et0cu0uSI6YUKe/ts
-DMAX,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmDwAMXc7OTA_YneR3MLK1n/ts
-NEWS | International,#genre#
-AL JAZEERA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkysRTsYNTNTTpF4TBi0rXP/ts
-US: SKY NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmirIsl-fPGnCQgYK3JcH7g/ts
-US: FOX  NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnkyITB0jHrfX_rNomsKFeL/ts
-ABC NEWS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAll_wz4BZioZVXnT2k0kL9UO/ts
-AAJ TAK HD,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkNtwLUgbFyr_qJ5Fe6lUu4/ts
-NDTV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlm9Ma0wukRp72xd5A7_BWIc/ts
-GOOD NEWS TODAY,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmKgggfwKgyiOHzBGmhMXDY/ts
-IND: ZEE BUSINESS,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnvSWxlWEYf5XOnBbdAy5_R/ts
-Islamic,#genre#
-MAKKAH LIVE,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkr3ODeXnzifHVKwqCZXj3C/ts
-MADANI TV BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmV7WIQbfO77e3tnVJvto3O/ts
-EPIC,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlkVVNcUtETqzEVLE0iN14Iz/ts
-Music,#genre#
-TRACE URBAN,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlnYNdaVRDEwUyLatmd4rJgC/ts
-TRACE LATINA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllh0woSaI6GETV_IRYB4Mx_/ts
-ARIRANG TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllJv7d5EFEnLBkmhAUFdokt/ts
-IND: WION,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllfeQSVZmYZgyVYaoWyL2oI/ts
-REPUBLIC BANGLA,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAlmUSOTADWS_ipHcde2ejcTV/ts
-DEEN TV,http://s.nvisionbd.com:80/play/0wKGkfN_HdCwDZdBaaaC7qb5oWEDC7p6IyrF_2hCAllCxW0DnM1GT6vb2Fdz2hqZ/ts
+IPCamLive - góry / narty,#genre#
+Snow,https://s46.ipcamlive.com/streams/2eu2demgxzjta3ysc/stream.m3u8
+Słowenia - Planina nad Vrhniko,https://s24.ipcamlive.com/streams/18pcf4zadxwrvs3aj/stream.m3u8
+USA - Royal Mountain,https://s157.ipcamlive.com/streams/9db0gjudqaqyz6nko/stream.m3u8
+Valaská Belá Homôlka - wyciąg,https://s168.ipcamlive.com/streams/a8mtjcgu3uyx7v2on/stream.m3u8
+IPCamLive - inne,#genre#
+Athens I65 and HWY72,https://s117.ipcamlive.com/streams/75g43orlyd6eepjvu/stream.m3u8
+Broadway Camera 2,https://s175.ipcamlive.com/streams/af1pt5ox8fqrxlh0e/stream.m3u8
+Cedar Cove Resort,https://s115.ipcamlive.com/streams/73aaykjdkruloqmjv/stream.m3u8
+Central,https://s42.ipcamlive.com/streams/2axw0yitof98crsbu/stream.m3u8
+Chorwacja - Kovacine,https://s21.ipcamlive.com/streams/15y8u91a6lwjfltie/stream.m3u8
+Church Camera,https://s74.ipcamlive.com/streams/4aycvy3crfo7u2xs8/stream.m3u8
+Decatur,https://s42.ipcamlive.com/streams/2a9mzb0itkq72k3nr/stream.m3u8
+Fasoula,https://s44.ipcamlive.com/streams/2chjnqey04kyhmrkd/stream.m3u8
+I360 Tower Camera North,https://s2.ipcamlive.com/streams/02y79kdev8vuzsh3o/stream.m3u8
+Kaiaponi Farm - Waikanae Surf Club,https://s128.ipcamlive.com/streams/80mit63aidhb0sor9/stream.m3u8
+Kite,https://s109.ipcamlive.com/streams/6dkkanz2rjpmvicf1/stream.m3u8
+Kootzcam,https://s135.ipcamlive.com/streams/87cmxdyjpdregheqf/stream.m3u8
+Laurelwood Golf - green,https://s73.ipcamlive.com/streams/49f2fkzdmiatb7bmg/stream.m3u8
+Public IPCamLive camera,https://s63.ipcamlive.com/streams/3fvvqowd3gp1b48cf/stream.m3u8
+Public IPCamLive camera,https://s32.ipcamlive.com/streams/20ggxxwcehwobfyld/stream.m3u8
+Public IPCamLive camera,https://s126.ipcamlive.com/streams/7ezwvsf3bq4lntuza/stream.m3u8
+Public IPCamLive page,https://s141.ipcamlive.com/streams/8dhjeahdtctzxky4f/stream.m3u8
+Public IPCamLive page,https://s125.ipcamlive.com/streams/7dpczv4coo8dluitn/stream.m3u8
+Public IPCamLive page,https://s81.ipcamlive.com/streams/51o9blwrhswdsndh0/stream.m3u8
+Public IPCamLive page,https://s154.ipcamlive.com/streams/9amuiqkn3lzgxba80/stream.m3u8
+RPOA Pool Cam,https://s125.ipcamlive.com/streams/7dyrlstvcguhp38vx/stream.m3u8
+SC Gym Camera,https://s53.ipcamlive.com/streams/35hypy7vkl5deupmg/stream.m3u8
+Solvalla - kamera toru,https://s76.ipcamlive.com/streams/4cbmtzzl35qhhkecp/stream.m3u8
+St Michael's Church,https://s172.ipcamlive.com/streams/aci82x6thrrqcnhdn/stream.m3u8
+Tulla Church,https://s176.ipcamlive.com/streams/b0r5f6mvojkjax07o/stream.m3u8
+Tórshavn,https://s46.ipcamlive.com/streams/2engdokffyo6k5ujj/stream.m3u8
+USA - Pine Grove Resort,https://s96.ipcamlive.com/streams/602zhxi6fsuprym8t/stream.m3u8
+Wells - Jetty Cam,https://s161.ipcamlive.com/streams/a1bp18oqs53j4ezfw/stream.m3u8
+West Topeka,https://s152.ipcamlive.com/streams/98leoqzhiulxcgzdg/stream.m3u8
+Włochy - Rimini,https://s166.ipcamlive.com/streams_storage/a6hsxtafovykggm9l/stream.m3u8
+IPCamLive - jezioro / rzeka,#genre#
+Botswana - Chobe River,https://s173.ipcamlive.com/streams/adqcc73egyxqvo5mo/stream.m3u8
+Rileys River Cam,https://s111.ipcamlive.com/streams/6ftm9cfj1lo3vydlz/stream.m3u8
+USA - Lost Lake Woods,https://s93.ipcamlive.com/streams/5d5ihznzu0xum6enc/stream.m3u8
+IPCamLive - lotnisko / aeroklub,#genre#
+Aero Club - Fuel Bowser North,https://s46.ipcamlive.com/streams/2e0kxsgncbdytv3pp/stream.m3u8
+IPCamLive - miasto / panorama,#genre#
+Astoria,https://s31.ipcamlive.com/streams/1fkzmecw9mgt38fjv/stream.m3u8
+City Hall Demo Cam 2,https://s36.ipcamlive.com/streams/24bkyopzdefgmq13n/stream.m3u8
+Downtown Bismarck,https://s106.ipcamlive.com/streams/6aceqjvby2a4sfe7p/stream.m3u8
+Hvar Panorama,https://s58.ipcamlive.com/streams/3atsxi1ib7ehlzmhz/stream.m3u8
+Laurelwood Golf - panorama,https://s73.ipcamlive.com/streams/49tomendzusjg35l1/stream.m3u8
+Piazza Bonefro,https://s169.ipcamlive.com/streams/a9saw1jqnkfceqm7m/stream.m3u8
+Piazza Umberto I - Petrella Tifernina,https://s154.ipcamlive.com/streams/9a1eqfxcuc9xmsukn/stream.m3u8
+Plaza Sierra Pambley,https://s160.ipcamlive.com/streams/a0fb9zokiwcoft10h/stream.m3u8
+Polska - Bolesławiec - panorama,https://s123.ipcamlive.com/streams_storage/2bvvus9ew20bliela/stream.m3u8
+PR Downtown Hwy 59 North,https://s152.ipcamlive.com/streams/98ftm4rlps85ekvyv/stream.m3u8
+PR Downtown Hwy 59 South,https://s69.ipcamlive.com/streams/45zf3kpahzrvxrua7/stream.m3u8
+Smokovac,https://s168.ipcamlive.com/streams/a8fsi5bkkny1ejczg/stream.m3u8
+Street Cam,https://s54.ipcamlive.com/streams/367dl1qmdikuqzxag/stream.m3u8
+Tisno - most,https://s21.ipcamlive.com/streams/15wowpknysx5ah8mu/stream.m3u8
+Totana - Plaza Constitución,https://s61.ipcamlive.com/streams/3da9mhn0vtrjfzpuc/stream.m3u8
+IPCamLive - morze / port / plaża,#genre#
+Anglia - Cotswold Airport,https://s110.ipcamlive.com/streams/6eswgl6edjrj4dvtb/stream.m3u8
+Anglia - Littlehampton Harbour North,https://s154.ipcamlive.com/streams/9alxsvzubphzakskr/stream.m3u8
+Australia - Darwin Harbour,https://s62.ipcamlive.com/streams/3eistsoye5n7ffwaj/stream.m3u8
+Beach Cam,https://s73.ipcamlive.com/streams/49n0mfqpehujseks4/stream.m3u8
+Brighton and Seacliff Yacht Club,https://s127.ipcamlive.com/streams/7f0kwdap6xghxynji/stream.m3u8
+CNB Beach,https://s33.ipcamlive.com/streams/21eig7qwthv5mgqoc/stream.m3u8
+Dock Cam,https://s172.ipcamlive.com/streams/acl14nhcxkyfpl6sv/stream.m3u8
+Emerald Grande Crab Island Destin Florida Cam,https://s30.ipcamlive.com/streams/1e2rwkmgytsjhqqye/stream.m3u8
+Hiszpania - Llafranc - plaża,https://s61.ipcamlive.com/streams/3dw9qtnho4mpgyxbw/stream.m3u8
+Hiszpania - Llafranc - port,https://s169.ipcamlive.com/streams/a9bumu7jw2fqy0n4l/stream.m3u8
+Hiszpania - Port Torredembarra,https://s169.ipcamlive.com/streams/a9m8gvimgdfn06dfu/stream.m3u8
+Lake Geneva Yacht Club,https://s47.ipcamlive.com/streams/2f7dqx0sjya9b8mva/stream.m3u8
+North Beach Kiten Atliman,https://s25.ipcamlive.com/streams/19jaae3evqcwjl2nm/stream.m3u8
+Ottens Harbor,https://s165.ipcamlive.com/streams/a5weboirsfqxnj7m8/stream.m3u8
+Piercestown Murrintown Church,https://s176.ipcamlive.com/streams/b0mmwrc7kxlj68oai/stream.m3u8
+RPA - Ladysmith Airport,https://s173.ipcamlive.com/streams/adcjm5zarukmbepdg/stream.m3u8
+Sea Club Hadera,https://s122.ipcamlive.com/streams/7a0mnwitav6zyzgtb/stream.m3u8
+The Landing at the Boathouse - Myrtle Beach,https://s161.ipcamlive.com/streams/a1rljauvgybxuae12/stream.m3u8
+USA - 5th Avenue Beach,https://s158.ipcamlive.com/streams/9eg7upaw0lfm16uhs/stream.m3u8
+USA - Bay Head Yacht Club,https://s158.ipcamlive.com/streams/9ee9vmo2u80ahdp6q/stream.m3u8
+USA - Sandpiper Cove Beach,https://s141.ipcamlive.com/streams_storage/8d6jswloksbrnlc2u/stream.m3u8
+USA - Seneca Lake Pier,https://s161.ipcamlive.com/streams/a1qlu9xjlve8tzsmv/stream.m3u8
+USA - Stone Harbor Beach South,https://s162.ipcamlive.com/streams/a2fhxjfwttgwgjalo/stream.m3u8
+USA - Stone Harbor Yacht Club,https://s87.ipcamlive.com/streams/570bru7aiv6nwjp4x/stream.m3u8
+USA - Ventura Harbor Entrance,https://s142.ipcamlive.com/streams_storage/8e3mtbg4kfnbadcyz/stream.m3u8
+IPCamLive - nieznana,#genre#
+Publiczna strona IPCamLive - nazwa nieznana,https://s4.ipcamlive.com/streams/04xpdc0hkfvydthui/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s60.ipcamlive.com/streams/3crftqall6zfdzmyn/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s177.ipcamlive.com/streams/b1ykdost70meclfkw/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s74.ipcamlive.com/streams/4azj2eme9ryhglq8k/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s117.ipcamlive.com/streams/75m3ev2z08zay9igt/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s169.ipcamlive.com/streams/a9gdzvo4olmkcq2pe/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s54.ipcamlive.com/streams/36x2uzrq9hkajkrgg/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s94.ipcamlive.com/streams/5escyoadn9gmikdwr/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s168.ipcamlive.com/streams/a8hhesu0fbrboypz8/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s154.ipcamlive.com/streams/9a3wpu4qtvmumskc0/stream.m3u8
+Publiczny player IPCamLive - nazwa nieznana,https://s75.ipcamlive.com/streams/4bvon1iz2a4qgkwpm/stream.m3u8
+IPCamLive - obserwacyjna / obiekt,#genre#
+Court 1,https://s94.ipcamlive.com/streams/5emudvkuweyot0d5f/stream.m3u8
+Court 2,https://s2.ipcamlive.com/streams/02lted7vhzmqjafxo/stream.m3u8
+Court 3,https://s156.ipcamlive.com/streams/9cni6cewcjyfth5dk/stream.m3u8
+Court 4,https://s47.ipcamlive.com/streams/2fjfpyxedi1ckrkj4/stream.m3u8
+Court 5,https://s155.ipcamlive.com/streams/9brfmutjw9jezkkhw/stream.m3u8
+Court 6,https://s32.ipcamlive.com/streams/20pht7i9ebo3vgfp0/stream.m3u8
+Court 7,https://s133.ipcamlive.com/streams/85entgajfsdzqxcwr/stream.m3u8
+Court 8,https://s87.ipcamlive.com/streams/57g5zctmni6c7ewjn/stream.m3u8
+Courthouse Plaza,https://s54.ipcamlive.com/streams/36ski1qxp2zeucnvr/stream.m3u8
+Far Grass Parking,https://s5.ipcamlive.com/streams/05cgkwat7zjinbbae/stream.m3u8
+Florida Tech Olin Quad,https://s33.ipcamlive.com/streams/21fu9mwfsgvv3pdkx/stream.m3u8
+GJ Pickleball Court Camera,https://s100.ipcamlive.com/streams/64kyzdanfsrlvnmte/stream.m3u8
+St. Helena Solar Construction,https://s117.ipcamlive.com/streams/75s6zlg9mhwzxuv4d/stream.m3u8
+Tennisbaan 2, 3 & 4,https://s175.ipcamlive.com/streams/afrxtb9ffpjrhzjiu/stream.m3u8
+Trilogy Pickleball Courts,https://s42.ipcamlive.com/streams/2aclgioajnru2nsqm/stream.m3u8
+IPCamLive - pogoda,#genre#
+Sunset Cam,https://s53.ipcamlive.com/streams/35fvaoqaelteuj7bd/stream.m3u8
+USA - Stuarts Draft Weather,https://s156.ipcamlive.com/streams/9cibditg7lcrypwq4/stream.m3u8
+Weather Cam,https://s106.ipcamlive.com/streams/6an2a63alz9gio0mf/stream.m3u8
+IPCamLive - zwierzęta / natura,#genre#
+Gaylord Elk View Park,https://s28.ipcamlive.com/streams/1cyxqi64bvompukgk/stream.m3u8
+USA - Old Saybrook - rybołów,https://s92.ipcamlive.com/streams_storage/3bu1fpyciotbym536/stream.m3u8
 央视,#genre#
 CCTV1综合,http://82.157.146.229:8900/play/608807420
 CCTV2财经,http://82.157.146.229:8900/play/631780532
@@ -6198,6 +6177,93 @@ YMG未来,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?
 南京十八,http://8.138.7.223/tv/migu3.php?id=njsb
 句容党建频道,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8
 句容生活频道,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8
+港澳台-电影剧集,#genre#
+POPC,https://hrtv.118138.xyz/hr/UE9QQw.m3u8
+THRILL,https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
+TVB 粤语片,https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
+TVB亚洲剧集,https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
+TVB剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
+TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+东森洋片,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+中国电影,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
+天映电影,https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
+天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
+民视影剧,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+爱尔达影剧,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
+美亞電影台,https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
+龙华偶像,https://hrtv.118138.xyz/hr/6b6Z5Y2O5YG25YOP.m3u8
+龙华电影,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
+龙华经典,https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
+港澳台-香港,#genre#
+HOY 76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+HOY 77,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
+HOY 78,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
+TVB 功夫粤,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
+TVB 北京,https://hrtv.118138.xyz/hr/VFZCIOWMl-S6rA.m3u8
+TVB 华语剧,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
+TVB 奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
+TVB剧场,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
+TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+TVB戏曲,https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
+TVB新闻台,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
+TVB识叹,https://hrtv.118138.xyz/hr/VFZC6K-G5Y-5.m3u8
+TVB识食,https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
+TVB金曲,https://hrtv.118138.xyz/hr/VFZC6YeR5puy.m3u8
+凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+凤凰资讯,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+有线18,https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
+翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+黄金翡翠台,https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
+港澳台-台湾/其他,#genre#
+NOW新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+NOW财经,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
+RHK31,https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
+VIUTV,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
+三立iNEWS,https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
+三立新闻,https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
+东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
+中天娱乐,https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
+中天新闻,https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
+中天综合,https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8
+中视,https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
+中视精彩,https://hrtv.118138.xyz/hr/5Lit6KeG57K-5b2p.m3u8
+亚洲旅游,https://hrtv.118138.xyz/hr/5Lqa5rSy5peF5ri4.m3u8
+创世电视,https://hrtv.118138.xyz/hr/5Yib5LiW55S16KeG.m3u8
+动物星球,https://hrtv.118138.xyz/hr/5Yqo54mp5pif55CD.m3u8
+华视,https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
+华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
+卫视动作,https://hrtv.118138.xyz/hr/5Y2r6KeG5Yqo5L2c.m3u8
+台视新闻,https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
+台视综合,https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
+台视财经,https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
+壹电视,https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
+寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
+寰宇新闻台湾,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
+年代MUCH,https://hrtv.118138.xyz/hr/5bm05LujTVVDSA.m3u8
+年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
+明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+民视,https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+民视台湾,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+民视新闻,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
+民视旅游,https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
+民视第一台,https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+民视综艺,https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+爱尔达日华,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5pel5Y2O.m3u8
+爱尔达综合,https://hrtv.118138.xyz/hr/54ix5bCU6L6-57u85ZCI.m3u8
+猪哥亮歌厅秀,https://hrtv.118138.xyz/hr/54yq5ZOl5Lqu5q2M5Y6F56eA.m3u8
+纬来综合,https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
+纬来育乐,https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
+美食星球,https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
+靖天国际,https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
+非凡新闻,https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
+龙华卡通,https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
+龙华日韩,https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
 央视卫视,#genre#
 CCTV-1 综合,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 CCTV-10 科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
