@@ -22,6 +22,9 @@ const SOURCE_LIST = [
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u"
   },
   {
+    url: "https://hrtv.118138.xyz/tv_proxy.m3u"
+  },
+  {
     url: "https://freetv.us.ci/live.m3u"
   }
 ];
