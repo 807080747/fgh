@@ -4330,49 +4330,42 @@ IPCamLive - góry / narty,#genre#
 Snow,https://s46.ipcamlive.com/streams/2egl0qvatbica3vr8/stream.m3u8
 Słowenia - Planina nad Vrhniko,https://s160.ipcamlive.com/streams/a0x1bcpyn8wcgpfms/stream.m3u8
 USA - Royal Mountain,https://s161.ipcamlive.com/streams/a1xtreldmjkapcx5p/stream.m3u8
-Valaská Belá Homôlka - wyciąg,https://s168.ipcamlive.com/streams/a8xrtty0go5dc4on1/stream.m3u8
 IPCamLive - inne,#genre#
 Athens I65 and HWY72,https://s117.ipcamlive.com/streams/75crjv9eu4hw5rfgd/stream.m3u8
 Balneário Municipal de Rosana,https://s143.ipcamlive.com/streams/8fyghxeucwl1nvz9p/stream.m3u8
-Broadway Camera 1,https://s100.ipcamlive.com/streams/64ktctlg103srxzqo/stream.m3u8
 Broadway Camera 2,https://s100.ipcamlive.com/streams/64ingodyjh75agjvm/stream.m3u8
 Cedar Cove Resort,https://s115.ipcamlive.com/streams/73x6o79fb4uayplb3/stream.m3u8
 Central,https://s42.ipcamlive.com/streams/2abhfitpr2zxknghv/stream.m3u8
 Chorwacja - Kovacine,https://s21.ipcamlive.com/streams/15gme8vswcagoa9iw/stream.m3u8
 Church Camera,https://s74.ipcamlive.com/streams/4amx9gkfnpdurt5g6/stream.m3u8
-Crisnjevo,https://s68.ipcamlive.com/streams/44cjh6yfomg9yzfq0/stream.m3u8
 Decatur,https://s42.ipcamlive.com/streams/2ajl4hpsugwjvom5d/stream.m3u8
-Fasoula,https://s44.ipcamlive.com/streams/2cro4fpxzd9mgoqjx/stream.m3u8
-Francja - Saintes-Maries-de-la-Mer,https://s169.ipcamlive.com/streams/a9dmayfwkhcmqx3zh/stream.m3u8
-Grecja - Rodos,https://s177.ipcamlive.com/streams/b1bbetd3uqvsacgjy/stream.m3u8
-I360 Tower Camera North,https://s4.ipcamlive.com/streams/04jynsxa35skplcb2/stream.m3u8
+Fasoula,https://s44.ipcamlive.com/streams/2c7h3wdyzhov5cdbi/stream.m3u8
+Hotel Charn,https://s148.ipcamlive.com/streams/94srvt3xjhbgdcalw/stream.m3u8
+I360 Tower Camera North,https://s4.ipcamlive.com/streams/04ijariz9teoo0fpq/stream.m3u8
 Kaiaponi Farm - Waikanae Surf Club,https://s128.ipcamlive.com/streams/80i32vtoxfkw1mgpj/stream.m3u8
 Kite,https://s109.ipcamlive.com/streams/6d3uzjlrpofsjdmv4/stream.m3u8
 Kootzcam,https://s135.ipcamlive.com/streams/878iixasgktpmunor/stream.m3u8
 Laurelwood Golf - green,https://s73.ipcamlive.com/streams/49vn1s2pdrklaxbfe/stream.m3u8
-Lodowisko Park Słupna,https://s148.ipcamlive.com/streams/94m6durceteigknfd/stream.m3u8
+Public IPCamLive camera,https://s28.ipcamlive.com/streams/1cwv5erpon4rupk7u/stream.m3u8
 Public IPCamLive camera,https://s32.ipcamlive.com/streams/20yrvoxh1w9gl3kfg/stream.m3u8
-Public IPCamLive camera,https://s63.ipcamlive.com/streams/3fudir4i02aschr6x/stream.m3u8
-Public IPCamLive camera,https://s28.ipcamlive.com/streams/1cn7apzbmytuqp92j/stream.m3u8
+Public IPCamLive camera,https://s140.ipcamlive.com/streams/8cz96xpfimqawktd1/stream.m3u8
 Public IPCamLive page,https://s141.ipcamlive.com/streams/8d982xyjyswstfda4/stream.m3u8
 Public IPCamLive page,https://s126.ipcamlive.com/streams/7eovspm50gfxp4awt/stream.m3u8
 Public IPCamLive page,https://s81.ipcamlive.com/streams/51gxd0i7u48auy9a1/stream.m3u8
 Public IPCamLive page,https://s150.ipcamlive.com/streams/963mrszi9mvohqe8p/stream.m3u8
-Public IPCamLive page,https://s168.ipcamlive.com/streams/a8cjetoqybfvaqpxz/stream.m3u8
+Public IPCamLive page,https://s21.ipcamlive.com/streams/15jtmi6by0syfbfhk/stream.m3u8
 SC Gym Camera,https://s53.ipcamlive.com/streams/350xcfchgfr7dkuip/stream.m3u8
+Seymour Loadout West,https://s69.ipcamlive.com/streams/45dctpyu4bahmizes/stream.m3u8
 Solvalla - kamera toru,https://s76.ipcamlive.com/streams/4cw0de3qpbmmhj1ys/stream.m3u8
 St Michael's Church,https://s172.ipcamlive.com/streams/acijpmmrgqx4ngfaz/stream.m3u8
 Tulla Church,https://s100.ipcamlive.com/streams/64mikufv4agd0lzkj/stream.m3u8
-Tórshavn,https://s46.ipcamlive.com/streams/2enlebvt0rsu4x19g/stream.m3u8
 USA - Pine Grove Resort,https://s96.ipcamlive.com/streams/6092u5kwj3dkcfjve/stream.m3u8
 Wells - Jetty Cam,https://s164.ipcamlive.com/streams/a4ihpkcwl4oea27qm/stream.m3u8
 West Topeka,https://s152.ipcamlive.com/streams/98euqptwxnnz80qzu/stream.m3u8
-Włochy - Ischia - Maronti,https://s167.ipcamlive.com/streams/a72ka3r68mzsvwccw/stream.m3u8
 Włochy - Rimini,https://s166.ipcamlive.com/streams_storage/a6hsxtafovykggm9l/stream.m3u8
 IPCamLive - jezioro / rzeka,#genre#
 Botswana - Chobe River,https://s75.ipcamlive.com/streams/4blaygpaqd47hegqs/stream.m3u8
 Rileys River Cam,https://s125.ipcamlive.com/streams/7dyeuub0rflitwodp/stream.m3u8
-USA - Wolf River Resorts,https://s30.ipcamlive.com/streams/1exkfcvgklvjqqwos/stream.m3u8
 IPCamLive - lotnisko / aeroklub,#genre#
 Aero Club - Fuel Bowser North,https://s46.ipcamlive.com/streams/2edtswnkursczi0ay/stream.m3u8
 IPCamLive - miasto / panorama,#genre#
@@ -4386,52 +4379,50 @@ Piazza Bonefro,https://s167.ipcamlive.com/streams/a7eckxbsqdux4anlz/stream.m3u8
 Plaza Sierra Pambley,https://s64.ipcamlive.com/streams/40kgr7boll5mdyt9p/stream.m3u8
 PR Downtown Hwy 59 North,https://s152.ipcamlive.com/streams/98wljm8hmpvq2tzke/stream.m3u8
 PR Downtown Hwy 59 South,https://s126.ipcamlive.com/streams/7eokdalmzfxoaeudr/stream.m3u8
-Smokovac,https://s168.ipcamlive.com/streams/a8lfkwenyan8vmrot/stream.m3u8
+Smokovac,https://s168.ipcamlive.com/streams/a83heokysxtbz49no/stream.m3u8
 Street Cam,https://s54.ipcamlive.com/streams/36vbqqxrtvpykdmci/stream.m3u8
 Tisno - most,https://s21.ipcamlive.com/streams/15q7mtrwjdxbvge4k/stream.m3u8
 IPCamLive - morze / port / plaża,#genre#
 Anglia - Cotswold Airport,https://s110.ipcamlive.com/streams/6ey4frumvwhnwajbq/stream.m3u8
+Anglia - Littlehampton Harbour North,https://s154.ipcamlive.com/streams/9abiz3msg2zmru8vp/stream.m3u8
 Australia - Darwin Harbour,https://s62.ipcamlive.com/streams/3eeldrb3mwh6oknyt/stream.m3u8
 Beach Cam,https://s108.ipcamlive.com/streams/6cfdwcwlgmudnqhh6/stream.m3u8
 Brighton and Seacliff Yacht Club,https://s127.ipcamlive.com/streams/7ftmjhptpizj2cu0g/stream.m3u8
 CNB Beach,https://s33.ipcamlive.com/streams/21pzcobvl2hfcdgep/stream.m3u8
 Dock Cam,https://s100.ipcamlive.com/streams/64n6r32kxpmnezoib/stream.m3u8
-Emerald Grande Crab Island Destin Florida Cam,https://s30.ipcamlive.com/streams/1eautxnhaxcgb8lzs/stream.m3u8
+Emerald Grande Crab Island Destin Florida Cam,https://s30.ipcamlive.com/streams/1e6en02iejsxpdlvn/stream.m3u8
 Hiszpania - Llafranc - plaża,https://s61.ipcamlive.com/streams/3dzlettou2yw1m5ch/stream.m3u8
-Hiszpania - Llafranc - port,https://s169.ipcamlive.com/streams/a96c7kdinxw8osuck/stream.m3u8
 Hiszpania - Port Torredembarra,https://s170.ipcamlive.com/streams/aa0n39pbiwtwkfra4/stream.m3u8
 Lake Geneva Yacht Club,https://s47.ipcamlive.com/streams/2fgvexqnq7mjrohyc/stream.m3u8
-Nahariya - molo/plaża 1,https://s173.ipcamlive.com/streams/adfc3nkyohlwm4q6i/stream.m3u8
+Nahariya - molo/plaża 1,https://s173.ipcamlive.com/streams/adghlryspuptmmnxo/stream.m3u8
 North Beach Kiten Atliman,https://s25.ipcamlive.com/streams/19bzs5v1lgrk9r26x/stream.m3u8
 Ottens Harbor,https://s165.ipcamlive.com/streams/a5hylg6ebkw5brsnt/stream.m3u8
 Piercestown Murrintown Church,https://s176.ipcamlive.com/streams/b0xomrc1i0zsqqahb/stream.m3u8
-RPA - Ladysmith Airport,https://s173.ipcamlive.com/streams/ade02hvnyugxmczku/stream.m3u8
+RPA - Ladysmith Airport,https://s173.ipcamlive.com/streams/adxzoxb8fnhwjizod/stream.m3u8
 Sea Club Hadera,https://s122.ipcamlive.com/streams/7a1knrvrqpcbtlouw/stream.m3u8
 The Landing at the Boathouse - Myrtle Beach,https://s54.ipcamlive.com/streams/36kftazuvvgwwdfdh/stream.m3u8
-USA - 5th Avenue Beach,https://s69.ipcamlive.com/streams/45brxfm70cjmhsz6y/stream.m3u8
+USA - 5th Avenue Beach,https://s69.ipcamlive.com/streams/45kam1mqlubecbjxk/stream.m3u8
 USA - Bay Head Yacht Club,https://s165.ipcamlive.com/streams/a5fqa8qlepe1xuvml/stream.m3u8
 USA - Sandpiper Cove Beach,https://s92.ipcamlive.com/streams_storage/5cw5r2j4gtbsoapyr/stream.m3u8
 USA - Seneca Lake Pier,https://s164.ipcamlive.com/streams/a4ywq7s0ukpoteuj8/stream.m3u8
+USA - Stone Harbor - 96th Street,https://s97.ipcamlive.com/streams/61skyo3axs1z9pebh/stream.m3u8
 USA - Stone Harbor Beach South,https://s162.ipcamlive.com/streams/a2adaqkblwnobyetc/stream.m3u8
 USA - Stone Harbor Yacht Club,https://s87.ipcamlive.com/streams/57r6iw8dpvkjgboe3/stream.m3u8
 USA - Ventura Harbor Entrance,https://s141.ipcamlive.com/streams_storage/8dp4qxgcum3rncojy/stream.m3u8
 IPCamLive - nieznana,#genre#
 Publiczna strona IPCamLive - nazwa nieznana,https://s1.ipcamlive.com/streams/01xhvx7m1rt6jylzw/stream.m3u8
-Publiczna strona IPCamLive - nazwa nieznana,https://s104.ipcamlive.com/streams/68pwlqxugwqacvufm/stream.m3u8
 Publiczna strona IPCamLive - nazwa nieznana,https://s60.ipcamlive.com/streams/3cqtdvjofism0kpmw/stream.m3u8
-Publiczna strona IPCamLive - nazwa nieznana,https://s177.ipcamlive.com/streams/b1eixtly7bsts8rcz/stream.m3u8
-Publiczna strona IPCamLive - nazwa nieznana,https://s169.ipcamlive.com/streams/a9ymhd4g32xzfyekw/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s104.ipcamlive.com/streams/68pwlqxugwqacvufm/stream.m3u8
 Publiczna strona IPCamLive - nazwa nieznana,https://s117.ipcamlive.com/streams/75uuhqvs8cr721rgb/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s177.ipcamlive.com/streams/b1tf9n4tebaqslwcj/stream.m3u8
+Publiczna strona IPCamLive - nazwa nieznana,https://s169.ipcamlive.com/streams/a9ymhd4g32xzfyekw/stream.m3u8
 Publiczna strona IPCamLive - nazwa nieznana,https://s164.ipcamlive.com/streams/a4fagqhu9dtncepdo/stream.m3u8
 Publiczna strona IPCamLive - nazwa nieznana,https://s24.ipcamlive.com/streams/18ieojrkutjc1ycag/stream.m3u8
 Publiczna strona IPCamLive - nazwa nieznana,https://s154.ipcamlive.com/streams/9afr5jzyjqwxvc6ue/stream.m3u8
 Publiczna strona IPCamLive - nazwa nieznana,https://s94.ipcamlive.com/streams/5ebc0ml4lfpniekrq/stream.m3u8
 Publiczna strona IPCamLive - nazwa nieznana,https://s168.ipcamlive.com/streams/a8to3wkodxgimblpw/stream.m3u8
-Publiczna strona IPCamLive - nazwa nieznana,https://s43.ipcamlive.com/streams/2bgsd4cmboj3p5vf1/stream.m3u8
 Publiczny player IPCamLive - nazwa nieznana,https://s75.ipcamlive.com/streams/4bxixeb5iwy4nndlj/stream.m3u8
 IPCamLive - obserwacyjna / obiekt,#genre#
-Camp Radj Sensor Low,https://s29.ipcamlive.com/streams/1dnzrgueiojpq4vlm/stream.m3u8
-City of Hagerstown Skate Park,https://s152.ipcamlive.com/streams/98syzqanlquxmcjat/stream.m3u8
 Court 1,https://s94.ipcamlive.com/streams/5eoy8zt3mtzmrnxxq/stream.m3u8
 Court 2,https://s1.ipcamlive.com/streams/01pe9vlur6wxepids/stream.m3u8
 Court 3,https://s156.ipcamlive.com/streams/9czvoj9bv6tnxawcp/stream.m3u8
@@ -4444,7 +4435,7 @@ Courthouse Plaza,https://s54.ipcamlive.com/streams/367bmwihlt0b9xvsp/stream.m3u8
 Far Grass Parking,https://s5.ipcamlive.com/streams/05lyacauo1scfpwbn/stream.m3u8
 Florida Tech Olin Quad,https://s33.ipcamlive.com/streams/21yj3xtgzvkwfdaxj/stream.m3u8
 GJ Pickleball Court Camera,https://s100.ipcamlive.com/streams/64ly4cjzasoxk5q2i/stream.m3u8
-SEVEN CAFE,https://s43.ipcamlive.com/streams/2brncupxbhomlnwwe/stream.m3u8
+SEVEN CAFE,https://s43.ipcamlive.com/streams/2b21uoqg8rz039nvs/stream.m3u8
 St. Helena Solar Construction,https://s117.ipcamlive.com/streams/75sk1cltdaa5rntre/stream.m3u8
 Tennisbaan 2, 3 & 4,https://s100.ipcamlive.com/streams/64adbrmy24kjcralg/stream.m3u8
 Trilogy Pickleball Courts,https://s42.ipcamlive.com/streams/2acjvqcltn4p0mb3n/stream.m3u8
@@ -6631,7 +6622,6 @@ CCTV-1 综合,http://j.s.bkpcp.top/jj/cctv1
 CCTV-1 综合,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv1_1_720P/playlist.m3u8?wsApp=HLS
 CCTV-10 科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 CCTV-10 科教,http://101.66.194.149:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-10 科教,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv10
 CCTV-11 戏曲,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 CCTV-11 戏曲,http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV-11 戏曲,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11
@@ -6642,15 +6632,12 @@ CCTV-12 社会与法,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12
 CCTV-12 社会与法,http://j.s.bkpcp.top/jj/cctv12
 CCTV-13 新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 CCTV-13 新闻,http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-13 新闻,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13
 CCTV-13 新闻,https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td
 CCTV-14 少儿,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 CCTV-14 少儿,http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-14 少儿,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14
-CCTV-14 少儿,http://j.s.bkpcp.top/jj/cctv14
 CCTV-15 音乐,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 CCTV-15 音乐,http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-15 音乐,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15
 CCTV-16 奥林匹克,http://183.129.255.66:8480/hls/17/index.m3u8
 CCTV-16 奥林匹克,http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16 奥林匹克,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16
@@ -6711,7 +6698,6 @@ CCTV-9 纪录,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcct
 云南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 兵团卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-内蒙古卫视,http://101.27.17.233:4080/hls/50/index.m3u8
 内蒙古卫视,http://114.241.104.138:85/tsfile/live/50/1050_1.m3u8?key=txiptv
 内蒙古卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 北京卫视,http://120.198.84.146:9901/tsfile/live/1063_1.m3u8
@@ -6725,7 +6711,6 @@ CCTV-9 纪录,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcct
 厦门卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
 厦门卫视,http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
 吉林卫视,http://1.192.247.121:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
-吉林卫视,http://101.27.17.233:4080/hls/48/index.m3u8
 吉林卫视,http://101.66.194.149:85/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 吉林卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 嘉佳卡通,http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6755,7 +6740,6 @@ CCTV-9 纪录,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcct
 山东文旅,http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 山东综艺,http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 山西卫视,http://1.192.247.121:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视,http://101.27.17.233:4080/hls/49/index.m3u8
 山西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/SXWS/SXWS.m3u8
 广东卫视,http://183.162.120.239:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视,http://120.198.84.146:9901/tsfile/live/1000_1.m3u8
@@ -6798,11 +6782,9 @@ CCTV-9 纪录,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcct
 海南卫视,http://cdn6.bkpcp.top/tl/tuiliu.php?id=hinws
 深圳卫视,http://110.241.189.123:808/hls/23/index.m3u8
 深圳卫视,http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-深圳卫视,http://101.27.17.233:4080/hls/22/index.m3u8
 深圳卫视,http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws
 深圳卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 湖北卫视,http://1.192.247.121:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北卫视,http://101.27.17.233:4080/hls/46/index.m3u8
 湖北卫视,http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 湖北卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
@@ -6815,7 +6797,6 @@ CCTV-9 纪录,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcct
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
 甘肃卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 西藏卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
-西藏卫视,http://101.27.17.233:4080/hls/54/index.m3u8
 贵州卫视,http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0
 贵州卫视,http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
